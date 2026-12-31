@@ -542,7 +542,7 @@ header .cmpBtn{padding-left:12px;padding-right:12px}
 #giCredit{position:absolute;right:clamp(16px,3vw,36px);bottom:24px;z-index:2;font:14px/1.3 'IBM Plex Mono',ui-monospace,monospace;letter-spacing:.04em;color:#ece8e1;background:rgba(17,19,24,.62);padding:3px 8px;border-radius:999px;pointer-events:none}
 @media(max-width:600px){#giCredit{bottom:10px}#giCoord{bottom:40px}}
 @media(max-height:820px){#giHero{top:78px;gap:13px}#giHero h1{font-size:clamp(30px,min(6.4vw,8.5vh),84px)}#giHero .giSub{font-size:15px;line-height:1.45}}
-#giAerial{position:absolute;inset:0;z-index:1;background:#111318 url(images/aerial_y00.jpg) center/cover no-repeat;opacity:0;transform:scale(1.35);pointer-events:none;will-change:opacity,transform}
+#giAerial{position:absolute;inset:0;z-index:1;background:#111318 url(aerial_y00.jpg) center/cover no-repeat;opacity:0;transform:scale(1.35);pointer-events:none;will-change:opacity,transform}
 #giFade{position:absolute;inset:0;z-index:4;background:#f8f6f2;opacity:0;pointer-events:none;transition:opacity .7s ease}
 #intro.noGL .giWash{background:radial-gradient(ellipse 90% 60% at 50% 100%,rgba(107,117,86,.16),transparent 70%)}
 @media(max-width:760px){#intro .giLinks{display:none}#intro .giBrand span{display:none}}
@@ -952,12 +952,12 @@ header .navG button.cmpBtn{border:0;padding:9px 13px;color:var(--txt)}header .na
     <p class="ovDiff" id="ovDiff"></p>
     <div class="chCards">
       <article class="chCard" data-go="A" data-film="A">
-        <div class="chIm"><img src="images/path_A_construction.jpg" width="1600" height="1000" alt="New concrete frame under construction"><span class="chRec" data-rec="A" hidden>Recommended</span></div>
+        <div class="chIm"><img src="path_A_construction.jpg" width="1600" height="1000" alt="New concrete frame under construction"><span class="chRec" data-rec="A" hidden>Recommended</span></div>
         <div class="chBody"><h2>Option 1: Demolition and new build</h2><div class="chNums num" data-ovn="A"></div><button class="chGo A" data-go="A">See Option 1</button>
           <details class="how chMore"><summary>Show details</summary><dl><dt>Keeps</dt><dd class="keepA"></dd><dt>Builds</dt><dd class="buildA"></dd><dt>Rating</dt><dd>GBI NRNC (new construction)</dd></dl></details></div>
       </article>
       <article class="chCard" data-go="B" data-film="B">
-        <div class="chIm"><img src="images/path_B_interior.jpg" width="1600" height="1000" alt="Café gallery around the tree atrium"><span class="chRec" data-rec="B" hidden>Recommended</span></div>
+        <div class="chIm"><img src="path_B_interior.jpg" width="1600" height="1000" alt="Café gallery around the tree atrium"><span class="chRec" data-rec="B" hidden>Recommended</span></div>
         <div class="chBody"><h2>Option 2: Adaptive reuse</h2><div class="chNums num" data-ovn="B"></div><button class="chGo B" data-go="B">See Option 2</button>
           <details class="how chMore"><summary>Show details</summary><dl><dt>Keeps</dt><dd class="keepB"></dd><dt>Builds</dt><dd class="buildB"></dd><dt>Rating</dt><dd>GBI NREB: Retail. The target is Gold, with Silver as the realistic minimum</dd></dl></details></div>
       </article>
@@ -1231,7 +1231,7 @@ header .navG button.cmpBtn{border:0;padding:9px 13px;color:var(--txt)}header .na
     <div class="tyPanel" id="xp-2">
     <div class="baCard">
       <div class="baText"><div class="eyebrow">Before / after</div><h2>The same bungalow, kept.</h2><p class="muted">Drag the handle: Rumah Kediaman Siswa 1 as it stands, and the adapted café at dusk.</p></div>
-      <div class="agSlide baSlide" style="--x:50%"><img src="images/hero_existing.jpg" alt="The existing bungalow"><img class="after" src="images/dusk_hero.jpg" alt="The adapted café at dusk">
+      <div class="agSlide baSlide" style="--x:50%"><img src="hero_existing.jpg" alt="The existing bungalow"><img class="after" src="dusk_hero.jpg" alt="The adapted café at dusk">
         <span class="lab l agMono">BEFORE · 2003</span><span class="lab r agMono">AFTER · CAFÉ</span><div class="line"></div><div class="agKnob" aria-hidden="true">↔</div>
         <input type="range" min="0" max="100" value="50" aria-label="Compare before and after" id="baRange"></div>
     </div>
@@ -3421,10 +3421,10 @@ tryAutoGLB();
 
   // ---- static parts (built once) ----
   const stack=el('agStack');
-  stack.innerHTML=KEYS.map(k=>`<img src="images/aerial_y${String(k).padStart(2,'0')}.jpg" alt="${k===0?'The café on opening day, aerial view':''}" data-k="${k}" decoding="async">`).join('');
+  stack.innerHTML=KEYS.map(k=>`<img src="aerial_y${String(k).padStart(2,'0')}.jpg" alt="${k===0?'The café on opening day, aerial view':''}" data-k="${k}" decoding="async">`).join('');
   el('agPins').innerHTML=[['roof',40,27,'Roof: slipped tiles + moss'],['facade',22,58,'Facade: streaks + cracks'],['pv',62,50,'PV: dust, inverter ageing']]
     .map(p=>`<div class="agPin" data-pin="${p[0]}" style="left:${p[1]}%;top:${p[2]}%"><i></i><span>${p[3]}</span></div>`).join('');
-  const slideH=g=>`<div class="agSlide" style="--x:50%"><img src="images/${g.pair[0]}.jpg" alt="${esc(g.title)} at year 0"><img class="after" src="images/${g.pair[1]}.jpg" alt="${esc(g.title)} at year ${g.pair[2]}">
+  const slideH=g=>`<div class="agSlide" style="--x:50%"><img src="${g.pair[0]}.jpg" alt="${esc(g.title)} at year 0"><img class="after" src="${g.pair[1]}.jpg" alt="${esc(g.title)} at year ${g.pair[2]}">
       <span class="lab l agMono">YEAR 0</span><span class="lab r agMono">YEAR ${g.pair[2]}</span><div class="line"></div><div class="agKnob" aria-hidden="true">↔</div>
       <input type="range" min="0" max="100" value="50" aria-label="Compare year 0 with year ${g.pair[2]}"></div>`;
   const slideOn=box=>box.querySelectorAll('.agSlide').forEach(s=>{const i=s.querySelector('input');i.oninput=()=>s.style.setProperty('--x',i.value+'%');});
@@ -3760,7 +3760,7 @@ tryAutoGLB();
   function seaPatch(loader,maxA){try{
     const D=Math.PI/180,W0=85,W1=125,S0=-12,N0=20;
     const geo=new THREE.SphereGeometry(1.0006,80,64,(W0+180)*D,(W1-W0)*D,(90-N0)*D,(N0-S0)*D);
-    const map=loader.load('tex/earth-sea-patch.jpg');map.encoding=THREE.sRGBEncoding;map.anisotropy=maxA;
+    const map=loader.load('earth-sea-patch.jpg');map.encoding=THREE.sRGBEncoding;map.anisotropy=maxA;
     const c=document.createElement('canvas'),n=128;c.width=c.height=n;const x=c.getContext('2d'),im=x.createImageData(n,n),F=.16;
     for(let j=0;j<n;j++)for(let i=0;i<n;i++){const u=Math.min(i,n-1-i)/(n-1),v=Math.min(j,n-1-j)/(n-1),
       a=Math.min(1,Math.min(u,v)/F),s=a*a*(3-2*a),k=(j*n+i)*4;im.data[k]=im.data[k+1]=im.data[k+2]=Math.round(s*255);im.data[k+3]=255;}
@@ -3776,8 +3776,8 @@ tryAutoGLB();
     renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.05;   // filmic contrast: deeper oceans, brighter land
     const scene=new THREE.Scene(),cam=new THREE.PerspectiveCamera(34,1,.01,100),loader=new THREE.TextureLoader(),maxA=renderer.capabilities.getMaxAnisotropy();
     // the 4096 × 2048 colour map at full anisotropic filtering stays sharp at grazing angles and in the dive
-    const map=loader.load('tex/earth-blue-marble.jpg');map.encoding=THREE.sRGBEncoding;map.anisotropy=maxA;
-    const bump=loader.load('tex/earth-topology.jpg');bump.anisotropy=maxA;
+    const map=loader.load('earth-blue-marble.jpg');map.encoding=THREE.sRGBEncoding;map.anisotropy=maxA;
+    const bump=loader.load('earth-topology.jpg');bump.anisotropy=maxA;
     const globe=new THREE.Mesh(new THREE.SphereGeometry(1,192,192),new THREE.MeshPhongMaterial({map,bumpMap:bump,bumpScale:.018,specular:new THREE.Color(0x000000),shininess:1}));   // no sun glint: it showed as a white haze over the Indian Ocean in the close-up
     // soft cloud layer, generated here (seamless fractal noise) so no extra download is needed
     const clouds=cloudLayer(maxA);if(clouds){clouds.renderOrder=2;globe.add(clouds);}
@@ -3787,7 +3787,7 @@ tryAutoGLB();
     // patch (60 px per degree, 85–125° E, 12° S–20° N) for the close-up over Malaysia
     const patch=()=>{const p=seaPatch(loader,maxA);if(p){globe.add(p);tex.push(p.material.map,p.material.alphaMap);}};
     if(renderer.capabilities.maxTextureSize>=8192){
-      loader.load('tex/earth-8k.jpg',t=>{t.encoding=THREE.sRGBEncoding;t.anisotropy=maxA;tex.push(t);
+      loader.load('earth-8k.jpg',t=>{t.encoding=THREE.sRGBEncoding;t.anisotropy=maxA;tex.push(t);
         if(globe.material){globe.material.map=t;globe.material.needsUpdate=true;}patch();});
     }else patch();
     const atm=new THREE.Mesh(new THREE.SphereGeometry(1.09,96,96),new THREE.ShaderMaterial({side:THREE.BackSide,transparent:true,depthWrite:false,
@@ -3927,7 +3927,7 @@ tryAutoGLB();
 
   /* ---------- overview: choose an option; hovering a card plays its build film ---------- */
   document.querySelectorAll('.chCard').forEach(c=>{let f=null;
-    c.addEventListener('pointerenter',e=>{if(e.pointerType!=='mouse'||calm.matches)return;if(!f){f=document.createElement('video');f.muted=true;f.playsInline=true;f.loop=true;f.preload='auto';f.src=`video/build_${c.dataset.film}.mp4`;f.setAttribute('aria-hidden','true');f.onplaying=()=>{if(c.matches(':hover'))f.classList.add('on');};c.querySelector('.chIm').appendChild(f);}
+    c.addEventListener('pointerenter',e=>{if(e.pointerType!=='mouse'||calm.matches)return;if(!f){f=document.createElement('video');f.muted=true;f.playsInline=true;f.loop=true;f.preload='auto';f.src=`build_${c.dataset.film}.mp4`;f.setAttribute('aria-hidden','true');f.onplaying=()=>{if(c.matches(':hover'))f.classList.add('on');};c.querySelector('.chIm').appendChild(f);}
       f.currentTime=1.4;f.play().catch(()=>{});});
     c.addEventListener('pointerleave',()=>{if(f){f.classList.remove('on');f.pause();}});});
 
@@ -3964,14 +3964,14 @@ tryAutoGLB();
   function count(id,to,f){const x=el(id),from=shown[id]??to;shown[id]=to;if(calm.matches||from===to||!x.offsetParent){x.textContent=f(to);return;}
     const t0=performance.now();(function s(n){if(shown[id]!==to)return;const k=Math.min(1,(n-t0)/450);x.textContent=f(from+(to-from)*(1-(1-k)**3));if(k<1)requestAnimationFrame(s);})(t0);}
   window.tidySeq=function(){const o=S.option,R=RES[o];if(!R)return;const cur=Math.min(seqI[o],6);
-    if(o!==opt){opt=o;all=false;stop=null;v.pause();v.poster=`stills/${o}${cur+1}.jpg`;v.src=`video/build_${o}.mp4`;v.addEventListener('loadedmetadata',()=>{if(v.paused&&cur)park(cur);},{once:true});
-      el('tqStrip').innerHTML=TX[o].map((s,i)=>`<li><button data-tq="${i}"><span class="th"><img src="stills/${o}${i+1}.jpg" alt="" width="960" height="540"></span><span class="tl2"><i></i></span><span class="nm">${i+1}. ${s[0]}</span></button></li>`).join('');}
+    if(o!==opt){opt=o;all=false;stop=null;v.pause();v.poster=`${o}${cur+1}.jpg`;v.src=`build_${o}.mp4`;v.addEventListener('loadedmetadata',()=>{if(v.paused&&cur)park(cur);},{once:true});
+      el('tqStrip').innerHTML=TX[o].map((s,i)=>`<li><button data-tq="${i}"><span class="th"><img src="${o}${i+1}.jpg" alt="" width="960" height="540"></span><span class="tl2"><i></i></span><span class="nm">${i+1}. ${s[0]}</span></button></li>`).join('');}
     for(const [id,a] of [['tqCb','layerCost'],['tqEb','layerEC']]){const w=[1,2,3,4,5,6].map(i=>stageSum(o,i,a)),tot=w.reduce((x,y)=>x+y,0)||1;el(id).innerHTML=w.map((x,i)=>`<i class="${i+1===cur?'on':i+1<cur?'done':''}" style="flex:${(x/tot*100).toFixed(2)} 1 0" title="${TX[o][i+1][0]}: ${a==='layerCost'?rm(x):t(x)}"></i>`).join('');}
     const c=SEQ[o][cur].chip,so=a=>{let x=0;for(let i=0;i<=cur;i++)x+=stageSum(o,i,a);return x;};
     el('tqChip').textContent=LB[c]||c;el('tqChip').className='tqChip '+c;el('tqNm').textContent=TX[o][cur][0];el('tqTx').textContent=TX[o][cur][1];
     count('tqCost',stageSum(o,cur,'layerCost'),rm);count('tqEc',stageSum(o,cur,'layerEC'),t);count('tqCs',so('layerCost'),rm);count('tqEs',so('layerEC'),t);
     [...el('tqStrip').children].forEach((li,i)=>{li.className=i===cur?'on':i<cur?'done':'';li.firstChild.setAttribute('aria-current',i===cur);if(i!==cur)li.querySelector('.tl2 i').style.width=i<cur?'100%':'0';});
-    el('tqStill').src=`stills/${o}${cur+1}.jpg`;el('tqStill').alt=TX[o][cur][0];
+    el('tqStill').src=`${o}${cur+1}.jpg`;el('tqStill').alt=TX[o][cur][0];
     const p=el('tqStrip');if(p.scrollWidth>p.clientWidth+4){const b=p.children[cur];p.scrollTo({left:b.offsetLeft-(p.clientWidth-b.offsetWidth)/2,behavior:'smooth'});}label();};
   function fill(full){const i=seqI[opt],a=T[opt][i],b=T[opt][i+1],li=el('tqStrip').children[i];if(li)li.querySelector('.tl2 i').style.width=(full?100:Math.max(0,Math.min(1,(v.currentTime-a)/(b-a)))*100)+'%';}
   function label(){el('tqIc').setAttribute('d',v.paused?PLAY:PAUSE);el('tqPlayTx').textContent=!v.paused?'Pause':seqI[opt||'A']===6?'Play again':'Play the build';}
