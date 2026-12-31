@@ -909,6 +909,52 @@ header .navG button.cmpBtn{border:0;padding:9px 13px;color:var(--txt)}header .na
 @media(max-width:760px){.stk tr.tot td{border:0!important}
   .liveBar{padding:10px 14px}.lbFigs{gap:4px 14px}.lb .l{font-size:14px;line-height:1.2}.lb .d,.lbLast{display:none!important}}
 [data-theme=dark] .badge.B,[data-theme=dark] .btn.pri{color:#171a20}.tag.ASSUMPTION{color:color-mix(in srgb,var(--new) 45%,var(--txt))}
+/* quick estimate */
+.tag.ESTIMATE{background:color-mix(in srgb,var(--upg) 20%,transparent);color:color-mix(in srgb,var(--upg) 48%,var(--txt))}
+.np[data-m=home] :is(.npBar,.npSh,#npBody,.np2,.npMd,#qkBox),.np[data-m=quick] :is(.npBar,.npSh,#npBody,.np2,.qkHome),.np[data-m=detail] :is(.qkHome,#qkBox){display:none}
+.npMd{width:max-content;margin-bottom:14px}.qkHome,.qkCh{display:grid;grid-template-columns:1fr 1fr;gap:16px}.qkHome button,.qkCh button{text-align:left;font:inherit;background:var(--panel);color:var(--txt);border:1px solid var(--line);border-radius:20px;padding:26px 28px;cursor:pointer;display:flex;flex-direction:column;gap:6px}.qkHome button:hover,.qkCh button:hover{border-color:var(--mut2)}.qkHome b{font-size:24px;font-weight:400;letter-spacing:-.02em}.qkHome span,.qkCh span{font-size:15px;line-height:1.5;color:var(--mut)}.qkHome em{font-style:normal;font-size:14px;color:var(--acc2);font-weight:500;margin-top:8px}
+.qkCh button{padding:16px 18px;border-radius:14px;background:none}.qkCh b{font-size:16px;font-weight:500}.qkCh button[aria-pressed=true]{border-color:var(--acc);background:var(--accSoft);box-shadow:0 0 0 1px var(--acc)}
+.qkRow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:10px 30px}.qkTs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 18px}.qkT{display:flex;align-items:center;gap:10px;min-height:36px;font-size:15px;cursor:pointer}.qkT input{width:18px;height:18px;flex:none;accent-color:var(--acc)}
+.qkTb td{vertical-align:middle}.qkTb small{display:block;color:var(--mut);font-size:14px}.qkTb input{width:110px;font:inherit;font-size:14px;text-align:right;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--input);color:var(--txt)}.qkW{color:var(--terra)}[data-theme=dark] .qkW{color:#e3a184}
+#qkBox .npC{margin-bottom:14px}.qkRh{display:flex;justify-content:space-between;align-items:flex-end;gap:10px 30px;flex-wrap:wrap;margin:22px 0 12px}.qkRh h2{margin:0;font-size:24px;font-weight:400}.qkRg .bx input{flex:0 0 70px;width:70px}.qkNote{margin:0 0 14px}.qkNote b{font-weight:500}
+.qkO{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:14px}.qkO .card{box-shadow:inset 0 4px 0 var(--c);margin:0 0 14px;overflow:hidden}.qkO h3{margin:4px 0 14px;font-size:18px}.qkO dl{margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px 14px}.qkO dt{font-size:14px;color:var(--mut)}.qkO dd{margin:2px 0 0;font-size:22px;letter-spacing:-.02em}.qkO dd small{display:block;font-size:14px;letter-spacing:0;color:var(--mut);line-height:1.4}.qkO .s dd{font-size:16px;letter-spacing:0}
+@media(max-width:900px){.qkTs{grid-template-columns:repeat(2,minmax(0,1fr))}.qkRow{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:620px){.qkHome,.qkCh,.qkTs{grid-template-columns:minmax(0,1fr)}.qkO dl{grid-template-columns:1fr 1fr}.qkO dd{font-size:18px}.qkT{min-height:44px}.npMd{width:100%}.npMd button{flex:1}.qkTb input{width:84px}#qkSg{width:100%}#qkSg button{flex:1;line-height:1.25}}
+/* draw layout */
+#lyS [hidden]{display:none!important}.lyFl{width:max-content;max-width:100%;margin-bottom:10px}.lyTb{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px}.lyTo{margin:0}.lyTo button{min-height:38px;padding:7px 16px}.lyB,.lyX{display:flex;flex-wrap:wrap;gap:6px}.lyB{margin-left:auto}.lyB .btn,.lyX .btn{min-height:36px}.lyB .btn:disabled{opacity:.45;cursor:default}.lySz{display:flex;gap:12px;font-size:14px;align-items:center}
+.lySz input,.lySz select,.lyX select,.lyN input,.lyN select,.lyRow input,.lyRow select{font:inherit;font-size:14px;border:1px solid var(--line);border-radius:8px;background:var(--input);color:var(--txt);padding:6px 8px}.lySz input{width:62px}.lyHint{margin:10px 0;font-size:14px;color:var(--mut);min-height:1.5em}.lyPh{display:none}
+.lyG{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:16px}.lyC{position:relative;height:560px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fbfaf7}.lyC svg{display:block;width:100%;height:100%;touch-action:none;cursor:default;user-select:none;-webkit-user-select:none}.lyC svg:focus-visible{outline:2px solid #5f694b;outline-offset:-2px}.lyC svg[data-t=room],.lyC svg[data-t=win],.lyC svg[data-t=door],.lyC svg[data-t=cal]{cursor:crosshair}.lyC [data-ri]{cursor:move}.lyC svg[data-t=room] [data-ri]{cursor:crosshair}
+.lyC .g1{stroke:#ece8df}.lyC .g5{stroke:#d6d0c3}.lyC .below rect{fill:#8d877b;fill-opacity:.12}.lyC text{font:500 14px Inter,sans-serif;fill:#23231f;text-anchor:middle;pointer-events:none}.lyC .d{font-weight:400;fill:#4c4942}.lyC .m{paint-order:stroke;stroke:#fbfaf7;stroke-width:4px}.lyC .hd{fill:#fff;stroke:#23231f;stroke-width:2}.lyC .sc path{fill:none;stroke:#23231f;stroke-width:2}.lyC .na{pointer-events:none}.lyC .na circle{fill:#fff;stroke:#d6d0c3}.lyC .na path{fill:#23231f}
+.lyE{position:absolute;inset:0;display:grid;place-content:center;text-align:center;font-size:16px;line-height:1.6;color:#5b5850;pointer-events:none}.lyE[hidden]{display:none}
+.lyA>div,#l3I{background:var(--line2);border-radius:14px;padding:14px 16px}.lyA>div+div{margin-top:12px}.lyA h3,#l3I h3{margin:0 0 8px;font-size:16px}.lyA h3:not(:first-child){margin-top:16px}.lyN{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:14px;padding:3px 0}.lyN input{width:72px;text-align:right}.lyN input.wd{width:150px;text-align:left}.lyA dl,#l3I dl{margin:0;font-size:14px}.lyA dl div,#l3I dl div{display:flex;justify-content:space-between;gap:12px;padding:4px 0;border-bottom:1px solid var(--line)}.lyA dt,#l3I dt{color:var(--mut)}.lyA dd,#l3I dd{margin:0;text-align:right}.lyA .npGap{margin:12px 0 0;padding:12px 14px}.lyA .btn[aria-pressed=true]{background:#5f694b;border-color:#5f694b;color:#fff}
+.lyX{align-items:center;gap:8px 18px;margin-top:12px;font-size:14px}.lyBgc,.lyO{display:inline-flex;align-items:center;gap:10px;flex-wrap:wrap}#lyS [aria-invalid=true]{border-color:var(--terra)}
+.lyRow{display:grid;grid-template-columns:1.4fr 1.1fr repeat(4,minmax(0,.8fr)) auto;gap:10px;align-items:end;padding:10px 0;border-bottom:1px solid var(--line2)}.lyRow label{font-size:14px;color:var(--mut);min-width:0}.lyRow input,.lyRow select{display:block;width:100%;margin-top:3px}.lyRow .ac{display:flex;gap:14px;padding-bottom:8px}.lyRow .tyLink{font-size:14px}
+#l3W>h3{font-size:18px;margin:22px 0 4px}.l3T{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-bottom:10px}.l3T .fcPick{margin:0}.l3T .btn{min-height:36px}.l3G{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:16px;align-items:start}.l3C{height:460px;border-radius:14px;overflow:hidden;background:linear-gradient(#dfe6ea,#efece4)}.l3C canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab}.l3C .l3P{height:auto;touch-action:auto;cursor:default}.l3C p{color:#5b5850!important}[data-theme=dark] .l3C{background:linear-gradient(#59636c,#8b8a83)}#l3I .ecLeg{margin-top:12px}
+@media(max-width:1040px){.lyG,.l3G{grid-template-columns:minmax(0,1fr)}.lyA{display:grid;grid-template-columns:1fr 1fr;gap:12px}.lyA>div+div{margin:0}.lyC{height:500px}.lyB{margin-left:0}.lyRow{grid-template-columns:repeat(3,minmax(0,1fr))}.lyB .btn,.lyX .btn,.l3T .btn,.lyTo button{min-height:44px}}
+@media(max-width:620px){.lyTb>.lyTo,.lyHint,.lySz,.lyX>label:first-child,.lyBgc{display:none}.lyPh{display:block;margin:10px 0;font-size:14px;color:var(--mut)}.lyC{height:300px}.lyC svg{touch-action:pan-y}.lyA{grid-template-columns:minmax(0,1fr)}.lyRow{grid-template-columns:1fr 1fr}.l3C{height:320px;}.l3C canvas{touch-action:pan-y}.lyE{font-size:15px}.lyE br{display:none}}
+/* yearly cost charts */
+.cfBar{display:flex;justify-content:space-between;align-items:center;gap:10px 20px;flex-wrap:wrap;margin:4px 0 12px}.cfBar h2{margin:0;font-size:20px;font-weight:400}
+.cfHd{display:flex;justify-content:space-between;align-items:center;gap:10px 20px;flex-wrap:wrap;margin-bottom:8px}.cfHd h2{margin:0}.seg button{padding:7px 14px}.cfWhy b{font-weight:500;color:var(--txt)}
+.cfG{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:26px}.cfC{position:relative;height:400px;min-width:0}.cfC2{height:300px;margin-top:8px}.cfMain{min-width:0}
+.cfKey{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px}.cfKey strong{font-weight:500}
+.cfR{display:flex;align-items:center;gap:14px;margin-top:10px;font-size:15px}.cfR span{white-space:nowrap;min-width:62px}.cfR b{font-weight:500}.cfR input{flex:1;min-width:0;accent-color:var(--acc);height:28px}
+.cfSide>div{background:var(--line2);border-radius:14px;padding:14px 16px}.cfSide>div+div{margin-top:12px}.cfSide span{display:block;color:var(--mut);font-size:14px}.cfSide b{display:block;font-size:24px;font-weight:400;letter-spacing:-.02em;line-height:1.3}.cfSide p{margin:6px 0 0;font-size:14px;line-height:1.5;color:var(--mut)}.cfSide strong{font-weight:500;color:var(--txt)}
+.cfSel ul{list-style:none;margin:8px 0 0;padding:0}.cfSel li{display:flex;align-items:baseline;gap:0;padding:4px 0;font-size:14px}.cfSel em{margin-left:auto;padding-left:10px;font-style:normal;white-space:nowrap}
+.cfBig{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.cfBig button{display:flex;flex-wrap:wrap;align-content:flex-start;justify-content:space-between;gap:2px 10px;text-align:left;font:inherit;font-size:14px;line-height:1.45;border:1px solid var(--line);background:none;color:var(--txt);border-radius:14px;padding:12px 14px;cursor:pointer}.cfBig button:hover{border-color:var(--mut2)}.cfBig button[aria-pressed=true]{border-color:var(--acc);background:var(--accSoft)}.cfBig b{font-weight:500}.cfBig em{font-style:normal;font-variant-numeric:tabular-nums}.cfBig span{flex:1 0 100%;color:var(--mut)}
+.cfT td{vertical-align:middle}.cfT .cg td{background:var(--line2)}.cfT .cg button{font:inherit;font-weight:500;border:0;background:none;color:var(--txt);cursor:pointer;padding:4px 0;white-space:nowrap}.cfT .cg i{display:inline-block;width:18px;font-style:normal}.cfT .cy td:first-child{padding-left:26px;min-width:190px}.cfT .cy small{display:block;color:var(--mut);font-size:14px;line-height:1.35}.lcCf{max-height:560px}.lcCf table.cfT{min-width:1120px}
+@media(max-width:1040px){.cfG{grid-template-columns:minmax(0,1fr)}.cfSide{display:grid;grid-template-columns:1fr 1fr;gap:12px}.cfSide>div+div{margin:0}.cfBig{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.cfSide,.cfBig{grid-template-columns:minmax(0,1fr)}.cfC{height:300px}.cfC2{height:250px}.cfHd .seg{width:100%}.cfHd .seg button{flex:1;padding:8px 6px;line-height:1.25}}
+/* façade pictures */
+.fcPics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.fcPic{background:var(--panel);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 0 0 0 transparent}.fcPic.on{box-shadow:0 0 0 2px var(--acc)}
+.fcIm{position:relative;display:block;width:100%;aspect-ratio:3/2;border:0;padding:0;overflow:hidden;background:#cfd6cc;color:#23231f}button.fcIm{cursor:zoom-in}.fcIm img,.fcIm svg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.fcIm path{fill:rgba(255,255,255,.12);stroke:#fff;stroke-width:5;stroke-dasharray:14 9;stroke-linejoin:round;paint-order:stroke}
+.fcTag,.fcSrc{position:absolute;font-size:14px;line-height:1.3;border-radius:999px;padding:4px 11px;text-align:left}.fcTag{background:#fff;color:#23231f;font-weight:500}.fcSrc{left:4%;bottom:5%;background:rgba(17,19,24,.72);color:#fff}
+.fcIm.miss::after{content:"Picture not found. Check the file name.";position:absolute;inset:0;display:grid;place-items:center;font-size:14px;padding:20px}.fcIm.miss img,.fcIm.miss svg,.fcIm.miss span{display:none}
+button.fcIm:focus-visible{outline:3px solid var(--txt);outline-offset:-3px}
+.fcCap{padding:14px 18px 16px;flex:1}.fcCap h4{margin:0 0 6px;font-size:17px;font-weight:500}.fcCap p{margin:0 0 6px;font-size:14px;line-height:1.5}.fcLine{font-size:15px}.fcLine b{font-weight:500;white-space:nowrap}.fcCap .fcOn{color:var(--acc2);font-weight:500;margin:8px 0 0}
+.dlgBox.wide{width:min(1080px,100%)}.fcIm.big{border-radius:12px;aspect-ratio:3/2;width:min(100%,84vh);margin:0 auto 12px}
+@media(max-width:760px){.fcPics{grid-template-columns:minmax(0,1fr)}.dlg{padding:10px}.dlgBox.wide{padding:18px 14px}}
 </style>
 </head>
 <body>
@@ -1035,11 +1081,13 @@ header .navG button.cmpBtn{border:0;padding:9px 13px;color:var(--txt)}header .na
       </div>
       </div></div>
       <div class="lcPart"><h3 class="lcH"><b>4</b>Replacement schedule and yearly cash flow</h3>
-        <div class="card"><h2>Replacement schedule</h2><p class="hint">Every dot is one replacement. The table lists the same items, with their cost at today's prices.</p><div class="tl" id="tlWrap"></div><div class="lcScroll" style="margin-top:14px"><table class="tbl lcRp cardT" id="rpTbl"></table></div></div>
-        <div class="card" style="margin-top:16px"><h2>Year-by-year cash flow</h2><p class="hint" id="lcCfHint"></p><div class="scroll lcCf" tabindex="0" role="region" aria-label="Year-by-year cash flow"><table class="tbl" id="lcCfTbl"></table></div></div></div>
+        <div class="card"><h2>Replacement schedule</h2><p class="hint">Every dot is one replacement. Colours show the type of element.</p><div class="tl" id="tlWrap"></div><details class="how"><summary>Show details: every item, its life and cost</summary><div class="lcScroll"><table class="tbl lcRp cardT" id="rpTbl"></table></div></details></div>
+        <div class="cf" id="cfPath" style="margin-top:16px"></div>
+        <details class="how card"><summary>Show the full table</summary><p class="hint" id="lcCfHint"></p><div class="scroll lcCf" tabindex="0" role="region" aria-label="Year-by-year cash flow"><table class="tbl cfT" id="lcCfTbl"></table></div></details></div>
     </section>
     <section class="psec" id="sec-facade">
       <div class="secHead"><h2>Façade LCCA (green façade and Low-E glass)</h2><p>Do the two façade upgrades pay back through lower air-conditioning bills? This is separate from the whole-building LCC, and is the same for both options.</p></div>
+      <div class="lcPart"><h3 class="lcH">What changes on the façade</h3><div class="fcPics" id="fcPics"></div></div>
       <div class="lcPart"><h3 class="lcH"><b>1</b>Result</h3>
         <p class="fcSay" id="fcSay" aria-live="polite"></p>
         <div class="card"><div class="lcScroll"><table class="tbl fcT stk" id="fcRes"></table></div></div>
@@ -1109,7 +1157,7 @@ header .navG button.cmpBtn{border:0;padding:9px 13px;color:var(--txt)}header .na
 <section class="tab" id="tab-lcc">
   <div class="wrap">
     <div class="tyHead"><div><div class="lccT"><h1>LCC calculator</h1><button class="btn" id="lccPdfBtn" type="button"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg>Export PDF</button></div><p>Change an input to see what it does to the cost.</p></div>
-      <div class="tyTabs" role="tablist" aria-label="Calculator"><button role="tab" data-tp="lcc-1">Main inputs</button><button role="tab" data-tp="lcc-2">All rates and cycles</button><button role="tab" data-tp="lcc-3">Result tables</button><button role="tab" data-tp="lcc-4">What if</button></div></div>
+      <div class="tyTabs" role="tablist" aria-label="Calculator"><button role="tab" data-tp="lcc-1">Main inputs</button><button role="tab" data-tp="lcc-2">All rates and cycles</button><button role="tab" data-tp="lcc-3">Yearly costs and tables</button><button role="tab" data-tp="lcc-4">What if</button></div></div>
     <div class="liveBar" id="liveBar">
       <div class="lbFigs">
         <div class="lb" data-lb="npvA"><span class="l">Option 1: <span class="kN">50</span>-year cost (NPV)</span><b></b><i class="d"></i></div>
@@ -1151,20 +1199,20 @@ header .navG button.cmpBtn{border:0;padding:9px 13px;color:var(--txt)}header .na
     </div>
     </div>
     <div class="tyPanel" id="lcc-3">
+    <div class="cfBar"><h2>Yearly cash flow</h2><div class="flex"><div class="seg" id="cfSeg"><button data-o="A">Option 1</button><button data-o="B" class="on">Option 2</button></div><button class="btn" id="csvBtn"><svg class="ic" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg>Export CSV</button></div></div>
+    <div class="cf" id="cfCalc"></div>
+    <details class="how card"><summary>Show the full table</summary>
+      <p class="hint">Money of each year, for the option chosen above. Incentives and residual value are credits, shown with a minus. Present value = cost of year × discount factor.</p>
+      <div class="scroll lcCf" tabindex="0" role="region" aria-label="Year-by-year cash flow"><table class="tbl cfT" id="cfTbl"></table></div>
+    </details>
     <div class="grid2">
       <div class="card"><h2>Outputs</h2><table class="out stk" id="outTbl"></table><div id="recBox"></div><div id="warnBox"></div></div>
       <div class="card"><h2>Build cost build-up</h2><table class="out stk" id="capTbl"></table></div>
     </div>
     <div class="card">
       <div class="flex" style="justify-content:space-between"><h2 style="margin:0">Replacement schedule</h2><div class="seg" id="schSeg"><button data-o="A">Option 1</button><button data-o="B" class="on">Option 2</button></div></div>
-      <p class="hint" style="margin-top:6px">Every cycle repeats across the study period (e.g. a 15-yr item → yrs 15, 30, 45). Events in year n are excluded because the residual value covers them.</p>
-      <div class="scroll" style="max-height:360px"><table class="tbl cardT" id="schTbl"></table></div>
-    </div>
-    <div class="card">
-      <div class="flex" style="justify-content:space-between"><h2 style="margin:0">Year-by-year cash flow</h2>
-        <div class="flex"><div class="seg" id="cfSeg"><button data-o="A">Option 1</button><button data-o="B" class="on">Option 2</button></div><button class="btn" id="csvBtn"><svg class="ic" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg>Export CSV</button></div></div>
-      <p class="hint" style="margin-top:6px">Costs are positive. Incentives are negative (credits). On the standard basis the last year includes the end-of-life cost. With it switched off, that column is the residual value (a credit). PV = net × DF. Highlighted rows have replacement events.</p>
-      <div class="scroll"><table class="tbl" id="cfTbl"></table></div>
+      <p class="hint" style="margin-top:6px">Every cycle repeats across the study period (e.g. a 15-yr item → yrs 15, 30, 45). Nothing is replaced in the last year.</p>
+      <details class="how"><summary>Show details: every item and its years</summary><div class="scroll" style="max-height:360px"><table class="tbl cardT" id="schTbl"></table></div></details>
     </div>
     </div>
     <div class="tyPanel" id="lcc-4">
@@ -1312,6 +1360,9 @@ header .navG button.cmpBtn{border:0;padding:9px 13px;color:var(--txt)}header .na
   <div class="wrap np">
     <div class="npTop"><div class="tyHead"><div><h1>New project</h1><p>Enter your own building and get the same calculations. The RKS 1 pages do not change.</p></div></div>
       <div class="flex npBtns"><button type="button" class="btn" data-npa="example">Load RKS 1 example</button><button type="button" class="btn" data-npa="blank">Start blank</button><button type="button" class="btn" data-npa="save">Save project file</button><button type="button" class="btn" data-npa="open">Open project file</button><input type="file" id="npFile" accept=".json,application/json" hidden></div></div>
+    <div class="tyTabs npMd" id="npMd" role="group" aria-label="Type of estimate"><button type="button" data-nm="quick">Quick estimate</button><button type="button" data-nm="detail">Detailed estimate</button></div>
+    <div class="qkHome" id="npHome"><button type="button" data-nm="quick"><b>Quick estimate</b><span>For an early idea. You only need the size, or a simple layout.</span><em>About 9 boxes, results at once</em></button><button type="button" data-nm="detail"><b>Detailed estimate</b><span>For a project with quantities and prices. Nine steps, each value is yours.</span><em>Nine steps</em></button></div>
+    <div id="qkBox"></div>
     <nav class="npBar" aria-label="New project steps"><div class="npPg" aria-hidden="true"><i id="npFill"></i></div><ol id="npSteps"></ol><div class="npCt"><span id="npCount"></span><span id="npStat"></span></div></nav>
     <div id="npMsg" class="npMsg" role="status" aria-live="polite" hidden></div>
     <div class="secHead npSh"><h2 id="npH" tabindex="-1"></h2><p id="npP"></p></div>
@@ -1336,7 +1387,7 @@ const CA='#d6a456', CB='#7f8a68', CU='#6e9bcb';   // display colours only (soft 
 const REDUCED=matchMedia('(prefers-reduced-motion: reduce)');
 
 /* ===================== DEFAULT PARAMETERS ===================== */
-const A_='ASSUMPTION', S_='SOURCED';
+const A_='ASSUMPTION', S_='SOURCED', E_='ESTIMATE';   // ESTIMATE: worked out by the quick estimate in New project
 const OPN={A:'Option 1: Demolition and new build',B:'Option 2: Adaptive reuse'};   // the one full name of each option
 const ON=o=>o==='A'?'1':o==='B'?'2':o;   // option names as in the Group 4 report: 1 = demolition and new build, 2 = adaptive reuse
 const GITA27=28669.55+12650;   // items on the proposed 2027 GITA list (BQ Bill 7 rainwater harvesting, Bill 8 EV chargers)
@@ -2561,9 +2612,7 @@ function renderSchedule(){const o=S.schOpt;$$('#schSeg button').forEach(b=>b.cla
   $('#schTbl').innerHTML=`<tr><th>Layer</th><th>Item</th><th class="n">Cost per event (today RM)</th><th class="n">kgCO₂e per event</th><th>Years</th></tr>`+
    Object.entries(by).sort((a,b)=>a[1].L-b[1].L).map(([k,v])=>`<tr><td>${v.L}</td><td>${k}</td><td class="n">${f0(v.cost)}</td><td class="n">${f0(v.ec)}</td><td>${v.yrs.join(', ')}</td></tr>`).join('');}
 function renderCF(){const o=S.cfOpt;$$('#cfSeg button').forEach(b=>b.classList.toggle('on',b.dataset.o===o));
-  const R=RES[o];let h=`<tr><th>Yr</th><th class="n">Build cost</th><th class="n">Energy</th><th class="n">${S.P.stdOn?'Maint. + water':'Maint.'}</th><th class="n">Replacements</th><th class="n">Incentives</th><th class="n">${resL('Residual','End of life')}</th><th class="n">Net</th><th class="n">DF</th><th class="n">PV</th><th class="n">Cum. PV</th><th class="n">Carbon tCO₂e (cum.)</th><th>Events</th></tr>`;
-  R.rows.forEach(x=>{h+=`<tr class="${x.ev.length?'evrow':''}"><td>${x.t}</td><td class="n">${x.capex?f0(x.capex):''}</td><td class="n">${f0(x.energy)}</td><td class="n">${f0(x.maint)}</td><td class="n">${x.repl?f0(x.repl):''}</td><td class="n">${x.inc?f0(x.inc):''}</td><td class="n">${x.res?f0(x.res):''}</td><td class="n">${f0(x.net)}</td><td class="n">${x.df.toFixed(4)}</td><td class="n">${f0(x.pv)}</td><td class="n"><b>${f0(x.cum)}</b></td><td class="n">${t1(x.cumC)}</td><td style="font-size:14px">${x.ev.map(e=>e.name).join('; ')}</td></tr>`;});
-  $('#cfTbl').innerHTML=h;}
+  cfTable($('#cfTbl'),RES[o],true);}
 function renderDashStats(){const A=RES.A,B_=RES.B,P=S.P;
   $('#dashStats').innerHTML=[['Upfront embodied, Option 1',`${t1(A.upfrontEC)} tCO₂e`,`${f0(A.upfrontEC/P.gfa)} kgCO₂e/m² GFA`],['Upfront embodied, Option 2',`${t1(B_.upfrontEC)} tCO₂e`,`${f0(B_.upfrontEC/P.gfa)} kgCO₂e/m² GFA`],
    ['Carbon saved by retention',`${((A.upfrontEC-B_.upfrontEC)/A.upfrontEC*100).toFixed(0)}%`,`${t1(A.upfrontEC-B_.upfrontEC)} tCO₂e upfront`],['Whole-life carbon parity',RES.cbe?`yr ${RES.cbe}`:'none in period',RES.cbe?'operational savings of Option 1 catch up':`Option 2 lower over all ${A.n} yrs`]]
@@ -2843,6 +2892,22 @@ function renderLCCA(o,R){const n=R.n,W=Math.max(320,Math.min(1000,innerWidth-90)
   $('#rpTbl').innerHTML=`<tr><th>Component</th><th>Service life</th><th>Years replaced</th><th class="n">Cost each, today</th><th class="n">Present value</th></tr>`+Object.values(g).sort((a,b)=>a.yrs[0]-b.yrs[0]||b.pv-a.pv)
     .map(r=>{const i=evInfo(r.e);return`<tr><td>${esc(evCap(evNm(r.e)))}</td><td>${i.life} ${tagH(A_)}</td><td>${r.yrs.join(', ')}</td><td class="n">${rm(r.e.cost)} ${tagH(i.tag)}</td><td class="n">${rm(r.pv)}</td></tr>`;}).join('')+
     `<tr class="tot"><td>Total</td><td></td><td>${R.ev.length} replacements</td><td class="n">${rm(tdT)}</td><td class="n">${rm(pvT)}</td></tr>`;}
+/* ---------- yearly cash flow: one colour per cost, used by the breakdown bar and the charts ---------- */
+const CFC={energy:'#6b7556',water:'#6e9bcb',maint:'#d6a456',repl:'#b4653f',res:'#5b6b7d',inc:'#a7b38d'};
+// one row of the engine's cash flow, split into its parts (maintenance without water)
+const cfParts=(x,std)=>[['energy','Electricity',x.energy],['water','Water',x.water||0],['maint','Maintenance',x.maint-(x.water||0)],['repl','Renewals and replacements',x.repl],['res',std?'End of life':'Residual value (credit)',x.res],['inc','Incentives (credit)',x.inc]];
+const cfNice=e=>evCap(evNm(e).split(':')[0].replace(/\s*\(.*$/,''));   // short name, without the long description
+// full table in blocks of 5 years; each block opens to show its years
+function cfTable(tb,R,more){const n=R.n,std=R.std,q=v=>Math.abs(v)<.5?'':f0(v).replace('-','−'),any=k=>R.rows.some(x=>Math.abs(x[k]||0)>=.5),open=tb._open||(tb._open=new Set());
+  const C=[['Build cost',x=>x.capex],['Electricity',x=>x.energy],...(any('water')?[['Water',x=>x.water||0]]:[]),['Maintenance',x=>x.maint-(x.water||0)],['Renewals',x=>x.repl],[std?'End of life':'Residual value',x=>x.res],...(any('inc')?[['Incentives',x=>x.inc]]:[]),
+    ['Cost of year',x=>x.net],['Discount factor',x=>x.df,'df'],['Present value',x=>x.pv],['Total so far (present value)',x=>x.cum,'last'],...(more?[['Carbon so far, tCO₂e',x=>x.cumC,'co']]:[])];
+  const cells=rs=>C.map(([,f,k])=>{const l=rs[rs.length-1];return`<td class="n">${k==='df'?(rs.length>1?'':f(l).toFixed(4)):k==='last'?`<b>${f0(f(l))}</b>`:k==='co'?t1(f(l)):q(rs.reduce((a,x)=>a+f(x),0))}</td>`;}).join('');
+  let h=`<thead><tr><th>Year</th>${C.map(c=>`<th class="n">${c[0]}</th>`).join('')}</tr></thead><tbody><tr><td>Year 0</td>${cells([R.rows[0]])}</tr>`;
+  for(let a=1;a<=n;a+=5){const b=Math.min(n,a+4),rs=R.rows.slice(a,b+1),on=open.has(a);
+    h+=`<tr class="cg"><td><button type="button" data-cg="${a}" aria-expanded="${on}"><i aria-hidden="true">${on?'−':'+'}</i>${a===b?`Year ${a}`:`Years ${a} to ${b}`}</button></td>${cells(rs)}</tr>`;
+    if(on)h+=rs.map(x=>{const ev=x.ev.filter(e=>e.cost>0);return`<tr class="cy${ev.length?' evrow':''}"><td>Year ${x.t}${ev.length?`<small>${ev.map(e=>esc(cfNice(e))).join(', ')}</small>`:''}</td>${cells([x])}</tr>`;}).join('');}
+  tb.innerHTML=h+`<tr class="tot"><td>Total</td>${cells(R.rows)}</tr></tbody>`;
+  tb.onclick=e=>{const b=e.target.closest('[data-cg]');if(!b)return;const a=+b.dataset.cg;if(open.has(a))open.delete(a);else open.add(a);cfTable(tb,R,more);const f=tb.querySelector(`[data-cg="${a}"]`);if(f)f.focus({preventScroll:true});};}
 function renderLCCsec(o,R){const P=S.P,other=RES[o==='A'?'B':'A'],d=R.npv-other.npv,n=R.n,std=R.std;
   $$('#sec-lcc .kN').forEach(x=>x.textContent=n);
   $('#lccK').innerHTML=kpiH(`${n}-year cost (NPV)`,rm(R.npv),`present value · ${d<=0?'▼':'▲'} ${rm(Math.abs(d))} vs Option ${ON(other.opt)}`)+kpiH('Annual equivalent',rm(R.ann)+'<small style="font-size:14px">/yr</small>','the same total as an equal yearly amount')+
@@ -2852,9 +2917,9 @@ function renderLCCsec(o,R){const P=S.P,other=RES[o==='A'?'B':'A'],d=R.npv-other.
     {l:'Electricity',s:`${f0(R.en.kwh)} kWh a year from the grid`,y:rm(e0),v:R.pvs.energy,c:'#6b7556',tc:'#fff'}];
   if(std)B.push({l:'Water',s:'water and sewerage',y:rm(w0),v:wPV,c:'#6e9bcb',tc:'#fff'});
   B.push({l:'Maintenance',s:std?'scheduled work, labour only':'% of replacement value plus services',y:rm(R.maintAnnual-w0),v:R.pvs.maint-wPV,c:'#d6a456',tc:'#23231f'},
-    {l:'Renewals and replacements',s:`${R.ev.length} replacements`,y:rm(rs/n)+'<small>average</small>',v:R.pvs.repl,c:'#dccbaa',tc:'#23231f'},
-    std?{l:'End of life',s:`demolition and disposal, less scrap, in year ${n}`,y:rm(+P.eolStd||0)+'<small>once</small>',v:R.pvs.res,c:'#8a5a44',tc:'#fff'}
-       :{l:'Residual value (credit)',s:`value left in year ${n}`,y:'once',v:R.pvs.res,c:'#8a5a44',tc:'#fff'});
+    {l:'Renewals and replacements',s:`${R.ev.length} replacements`,y:rm(rs/n)+'<small>average</small>',v:R.pvs.repl,c:CFC.repl,tc:'#fff'},
+    std?{l:'End of life',s:`demolition and disposal, less scrap, in year ${n}`,y:rm(+P.eolStd||0)+'<small>once</small>',v:R.pvs.res,c:CFC.res,tc:'#fff'}
+       :{l:'Residual value (credit)',s:`value left in year ${n}`,y:'once',v:R.pvs.res,c:CFC.res,tc:'#fff'});
   if(P.gitaOn||P.gtfsOn)B.push({l:'Incentives (credit)',s:[P.gitaOn?'GITA':'',P.gtfsOn?'GTFS':''].filter(Boolean).join(' + '),y:'varies',v:R.pvs.inc,c:'#a7b38d',tc:'#23231f'});
   const pos=B.reduce((a,p)=>a+Math.max(0,p.v),0)||1,pct=v=>(v/(R.npv||1)*100).toFixed(1)+'%';
   $('#stack').innerHTML=B.filter(p=>p.v>0).map(p=>`<i style="flex-basis:${(p.v/pos*100).toFixed(2)}%;background:${p.c};color:${p.tc}" title="${p.l}: ${rm(p.v)}">${p.v/pos>.07?(p.v/pos*100).toFixed(0)+'%':''}</i>`).join('');
@@ -2865,11 +2930,8 @@ function renderLCCsec(o,R){const P=S.P,other=RES[o==='A'?'B':'A'],d=R.npv-other.
   $('#lcLimits').innerHTML=std?`<b>Limits of this LCC</b><ul><li>Maintenance is labour only, priced at the minimum wage. Materials and contractor charges are not included.</li><li>Gas, insurance, licences and waste collection are excluded because there are no quotations.</li><li>Service lives and the year ${P.renewYear} renewal are assumptions, not survey results.</li></ul>`
     :`<b>What-if model.</b> The Group 4 standard basis is switched off, so these figures do not match the Excel LCC.`;
   // yearly cash flow: the same rows the engine adds up, in the money of each year
-  const inc=P.gitaOn||P.gtfsOn,q=v=>Math.abs(v)<.5?'':f0(v).replace('-','−'),sum=k=>R.rows.reduce((a,x)=>a+(+x[k]||0),0),tm=sum('water');
   $('#lcCfHint').innerHTML=`RM in the money of each year, then discounted to present value. The last "Total so far" equals the LCC: <b>${rm(R.npv)}</b>.`;
-  $('#lcCfTbl').innerHTML=`<tr><th>Year</th><th class="n">Build</th><th class="n">Electricity</th>${std?'<th class="n">Water</th>':''}<th class="n">Maintenance</th><th class="n">Replacements</th><th class="n">${std?'End of life':'Residual'}</th>${inc?'<th class="n">Incentives</th>':''}<th class="n">Cost of year</th><th class="n">Discount factor</th><th class="n">Present value</th><th class="n">Total so far</th></tr>`+
-    R.rows.map(x=>`<tr class="${x.ev.length?'evrow':''}"${x.ev.length?` title="${esc(x.ev.map(evNm).join('; '))}"`:''}><td>${x.t}</td><td class="n">${q(x.capex)}</td><td class="n">${q(x.energy)}</td>${std?`<td class="n">${q(x.water)}</td>`:''}<td class="n">${q(x.maint-(x.water||0))}</td><td class="n">${q(x.repl)}</td><td class="n">${q(x.res)}</td>${inc?`<td class="n">${q(x.inc)}</td>`:''}<td class="n">${f0(x.net)}</td><td class="n">${x.df.toFixed(4)}</td><td class="n">${f0(x.pv)}</td><td class="n"><b>${f0(x.cum)}</b></td></tr>`).join('')+
-    `<tr class="tot"><td>Total</td><td class="n">${q(sum('capex'))}</td><td class="n">${q(sum('energy'))}</td>${std?`<td class="n">${q(tm)}</td>`:''}<td class="n">${q(sum('maint')-tm)}</td><td class="n">${q(sum('repl'))}</td><td class="n">${q(sum('res'))}</td>${inc?`<td class="n">${q(sum('inc'))}</td>`:''}<td class="n">${f0(sum('net'))}</td><td></td><td class="n">${f0(sum('pv'))}</td><td class="n">${f0(R.npv)}</td></tr>`;}
+  cfTable($('#lcCfTbl'),R);}
 /* ===================== FAÇADE LCCA (Part 3 workbook: RKS1_Part3_LCCA_OTTV_final.xlsx) =====================
    Separate from the whole-building LCC: it reads nothing from S/RES and changes nothing in them. */
 const OTTVF={wall:15,glass:6,solar:194};
@@ -2899,6 +2961,17 @@ const FCI=[
   {k:'r',l:'Discount rate',u:'%',d:2.75,dp:3,min:0,max:30,tag:S_,h:'Group 4 report, nominal'},
   {k:'e',l:'Electricity price escalation',u:'% a year',d:1.9,dp:3,min:0,max:30,tag:S_,h:'Group 4 report'},
   {k:'n',l:'Study period',u:'years',d:50,dp:0,min:1,max:100,int:1,tag:S_,h:'Whole years, 1 to 100'}];
+/* ---------- FAÇADE PICTURES: change them here ----------
+   To use your own site photo:
+   1. put the photo in the images folder, for example images/my_front.jpg
+   2. type that name after "file:" below
+   3. change photo:false to photo:true. The label then says "Site photo" and the drawn marks are hidden, because they fit the old picture only. */
+const FCPICS=[
+  {file:'hero_existing.jpg',     photo:false, title:'Before: the existing house',       note:'Clear glass and plain walls.'},
+  {file:'green_y00.jpg',         photo:false, title:'Strategy 1: green façade',         note:'Climbing plants on a steel frame, on the west wall. The timber fins on the right are not part of this strategy.',
+    mark:'<svg viewBox="0 0 960 640" aria-hidden="true"><path d="M318 76 354 70 354 230 650 206 650 2 714 2 714 634 650 624 650 268 354 290 354 540 318 534Z"/></svg><span class="fcTag" style="left:4%;top:7%">14 m² green façade</span>'},
+  {file:'facade_lowe_glass.jpg', photo:false, title:'Strategy 2: Low-E glass',          note:'All 20 windows and 3 sliding doors change. The glass is coloured blue here to show where. The timber fins (hidden here) and solar panels are not part of this strategy.',
+    mark:'<span class="fcTag" style="left:4%;top:7%">Blue = new Low-E glass</span>'}];
 const FKEY='arlcc_facade_v1',FCN=['Strategy 1','Strategy 2','Combined'],FCL=['green façade','Low-E glass','both'];
 let FS={},fcSel=2,fcReady=false;   // FS holds changed inputs only
 const fcV=k=>FS[k]!=null?FS[k]:FCI.find(i=>i.k===k).d, fcShow=i=>String(+(+fcV(i.k)).toFixed(i.dp));
@@ -2921,7 +2994,18 @@ function fcInit(){if(fcReady)return;fcReady=true;
   $('#fcReset').onclick=()=>{FS={};fcSave();fill();renderFacade();};
   $('#fcPick').innerHTML=FCN.map((x,i)=>`<button data-fs="${i}">${x}: ${FCL[i]}</button>`).join('');
   $('#fcPick').onclick=ev=>{const b=ev.target.closest('[data-fs]');if(b){fcSel=+b.dataset.fs;renderFacade();}};}
-function renderFacade(){fcInit();const X=fcCalc(),n=X[0].n,q=(v,d)=>v.toLocaleString('en-MY',{minimumFractionDigits:d,maximumFractionDigits:d}),ch=k=>FS[k]!=null,tar=fcV('tar'),r=fcV('r'),e=fcV('e');
+// picture row: built once, then only the figures under each picture are refreshed
+const fcPicTag=p=>`<span class="fcSrc">${p.photo?'Site photo':'3D render, not a photo'}</span>`;
+function fcPicLine(i){const o=FCX.ottv[i].toFixed(2);if(!i)return`No extra build cost. OTTV <b>${o} W/m²</b>.`;const x=fcCalc()[i-1];return`Extra build cost <b>${rm(x.capex)}</b>. Saves <b>${rm(x.save)}</b> a year. OTTV <b>${o} W/m²</b>.`;}
+function fcPicOpen(i){const p=FCPICS[i];if(i){fcSel=i-1;renderFacade();}
+  dlg(p.title,`<div class="fcIm big"><img src="${p.file}" alt="${esc(p.title)}">${p.photo?'':p.mark||''}${fcPicTag(p)}</div><p class="fcLine">${fcPicLine(i)}</p><p class="muted" style="margin:4px 0 0">${p.note}</p>${i?'<div class="flex" style="margin-top:14px"><button class="btn pri" id="fcToCh">See its savings chart</button></div>':''}`,true);
+  if(i)$('#fcToCh').onclick=()=>{closeDlg();$('#fcPick').scrollIntoView({block:'center',behavior:REDUCED.matches?'instant':'smooth'});};}
+function renderFcPics(){const box=$('#fcPics');
+  if(!box.firstChild){box.innerHTML=FCPICS.map((p,i)=>`<article class="fcPic"><button type="button" class="fcIm" data-fcp="${i}" aria-label="${esc(p.title)}: open a bigger picture${i?' and show it in the chart':''}"><img src="${p.file}" alt="" loading="lazy">${p.photo?'':p.mark||''}${fcPicTag(p)}</button><div class="fcCap"><h4>${p.title}</h4><p class="fcLine"></p><p class="muted">${p.note}</p><p class="fcOn" hidden>Shown in the chart below</p></div></article>`).join('');
+    box.onclick=e=>{const b=e.target.closest('[data-fcp]');if(b)fcPicOpen(+b.dataset.fcp);};
+    box.querySelectorAll('img').forEach(m=>m.onerror=()=>{m.closest('.fcIm').classList.add('miss');});}
+  [...box.children].forEach((a,i)=>{a.querySelector('.fcLine').innerHTML=fcPicLine(i);const on=i>0&&fcSel===i-1;a.classList.toggle('on',on);a.querySelector('.fcOn').hidden=!on;});}
+function renderFacade(){fcInit();renderFcPics();const X=fcCalc(),n=X[0].n,q=(v,d)=>v.toLocaleString('en-MY',{minimumFractionDigits:d,maximumFractionDigits:d}),ch=k=>FS[k]!=null,tar=fcV('tar'),r=fcV('r'),e=fcV('e');
   FCI.forEach(i=>{$('#fc_'+i.k).classList.toggle('mod',ch(i.k));$('#fct_'+i.k).innerHTML=ch(i.k)?'<b>Your value</b>':tagH(i.tag);});
   const bad=$$('#fcIn [aria-invalid]').length,m=Object.keys(FS).length;$('#fcReset').disabled=!m&&!bad;
   $('#fcMsg').textContent=bad?'Fix the marked box. The results still use its last correct value.':m?`${m} ${m===1?'input':'inputs'} changed. Only this section is affected.`:'These inputs change this section only, not the whole-building LCC.';
@@ -3054,8 +3138,9 @@ async function saveFile(name,data){const d=await dlNS();
     if(c==='rate_limited'){dlg('A save is already waiting','<p>Finish or close the save prompt that is already open, then try again.</p>');return true;}
     if(c==='host_unavailable'){dlg('Saving isn\u2019t available in this app','<p>This Claude app can\u2019t save files. Open the page in a browser or on a computer to download it.</p>');return true;}
     return false;}}
-function dlg(title,html){const o=$('#dlg');$('#dlgH').textContent=title;$('#dlgB').innerHTML=html;o.hidden=false;$('#dlg .dlgX').focus();}
-function closeDlg(){$('#dlg').hidden=true;$('#dlgB').innerHTML='';}
+let dlgFrom=null;   // the button that opened the box gets the focus back
+function dlg(title,html,wide){const o=$('#dlg');if(o.hidden)dlgFrom=document.activeElement;$('#dlg .dlgBox').classList.toggle('wide',!!wide);$('#dlgH').textContent=title;$('#dlgB').innerHTML=html;o.hidden=false;$('#dlg .dlgX').focus();}
+function closeDlg(){$('#dlg').hidden=true;$('#dlgB').innerHTML='';if(dlgFrom&&dlgFrom.isConnected)dlgFrom.focus({preventScroll:true});dlgFrom=null;}
 async function copyText(t,ta,btn){let ok=false;
   try{await navigator.clipboard.writeText(t);ok=true;}catch(_){}
   if(!ok&&ta){ta.focus();ta.select();try{ok=document.execCommand('copy');}catch(_){}}
@@ -3182,7 +3267,7 @@ function lccReport(){const A=RES.A,B=RES.B,P=S.P,ch=lccChanged(),d=B.npv-A.npv,b
 // the same report as HTML, for views that cannot save a file (read it there or print it)
 function lccSheet(b){return b.map(x=>x.t==='title'?`<h1>${esc(x.x)}</h1>`:x.t==='h'?`<h2>${esc(x.x)}</h2>`:x.t==='p'?`<p>${esc(x.x)}</p>`:
   x.t==='band'?`<div class="rec">${x.figs.map(f=>`${esc(f[0])}: <b>${esc(f[1])}</b> (${esc(f[2])})`).join('<br>')}</div>`:
-  x.t==='t'?`<div style="overflow-x:auto"><table>${x.rows.map(r=>`<tr>${r.c.map((c,i)=>{const g=r.h?'th':'td';return`<${g}${i?' class="n"':''}>${r.b?'<b>':''}${esc(c)}${r.b?'</b>':''}</${g}>`;}).join('')}</tr>`).join('')}</table></div>`:
+  x.t==='img'?`<p><img src="${x.src}" alt="${esc(x.x)}" style="max-width:640px"><br>${esc(x.x)}</p>`:x.t==='t'?`<div style="overflow-x:auto"><table>${x.rows.map(r=>`<tr>${r.c.map((c,i)=>{const g=r.h?'th':'td';return`<${g}${i?' class="n"':''}>${r.b?'<b>':''}${esc(c)}${r.b?'</b>':''}</${g}>`;}).join('')}</tr>`).join('')}</table></div>`:
   x.t==='chart'?(x.series?'<p>The total cost chart is on the Results step.</p>':CH.calc&&CH.calc.canvas.offsetParent&&CH.calc.canvas.width?`<img src="${CH.calc.toBase64Image()}" alt="Cumulative discounted cost of both options">`:'<p>See the Cumulative LCC chart on the Main inputs tab.</p>'):'').join('');}
 async function lccPDF(b,foot){if(!(window.jspdf&&window.jspdf.jsPDF))await loadScript(JSPDF);
   const {jsPDF}=window.jspdf,d=new jsPDF({unit:'mm',format:'a4'}),M=15,W=180,PT=0.3528,END=280;let y=M;
@@ -3195,6 +3280,7 @@ async function lccPDF(b,foot){if(!(window.jspdf&&window.jspdf.jsPDF))await loadS
     p(x){const c=x.k==='mut'?MUT:x.k==='amb'?AMB:INK;font(9.2,'normal',c);const L=d.splitTextToSize(pdfTx(x.x),W),h=L.length*9.2*PT*1.3;need(h+2);font(9.2,'normal',c);d.text(L,M,y+9.2*PT);y+=h+2;},
     band(x){need(26);y+=1;d.setFillColor(...INK);d.roundedRect(M,y,W,22,3,3,'F');x.figs.forEach((f,i)=>{const X=M+7+i*58;font(8,'normal',[205,201,192]);d.text(pdfTx(f[0]),X,y+6);font(14,'bold',[255,255,255]);d.text(pdfTx(f[1]),X,y+12.6);font(8,'normal',[205,201,192]);d.text(pdfTx(f[2]),X,y+17.6);});y+=25;},
     page(){d.addPage();y=M;},
+    img(x){const h=x.w*x.r;need(h+9);font(9,'bold');d.text(pdfTx(x.x),M,y+4);y+=6;d.addImage(x.src,'JPEG',M,y,x.w,h);d.setDrawColor(...LINE);d.setLineWidth(.3);d.rect(M,y,x.w,h);y+=h+4;},
     t(x){const X=[];x.w.reduce((a,w,i)=>(X[i]=a,a+w),M);const pad=x.num?.5:1.8;
       const row=(r,i)=>{const st=r.h||r.b?'bold':'normal',s=r.h?x.size-.6:x.size;font(s,st,r.h?MUT:INK);
         const L=r.c.map((c,k)=>d.splitTextToSize(pdfTx(c),x.w[k]-1.5)),h=Math.max(...L.map(l=>l.length))*s*PT*1.3+pad+.6;
@@ -3485,7 +3571,7 @@ tryAutoGLB();
     el('agRange').setAttribute('aria-valuetext',`Year ${y}, total so far ${rm(D.R.rows[y].cum)}`);
     const cur=current();
     document.querySelectorAll('#agDots button,#agRows .agLbl').forEach(d=>{const t=+d.dataset.t;d.classList.toggle('past',t<=y);d.classList.toggle('on',!!cur&&t===cur.t);});
-    money();report(cur);
+    money();report(cur);if(window.cfYear)cfYear(y);
   }
   function report(e){
     const D=A.D,box=el('agReport');
@@ -3506,6 +3592,8 @@ tryAutoGLB();
     const b=el('agPlay');b.textContent='❚❚ Pause';b.setAttribute('aria-pressed','true');
     A.timer=setInterval(()=>{if(A.y>=A.D.n){stop();return;}setYear(A.y+1);},320);}
   el('agPlay').onclick=play;
+  // the yearly cost charts share this year, so both always show the same one
+  window.agApi={year:y=>{stop();setYear(y);},now:()=>A.y,short:e=>{const g=[...GROUPS,FACADE].find(g=>g.ids.includes(e.id));return g?g.short:'Other';}};
   el('agReport').addEventListener('click',e=>{const b=e.target.closest('[data-ev]');if(!b)return;stop();A.sel=+b.dataset.ev;update();const f=el('agReport').querySelector('[aria-pressed=true]');if(f)f.focus();});
   const _sp=showPage;showPage=function(){const r=_sp.apply(this,arguments);try{if(A.D&&A.D.o!==OPT()){stop();A.y=0;A.sel=null;render();}else if(A.timer&&!el('aging').offsetParent)stop();}catch(err){console.error(err);}return r;};
   el('agReset').onclick=()=>{stop();setYear(0);};
@@ -4145,28 +4233,29 @@ function npExample(){const d=k=>String(pOf(k).d),A=A_,S1=S_,GB={'Bill 2':'build'
     FCD.s1.concat(FCD.s2).forEach(q=>x.r.fac.push(R({n:q[1],g:q[0][0],q:q[2],u:q[3],rt:q[4]},q[5])));x.r.fac.push(R({n:'Less: repair of existing windows, not needed',g:2,q:1,u:'sum',rt:-FCD.credit},A));return x;};
   return{v:1,p:{name:'RKS 1 café (example)',loc:'Seksyen 16, Universiti Malaya',btype:'Café with event space',gfa:d('gfa'),age:d('age'),base:'2026',n:d('n'),r:d('r'),e:d('e'),ee:d('tariffEsc')},t:{gfa:A,age:S1,base:S1,n:S1,r:S1,e:S1,ee:S1},opts:[mk('A','Demolish and new build','demo'),mk('B','Adaptive reuse','reuse')]};}
 /* reads a project from storage or a file: unknown keys are dropped, sizes are limited */
-function npClean(x){if(!x||typeof x!=='object'||!x.p||typeof x.p!=='object'||!Array.isArray(x.opts)||!x.opts.length)return null;const s=(v,m=200)=>typeof v==='string'||typeof v==='number'?String(v).slice(0,m):'',tg=v=>v===S_?S_:A_,out=npBlank(),t=x.t||{};
+function npClean(x){if(!x||typeof x!=='object'||!x.p||typeof x.p!=='object'||!Array.isArray(x.opts)||!x.opts.length)return null;const s=(v,m=200)=>typeof v==='string'||typeof v==='number'?String(v).slice(0,m):'',tg=v=>v===S_||v===E_?v:A_,out=npBlank(),t=x.t||{};
   NPP.forEach(f=>{const v=s(x.p[f.k]);if(v)out.p[f.k]=v;if(t[f.k])out.t[f.k]=tg(t[f.k]);});
   out.opts=x.opts.slice(0,3).filter(o=>o&&typeof o==='object').map((o,i)=>{const b=npBlankOpt(s(o.name,60)||'Option '+(i+1));b.kind=KINDS.some(k=>k[0]===o.kind)?o.kind:'';const f=o.f||{},ot=o.t||{};Object.values(NPF).flat().forEach(g=>g.f.forEach(q=>{let v=s(f[q.k]);if(q.opts&&!q.opts.some(z=>z[0]===v))v='';if(v)b.f[q.k]=v;if(ot[q.k])b.t[q.k]=tg(ot[q.k]);}));
     NPROWS.forEach(k=>{const cs=k==='wall'?NPT.wall.c.concat(NPT.wall2.c.slice(1)):NPT[k].c;b.r[k]=(Array.isArray(o.r&&o.r[k])?o.r[k]:[]).slice(0,NPMAXROWS).filter(r=>r&&typeof r==='object').map(r=>{const w={_t:tg(r._t)};cs.forEach(c=>{let v=s(r[c.k]);if(c.opts&&!c.opts.some(z=>z[0]===v))v='';if(v)w[c.k]=v;});return w;});});return b;});
+  const q=qkClean(x.q);if(q)out.q=q;   // quick estimate inputs; older files do not have them
   return out.opts.length?out:null;}
 /* ---------- New Project: screens ---------- */
 let NP=npBlank(),NU={s:1,o:0,t:0,ao:0},NX=null,npUndoTx=null,npSaveT=null,npStoreOK=true;
 const npT1=v=>v.toLocaleString('en-MY',{minimumFractionDigits:1,maximumFractionDigits:1}),npN2=v=>v.toLocaleString('en-MY',{minimumFractionDigits:2,maximumFractionDigits:2}),npRM=v=>rm(Math.abs(v)<.5?0:v);
 const npOpt=()=>NP.opts[NU.o],npDirty=()=>JSON.stringify(NP)!==JSON.stringify(npBlank()),npOptNm=i=>(NP.opts[i].name||'').trim()||'Option '+(i+1);
-function npStore(){clearTimeout(npSaveT);npSaveT=null;try{localStorage.setItem(NPKEY,JSON.stringify({np:NP,s:NU.s,o:NU.o}));npStoreOK=true;}catch(_){npStoreOK=false;}npStat();}
+function npStore(){clearTimeout(npSaveT);npSaveT=null;try{localStorage.setItem(NPKEY,JSON.stringify({np:NP,s:NU.s,o:NU.o,m:NM}));npStoreOK=true;}catch(_){npStoreOK=false;}npStat();}
 function npSave(){clearTimeout(npSaveT);npSaveT=setTimeout(npStore,300);}
 addEventListener('pagehide',()=>{if(npSaveT)npStore();});
-function npLoad(){try{const x=JSON.parse(localStorage.getItem(NPKEY)||'null');const c=x&&npClean(x.np);if(c){NP=c;NU.s=Math.min(9,Math.max(1,x.s|0||1));NU.o=Math.min(c.opts.length-1,Math.max(0,x.o|0));}}catch(_){}
+function npLoad(){try{const x=JSON.parse(localStorage.getItem(NPKEY)||'null');const c=x&&npClean(x.np);if(c){NP=c;NM=x.m==='quick'||x.m==='home'?x.m:npHasDetail(c)?'detail':c.q?'quick':'home';NU.s=Math.min(9,Math.max(1,x.s|0||1));NU.o=Math.min(c.opts.length-1,Math.max(0,x.o|0));}}catch(_){}
   try{localStorage.setItem(NPKEY+'_t','1');localStorage.removeItem(NPKEY+'_t');}catch(_){npStoreOK=false;}}
 function npStat(){const e=$('#npStat');if(!e)return;e.classList.toggle('warn',!npStoreOK);e.textContent=!npStoreOK?'This browser is blocking storage. Use "Save project file" so you do not lose your work.':npDirty()?'Saved in this browser.':'Your work saves in this browser as you type.';}
 function npSnap(){npUndoTx=JSON.stringify({np:NP,s:NU.s,o:NU.o});}
 function npSay(t,undo){const e=$('#npMsg');e.innerHTML=t?`<span>${esc(t)}</span>${undo&&npUndoTx?'<button type="button" class="btn sm" data-npa="undo">Undo</button>':''}<button type="button" class="btn sm" data-npa="hush">Close</button>`:'';e.hidden=!t;}
 function npAsk(t,x,yes,fn){if(!npDirty()){fn();return;}dlg(t,`<p style="margin:0">${x}</p><div class="flex" style="margin-top:16px"><button class="btn pri" id="npYes">${yes}</button><button class="btn" id="npNo">Keep my project</button></div>`);$('#npYes').onclick=()=>{closeDlg();fn();};$('#npNo').onclick=closeDlg;}
-function npReplace(np,msg,s){npSnap();NP=np;NU={s:s||1,o:0,t:0,ao:0};npRender();npSave();npSay(msg,true);}
+function npReplace(np,msg,s){npSnap();NP=np;NU={s:s||1,o:0,t:0,ao:0};NM=npHasDetail(np)?'detail':np.q?'quick':'home';npRender();npSave();npSay(msg,true);}
 /* fields */
 const npUn=c=>c.u?` (${c.u})`:'';
-const npTagB=(t,at,on)=>`<button type="button" class="tag ${t||A_}" ${at}${on?'':' hidden'} aria-label="${(t||A_)===S_?'Sourced':'Assumption'}. Press to change" title="Press to switch between Sourced and Assumption">${t||A_}</button>`;
+const npTagB=(t,at,on)=>`<button type="button" class="tag ${t||A_}" ${at}${on?'':' hidden'} aria-label="${evCap((t||A_).toLowerCase())}. Press to change" title="Press to switch between Sourced and Assumption">${t||A_}</button>`;
 const npSel=(opts,v,at)=>`<select ${at}>${opts.map(o=>`<option value="${o[0]}"${o[0]===(v||'')?' selected':''}>${esc(o[1])}</option>`).join('')}</select>`;
 function npField(f,v,t,sc){const id=`np_${sc}_${f.k}`,at=`id="${id}" data-np${sc}="${f.k}" aria-describedby="${id}e ${id}h"`,num=!f.txt&&!f.opts;
   return`<div class="npF"><label for="${id}">${f.l}${f.req?' <span class="muted">(needed)</span>':''}</label><span class="bx">${f.opts?npSel(f.opts,v,at):`<input type="text" ${num?'inputmode="decimal"':''} maxlength="200" autocomplete="off" value="${esc(v||'')}" ${at}>`}${f.u?`<span class="un">${f.u}</span>`:''}${num?npTagB(t,`data-npft="${sc}|${f.k}"`,!!v):''}</span><span class="er" id="${id}e"></span><span class="hp" id="${id}h">${f.h||''}</span></div>`;}
@@ -4195,7 +4284,9 @@ function npSum(s,R){const P=NX.P,d='–',has=R.hasCost;
 function npIssues(s,oi){const e=NX.errs.filter(x=>x.s===s&&(x.o===null||x.o===oi)).map(x=>x.m),g=(s===1?NX.need:NX.opts[oi].gaps.filter(x=>x.s===s)).map(x=>x.m),li=(a,n)=>a.slice(0,n).map(x=>`<li>${esc(x)}</li>`).join('')+(a.length>n?`<li>and ${a.length-n} more</li>`:'');
   return(e.length?`<div class="npBad"><b>Please fix</b><ul>${li(e,8)}</ul></div>`:'')+(g.length?`<div class="npGap"><b>Still open</b><ul>${li(g,8)}</ul></div>`:'');}
 /* full draw of the current step */
-function npRender(){const s=NU.s;NU.o=Math.min(NU.o,NP.opts.length-1);NX=npEval(NP);npKill();
+function npRender(){const w=$('#tab-newp .np');w.dataset.m=NM;$$('#npMd button').forEach(b=>b.setAttribute('aria-selected',b.dataset.nm===NM));
+  if(NM!=='detail'){NX=npEval(NP);npKill();if(NM==='quick')qkRender();npStat();return;}
+  const s=NU.s;NU.o=Math.min(NU.o,NP.opts.length-1);NX=npEval(NP);npKill();
   $('#npSteps').innerHTML=NPSTEPS.map((x,i)=>`<li><button type="button" data-nps="${i+1}"><i>${i+1}</i><span>${x}</span><em class="npSr"></em></button></li>`).join('');
   $('#npH').textContent=`${s}. ${NPSTEPS[s-1]}`;$('#npP').textContent=NPHELP[s-1];
   const o=npOpt(),b=$('#npBody');let h='';
@@ -4212,7 +4303,7 @@ function npRender(){const s=NU.s;NU.o=Math.min(NU.o,NP.opts.length-1);NX=npEval(
   npLive(true);if(s===9)npResults();}
 function npHasStep(i,s){const o=NP.opts[i];return NPROWS.some(k=>NPT[k].s===s&&o.r[k].length)||(NPF[s]||[]).some(g=>g.f.some(f=>o.f[f.k]));}
 /* quick refresh while typing: figures and messages only, so the cursor stays put */
-function npLive(noSave){NX=npEval(NP);const s=NU.s,R=NX.opts[NU.o],o=npOpt();let done=0;
+function npLive(noSave){if(NM!=='detail')return;NX=npEval(NP);const s=NU.s,R=NX.opts[NU.o],o=npOpt();let done=0;
   NPSTEPS.forEach((x,i)=>{const b=$(`[data-nps="${i+1}"]`),st=npState(NP,NX,i+1);if(st==='done')done++;b.className=st+(i+1===s?' on':'');if(i+1===s)b.setAttribute('aria-current','step');else b.removeAttribute('aria-current');b.querySelector('em').textContent={'':', not started',part:', partly filled',done:', done',bad:', needs a fix'}[st];});
   $('#npFill').style.width=(done/9*100).toFixed(1)+'%';$('#npCount').textContent=`Step ${s} of 9: ${NPSTEPS[s-1]}. ${done} done.`;
   const chk=(f,sc,raw,wrap)=>{const x=$(`#np_${sc}_${f.k}`);if(!x)return;const c=f.opts?{}:npCheck(f,raw);x.toggleAttribute('aria-invalid',!!c.er);if(c.er)x.setAttribute('aria-invalid','true');$(`#np_${sc}_${f.k}e`).textContent=c.er?evCap(c.er)+'.':'';const t=$(`[data-npft="${sc}|${f.k}"]`);if(t)t.hidden=!String(raw||'').trim();};
@@ -4259,7 +4350,7 @@ function npTables(X){const P=X.P,O=X.opts,T=[],K=X.ok,on=a=>a.map(o=>o.name),C=(
   return T;}
 const npTblH=t=>`<table class="tbl npR${t.txt?' txt cardT':' stk'}"><thead><tr>${t.h.map((x,i)=>`<th class="${i&&!(t.txt&&i===1)?'n':''}">${esc(x)}</th>`).join('')}</tr></thead><tbody>${t.r.map(r=>`<tr${r.b?' class="tot"':''}><td>${esc(r.l)}</td>${r.c.map((c,i)=>`<td data-h="${esc(t.h[i+1])}" class="${t.txt&&!i?'':'n'}">${esc(npFmt(c))}</td>`).join('')}</tr>`).join('')}</tbody></table>${t.n?`<p class="hint" style="margin:10px 0 0">${esc(t.n)}</p>`:''}`;
 function npOpenItems(X){return X.need.map(g=>({s:g.s,m:g.m})).concat(X.opts.flatMap(o=>o.gaps.map(g=>({s:g.s,m:(X.opts.length>1?o.name+': ':'')+g.m}))));}
-function npTags(){let a=0,b=0;const c=t=>{if(t===S_)a++;else b++;};NPP.forEach(f=>{if(!f.txt&&NP.p[f.k])c(NP.t[f.k]);});NP.opts.forEach(o=>{Object.values(NPF).flat().forEach(g=>g.f.forEach(f=>{if(!f.opts&&o.f[f.k])c(o.t[f.k]);}));NPROWS.forEach(k=>o.r[k].forEach(r=>{if(Object.keys(r).some(z=>z!=='_t'))c(r._t);}));});return[a,b];}
+function npTags(){let a=0,b=0,z=0;const c=t=>{if(t===S_)a++;else if(t===E_)z++;else b++;};NPP.forEach(f=>{if(!f.txt&&NP.p[f.k])c(NP.t[f.k]);});NP.opts.forEach(o=>{Object.values(NPF).flat().forEach(g=>g.f.forEach(f=>{if(!f.opts&&o.f[f.k])c(o.t[f.k]);}));NPROWS.forEach(k=>o.r[k].forEach(r=>{if(Object.keys(r).some(z=>z!=='_t'))c(r._t);}));});return[a,b,z];}
 function npResults(){const X=NX,box=$('#npRes'),ad=npAdvice(X),open=npOpenItems(X),er=X.errs,go=(a,n)=>a.slice(0,n).map(g=>`<li><button type="button" class="tyLink" data-npa="fix" data-s="${g.s}" data-o="${g.o==null?'':g.o}">Step ${g.s}</button> ${esc((g.o!=null&&X.opts.length>1?X.opts[g.o].name+': ':'')+g.m)}</li>`).join('')+(a.length>n?`<li>and ${a.length-n} more</li>`:'');
   let h=er.length?`<div class="npBad"><b>Fix these first. An option with a mistake has no life cycle cost until it is fixed.</b><ul>${go(er,10)}</ul></div>`:'';
   if(!ad)h+=`<div class="card npC" data-fu="1"><h2>No results yet</h2><p class="hint" style="margin:0">${er.length?'Fix the entries listed above first.':'Fill in the project details in step 1 and at least one cost row in step 2.'} Then the life cycle cost appears here.</p></div>`;
@@ -4271,7 +4362,7 @@ function npResults(){const X=NX,box=$('#npRes'),ad=npAdvice(X),open=npOpenItems(
     if(X.basis&&X.opts.some(o=>o.D.repl.length))h+='<div class="card npC" data-fu="1" id="npAge"></div>';
     if(q('rep').length||K.length)h+=`<div class="card npC" data-fu="1"><h2>Detailed tables</h2>${q('rep').map(t=>`<details class="how"><summary>${esc(t.t)}</summary>${npTblH(t)}</details>`).join('')}${K.map(o=>`<details class="how"><summary>Year by year: ${esc(o.name)}</summary><table class="tbl npR stk"><thead><tr><th>Year</th><th class="n">Cost in the year</th><th class="n">Present value</th><th class="n">Running total</th></tr></thead><tbody>${o.rows.map(r=>`<tr><td>${r.t}</td><td class="n">${npRM(r.net)}</td><td class="n">${npRM(r.pv)}</td><td class="n">${npRM(r.cum)}</td></tr>`).join('')}</tbody></table></details>`).join('')}</div>`;}
   if(open.length)h+=`<div class="npGap"><b>Not included or still open</b><ul>${go(X.need.concat(X.opts.flatMap(o=>o.gaps)).sort((a,b)=>a.s-b.s),12)}</ul></div>`;
-  const tg=npTags();if(tg[0]+tg[1])h+=`<p class="hint" style="margin:14px 0 0">${tg[0]} ${tg[0]===1?'entry is':'entries are'} tagged Sourced and ${tg[1]} tagged Assumption. The results are only as good as these entries.</p>`;
+  const tg=npTags();if(tg[0]+tg[1]+tg[2])h+=`<p class="hint" style="margin:14px 0 0">${tg[0]} ${tg[0]===1?'entry is':'entries are'} tagged Sourced, ${tg[1]} Assumption and ${tg[2]} Estimate. The results are only as good as these entries.</p>`;
   if(X.opts.some(o=>o.hasCost||o.carbon!=null||o.ottv))h+='<div class="npFoot"><button type="button" class="btn pri" data-npa="pdf">Export results as PDF</button><button type="button" class="btn" data-npa="csv">Export tables as CSV</button></div>';
   box.innerHTML=h;npCharts();npAge();}
 /* charts: made when the results are open, removed when they close */
@@ -4303,18 +4394,371 @@ function npReport(){const X=NX,P=X.P,ad=npAdvice(X),b=[{t:'title',x:NP.p.name||'
   npTables(X).forEach(t=>{const k=t.h.length-1,fw=t.txt?18:k===1?110:k===2?80:66,w=t.txt?[18,106,28,28]:[fw,...Array(k).fill((180-fw)/k)];b.push({t:'h',x:t.t});
     if(t.txt)t.r.forEach(r=>{});b.push({t:'t',size:t.txt?8:8.8,w,left1:t.txt,rows:[{h:1,c:t.h}].concat(t.r.map(r=>({b:r.b,c:[r.l,...r.c.map(npFmt)]})))});if(t.n)b.push({t:'p',k:'mut',x:t.n});if(t.id==='lcc')b.push({t:'h',x:'Total cost over time',keep:90},{t:'chart',series:X.ok.map(o=>({rows:o.rows,c:NPCOL[o.i].match(/\w\w/g).map(z=>parseInt(z,16)),l:o.name.slice(0,30)}))});});
   const op=npOpenItems(X).concat(X.errs.map(e=>({m:'Left out because it needs a fix: '+e.m}))),tg=npTags();if(op.length){b.push({t:'h',x:'Not included or still open'});op.slice(0,40).forEach(g=>b.push({t:'p',k:'amb',x:g.m+'.'}));}
-  b.push({t:'h',x:'Sources'},{t:'p',x:`${tg[0]} entries are tagged Sourced and ${tg[1]} are tagged Assumption. Export the CSV for the full list of inputs with their tags.`});return b;}
+  b.push({t:'h',x:'Sources'},{t:'p',x:`${tg[0]} entries are tagged Sourced, ${tg[1]} Assumption and ${tg[2]} Estimate. Export the CSV for the full list of inputs with their tags.`});return b;}
 async function npExPDF(btn){const old=btn.textContent;btn.disabled=true;btn.textContent='Preparing PDF…';
-  try{const b=npReport(),odd=/[^\x00-\xff\u2010-\u2026\u2212\u2192\u2248\u2082\u2009\u202f]/.test(JSON.stringify(b).replace(/α/g,''));let blob=null;if(!odd)try{blob=await lccPDF(b,`${NP.p.name||'New project'} · Life cycle cost report`);}catch(e){console.warn('New project PDF failed',e);}
+  try{const b=npReport();b.push(...lyImgs(NP.q));const odd=/[^\x00-\xff\u2010-\u2026\u2212\u2192\u2248\u2082\u2009\u202f]/.test(JSON.stringify(b).replace(/α/g,''));let blob=null;if(!odd)try{blob=await lccPDF(b,`${NP.p.name||'New project'} · Life cycle cost report`);}catch(e){console.warn('New project PDF failed',e);}
     if(blob&&await saveFile(npFileNm('_report.pdf'),blob))return;
     $('#boardSheet').innerHTML=lccSheet(b);dlg('Life cycle cost report',`<p class="muted small">${odd?'Your text uses letters the PDF writer cannot print, so use the print button and choose "Save as PDF".':blob?NOSAVE:'The PDF file could not be made. Use the print button and choose "Save as PDF".'}</p><div class="flex" style="margin:12px 0"><button class="btn pri" id="dlgPrint">Print or save as PDF</button><span class="muted small">If no print window opens, this viewer blocks printing.</span></div><div class="sheetPrev">${$('#boardSheet').innerHTML}</div>`);$('#dlgPrint').onclick=()=>{closeDlg();printBoard();};}
   finally{btn.disabled=false;btn.textContent=old;}}
 /* ---------- events ---------- */
+/* ===================== QUICK ESTIMATE (New project) =====================
+   An early estimate from a few facts. It writes a normal New project (quantity x rate rows) and sends it to npEval,
+   so the quick and the detailed estimate share one calculation. Nothing here changes the RKS 1 pages.
+   RKS 1 rate = RKS 1 amount (BQ, PDA, EC Summary, LCC workbook) / RKS 1 quantity. */
+const QK1={gfa:165.31,grd:161,upp:54,ex:215,roof:265,site:1140,seat:77,gw:14,kwp:6,one:1,win:FCD.walls.reduce((a,w)=>a+w.glass,0),wall:FCD.walls.reduce((a,w)=>a+w.gross-w.glass,0)};
+const QKM={gfa:['GFA','m²'],grd:['Ground floor area','m²'],upp:['Upper floor area','m²'],ex:['Existing building area','m²'],roof:['Roof area','m²'],site:['Site area','m²'],seat:['Seats or users','nr'],gw:['Green façade area','m²'],kwp:['Solar panel size','kWp'],one:['Lump sum','sum'],win:['Window and door area','m²'],wall:['Net external wall area','m²']};
+// elements: k key, n name, g PDA item, m measure, keep = can be kept in reuse, x = optional feature, bq / ec = RKS 1 rows added together, a = fixed RKS 1 amount
+const QKE=[
+  {k:'demo',n:'Demolition or strip-out',g:'build',m:'ex',bq:['Demolition and alteration works'],ec:['Demolition, strip-out & alteration']},
+  {k:'sub',n:'Substructure',g:'build',m:'grd',keep:1,bq:['Substructure'],ec:['Substructure']},
+  {k:'frame',n:'Frame',g:'build',m:'gfa',keep:1,bq:['Frame'],ec:['Frame']},
+  {k:'upper',n:'Upper floor and stairs',g:'build',m:'upp',keep:1,bq:['Upper floor','Staircase'],ec:['Upper floor','Staircase']},
+  {k:'roof',n:'Roof',g:'build',m:'roof',keep:1,bq:['Roof','Roof tiles'],ec:['Roof']},
+  {k:'wall',n:'External walls and finishes',g:'build',m:'wall',keep:1,bq:['External walls','External finishes'],ec:['External walls','External finishes']},
+  {k:'win',n:'Windows and external doors',g:'build',m:'win',keep:1,bq:['Windows and external doors','Openings, doors and infill walls'],ec:['Windows & external doors']},
+  {k:'iwall',n:'Internal walls and doors',g:'build',m:'gfa',bq:['Internal walls and partitions','Internal doors'],ec:['Internal walls & partitions','Internal doors']},
+  {k:'fin',n:'Internal finishes',g:'build',m:'gfa',bq:['Internal wall finishes','Internal floor finishes','Internal ceiling finishes','Timber floor finishes'],ec:['Internal wall finishes','Internal floor finishes','Internal ceiling finishes']},
+  {k:'me',n:'Sanitary, plumbing, electrical and fire',g:'me',m:'gfa',bq:['Sanitary appliances','Plumbing installation','Electrical installation','Fire protection'],ec:['Sanitary appliances']},
+  {k:'acl',n:'Air-conditioning and LED lighting',g:'me',m:'gfa',a:44712},
+  {k:'furn',n:'Fittings and furniture',g:'misc',m:'seat',bq:['Fittings and furnishings','Loose furniture, lockers and cashier counter']},
+  {k:'ext',n:'External works, fence, parking and drainage',g:'ext',m:'site',bq:['External works','Boundary wall, railing and gate','Driveway, parking and EV charging','Sustainable drainage','Surface water drainage','Sewerage'],less:5000,ec:['External works']},
+  {k:'kit',n:'Commercial kitchen equipment',g:'misc',m:'gfa',x:1,bq:['Commercial kitchen equipment']},
+  {k:'sign',n:'Signage',g:'misc',m:'one',x:1,a:5000},
+  {k:'atr',n:'Atrium, skylight and feature tree',g:'build',m:'one',x:1,bq:['Atrium, skylight and feature tree'],ec:['Atrium, skylight & cafe fit-out']},
+  {k:'alf',n:'Alfresco and courtyard',g:'ext',m:'one',x:1,bq:['Alfresco and courtyard']},
+  {k:'low',n:'Low-E glass',g:'build',m:'win',x:1,a:97629.75,gr:5710},
+  {k:'ins',n:'Roof insulation',g:'build',m:'roof',x:1,a:1817.68,gr:398},
+  {k:'fins',n:'Timber shading fins',g:'build',m:'one',x:1,a:8982.07,gr:421},
+  {k:'rwh',n:'Rainwater harvesting',g:'me',m:'one',x:1,bq:['Rainwater harvesting and irrigation'],gr:4343},
+  {k:'gw',n:'Green façade',g:'build',m:'gw',a:8083,gr:625},
+  {k:'pv',n:'Solar panels',g:'me',m:'kwp',a:24150}];
+// parts to replace: RKS 1 schedule (Cafe_LCC_final), index in STD.repl
+const QKN=[['gfa'],['gfa','kit'],['gfa','kit'],['gfa','kit'],['gfa'],['kwp'],['kwp'],['seat'],['gfa'],['one','rwh'],['gw'],['gfa']].map((z,i)=>({k:'n'+i,n:evCap(evNm(STD.repl[i]).split(':')[0].replace(/\s*\(.*$/,'')),m:z[0],x:z[1],c:STD.repl[i].cost,life:STD.repl[i].life}));
+QKN.push({k:'n12',n:'Roof, ceiling and floor finishes',m:'gfa',c:DEF_P.renewStd,life:DEF_P.renewYear,once:1});
+const QKA=[['prel','Preliminaries','% of the elements'],['cont','Contingency','%'],['tax','Service tax','%'],['sup','Supervision','%'],['fees','Professional fees','%'],['sst','SST on fees','%'],['misc','Surveys and advertisement','RM']];
+const QKX=[['r','Discount rate','%'],['e','Price escalation','% a year'],['eui','Electricity used','kWh per m² GFA a year'],['tar','Electricity tariff','RM/kWh'],['fixm','Fixed electricity charge','RM a month'],['wat','Water used','m³ per m² GFA a year'],['w1','Water rate','RM/m³'],['wlim','First block limit','m³ a month'],['w2','Rate above the first block','RM/m³'],['wfix','Sewerage charge','RM a month'],['mnt','Maintenance','RM per m² GFA a year'],['eol','End of life','RM per m² GFA'],['wd','Demolition waste','tonnes per m² of existing building'],['wf','Foundation waste','tonnes per m² of ground floor'],['ws','Strip-out waste','tonnes per m² of existing building'],['yld','Solar yield','kWh per kWp a year'],['insS','Saving from roof insulation','kWh per m² of roof a year'],['finS','Saving from shading fins','kWh a year'],['atrS','Saving from skylight vents','kWh a year'],['flow','Low-E glass, extra cost for the façade LCCA','RM per m² of glass'],['cop','Air-conditioner COP',''],['hrs','Cooling hours','hours a day'],['days','Cooling days','days a year'],['load','Cooling load factor','%'],['ef','Grid carbon factor','kgCO₂e/kWh'],['dec','Yearly fall in grid carbon','%']];
+/* RKS 1 rates, worked out once from the same constants as the RKS 1 pages */
+const QKR=(()=>{const R={},gs=11464.0372833953,gt=QKE.reduce((a,e)=>a+(e.gr||0),0),pick=(L,ns,i)=>ns.reduce((a,n)=>a+(L.find(r=>r[i>9?1:0]===n)||[])[i>9?i-10:i],0);
+  QKE.forEach(e=>[0,1].forEach(j=>{const c=e.bq?pick(STD.bq,e.bq,12+j)-(e.less||0):e.a,c2=e.ec?pick(STD.ec,e.ec,j?1:2):e.gr?gs*e.gr/gt:0;R[`c.${e.k}.${j}`]=c/QK1[e.m];R[`e.${e.k}.${j}`]=c2/QK1[e.m];}));
+  ['A','B'].forEach((o,j)=>{const p=STD.pda[o],el=p.works-p.items[0];Object.entries({prel:p.items[0]/el*100,cont:DEF_P[o==='A'?'contA':'contB'],tax:6,sup:1,fees:8,sst:8,misc:p.misc}).forEach(([k,v])=>R[`a.${k}.${j}`]=v);});
+  const g=QK1.gfa;Object.entries({r:DEF_P.r,e:DEF_P.e,eui:Math.round(DEF_P.euiA*g)/g,tar:DEF_P.tariff,fixm:20,wat:590/g,w1:3.51,wlim:35,w2:3.83,wfix:20,mnt:DEF_P.maintStd/g,eol:DEF_P.eolStd/g,wd:1.2,wf:50/QK1.grd,ws:STD.waste.B/QK1.ex,yld:DEF_P.pvYield,insS:2122.8/QK1.roof,finS:260.8,atrS:DEF_P.stackKwh,flow:FCX.cap[1]/QK1.win,cop:FCD.cop,hrs:FCD.hrs,days:FCD.days,load:FCD.load*100,ef:DEF_P.ef,dec:DEF_P.decarb}).forEach(([k,v])=>R['x.'+k]=v);
+  QKN.forEach(q=>{R[`n.${q.k}.c`]=q.c/QK1[q.m];R[`n.${q.k}.l`]=q.life;});return R;})();
+const QKW=[['N','North'],['E','East'],['S','South'],['W','West']];
+const QKF=[{k:'name',l:'Project name',txt:1,h:'For example, the building name'},{k:'use',l:'Building use',txt:1,h:'For example, café, office or school'},
+  {k:'gfa',l:'Gross floor area (GFA)',u:'m²',min:1,max:1e6,req:1,h:'All floors added together'},{k:'fl',l:'Number of floors',u:'',min:1,max:50,int:1,req:1,h:'Whole number'},{k:'fh',l:'Floor height',u:'m',min:2,max:20,req:1,h:'Floor to floor'},
+  {k:'site',l:'Site area',u:'m²',min:1,max:1e7,h:'The whole plot inside the fence'},{k:'seat',l:'Seats or users',u:'people',min:0,max:1e5,int:1,h:'Used for furniture'},{k:'age',l:'Age of existing building',u:'years',min:0,max:500,h:'Leave blank if there is none'},{k:'n',l:'Study period',u:'years',min:1,max:100,int:1,req:1,h:'Whole years, 1 to 100'}];
+const QKS=[{k:'L',l:'Building length',u:'m',min:.5,max:5000},{k:'W',l:'Building width',u:'m',min:.5,max:5000},{k:'face',l:'The long sides face',opts:[['ns','North and south'],['ew','East and west']]},{k:'wwr',l:'Windows and doors',u:'% of the walls',min:0,max:95,h:'Blank uses 35%, about the same as RKS 1'},
+  {k:'rf',l:'Roof shape',opts:[['flat','Flat'],['gable','Gable'],['hip','Hip']]},{k:'pit',l:'Roof slope',u:'degrees',min:1,max:75,h:'Blank uses 30°. Not used for a flat roof'},{k:'gw',l:'Green façade on the west wall',u:'m²',min:0,max:1e5,h:'Leave blank for none'},{k:'kwp',l:'Solar panels',u:'kWp',min:0,max:1e5,h:'Leave blank for none'},{k:'extL',l:'External works as a lump sum',u:'RM',min:0,max:1e12,h:'Leave blank to use the site area'}];
+const QKQ=[['grd','Ground floor area'],['upp','Upper floor area'],['ex','Existing building area, all floors'],['roof','Roof area']].concat(QKW.flatMap(w=>[['g'+w[0],w[1]+' wall, with windows'],['w'+w[0],w[1]+' windows and doors']]));
+const qkBlank=()=>({f:{},o:{demo:1,reuse:1},k:{},x:{},q:{},rates:'',own:{},rg:''});
+function qkClean(z){if(!z||typeof z!=='object')return null;const o=qkBlank(),s=(v,m=80)=>typeof v==='string'||typeof v==='number'?String(v).slice(0,m):'';const tk=(d,a)=>a.forEach(k=>{if(z[d]&&z[d][k])o[d][k]=1;});
+  QKF.concat(QKS).forEach(f=>{let v=s(z.f&&z.f[f.k],200);if(f.k==='rf'&&v==='pitch')v='hip';if(f.opts&&!f.opts.some(q=>q[0]===v))v='';if(v)o.f[f.k]=v;});if(z.o){o.o={};tk('o',['demo','reuse']);}tk('k',QKE.filter(e=>e.keep).map(e=>e.k));tk('x',QKE.filter(e=>e.x).map(e=>e.k));
+  QKQ.forEach(q=>{const v=s(z.q&&z.q[q[0]]);if(v)o.q[q[0]]=v;});o.rates=z.rates==='rks'||z.rates==='own'?z.rates:'';Object.keys(QKR).forEach(p=>{const v=s(z.own&&z.own[p]);if(v)o.own[p]=v;});o.rg=s(z.rg,10);const y=lyClean(z.lay);if(y)o.lay=y;if(z.gs==='drawn'||z.gs==='typed')o.gs=z.gs;return o;}
+// plain name of a rate, for messages
+const qkNm=p=>{const[a,k]=p.split('.'),L=a==='a'?QKA:a==='x'?QKX:null,z=L?L.find(y=>y[0]===k)[1]:(a==='n'?QKN:QKE).find(y=>y.k===k).n;return z.toLowerCase();};
+/* quantities, then a normal project */
+function qkCalc(Q){const v={},errs=[],miss=[],num=(x,l,lo=0)=>{const n=npNum(x);if(n===null)return null;if(!isFinite(n)){errs.push(`${l}: enter a number`);return null;}if(n<lo){errs.push(`${l} cannot be negative`);return null;}return n;};
+  QKF.concat(QKS).forEach(f=>{if(f.opts){v[f.k]=Q.f[f.k]||f.opts[0][0];return;}const x=npCheck(f,Q.f[f.k]);if(x.er)errs.push(`${f.l} ${x.er}`);else v[f.k]=x.v;if(f.req&&!x.er&&x.v==null)miss.push(`${f.l} is missing`);});
+  // a drawing gives the floors and areas; the typed GFA is kept unless the user chose the drawn one
+  const G=lyHas(Q.lay)?lyGeo(Q.lay):null;if(G){for(const l of ['Gross floor area (GFA)','Number of floors']){const i=miss.indexOf(l+' is missing');if(i>=0)miss.splice(i,1);}v.fl=G.n;if(v.gfa==null||Q.gs==='drawn')v.gfa=G.gfa;Q.lay.fl.forEach((f,i)=>f.o.forEach(o=>{if(v.fh&&o.h>v.fh)errs.push(`Floor ${i+1}: a ${o.k==='d'?'door':'window'} is taller than the floor height`);}));}
+  const A={},q={gfa:v.gfa,site:v.site,seat:v.seat,gw:v.gw,kwp:v.kwp,one:1};let L=null,W=null;
+  if(G){A.grd=G.grd;A.upp=G.upp;A.roof=v.rf==='flat'?G.plan:G.plan/Math.cos((v.pit||30)*Math.PI/180);if(v.fh)QKW.forEach(([d],i)=>A['g'+d]=G.lenByDir[i]*v.fh);}
+  else if(v.gfa&&v.fl){const b=v.gfa/v.fl;L=v.L||(v.W?b/v.W:Math.sqrt(1.5*b));W=v.W||(v.L?b/v.L:b/L);A.grd=L*W;A.upp=(v.fl-1)*L*W;A.roof=v.rf==='flat'?A.grd:A.grd/Math.cos((v.pit||30)*Math.PI/180);
+    if(v.fh)QKW.forEach(([d])=>{const lng=(d==='N'||d==='S')===(v.face!=='ew');A['g'+d]=(lng?L:W)*v.fh*v.fl;});}
+  const own={};QKQ.forEach(([k,l])=>{const n=num(Q.q[k],l);if(n!=null)own[k]=n;});const use=k=>own[k]!=null?own[k]:A[k]!=null?A[k]:null,r=(v.wwr==null?35:v.wwr)/100;
+  QKW.forEach(([d],i)=>{const g=use('g'+d);if(g!=null)A['w'+d]=G&&G.any?G.w[i]:g*r;});q.grd=use('grd');q.upp=use('upp');A.ex=q.grd==null?null:q.grd+q.upp;q.ex=use('ex');q.roof=use('roof');
+  const walls=QKW.map(([d,n])=>({d,n,g:use('g'+d),w:use('w'+d)}));walls.forEach(w=>{if(w.g!=null&&w.w>w.g)errs.push(`${w.n} windows are larger than the wall`);});const okW=walls.every(w=>w.g!=null&&w.w!=null);q.win=okW?walls.reduce((a,w)=>a+w.w,0):null;q.wall=okW?walls.reduce((a,w)=>a+w.g-w.w,0):null;
+  if(okW&&v.gw>walls[3].g-walls[3].w+1e-9)errs.push(`The green façade is larger than the solid west wall (${f0(Math.max(0,walls[3].g-walls[3].w))} m²)`);
+  const shape=L?L*W*v.fl:null,diff=shape&&(v.L&&v.W)&&Math.abs(shape-v.gfa)/v.gfa>.01?shape:null;
+  const rate=p=>{if(Q.rates==='rks')return QKR[p];if(Q.rates!=='own')return null;const n=num(Q.own[p],'Your rate for '+qkNm(p),-1e12);return n;};
+  if(!Q.rates)miss.push('Choose which rates to use');if(!Q.o.demo&&!Q.o.reuse)miss.push('Choose at least one option');
+  const X={v,q,A,own,walls,L,W,G,diff,errs,miss,left:[],np:null,X:null};if(miss.length||errs.length)return X;
+  const x=k=>rate('x.'+k);['r','e'].forEach(k=>{if(x(k)==null)miss.push((k==='r'?'Discount rate':'Price escalation')+' is missing in your rates');});if(miss.length)return X;
+  const left=new Set(),E=E_,s=n=>String(+(+n).toFixed(6)),R=o=>Object.assign(Object.fromEntries(Object.entries(o).filter(([,z])=>z!=null&&z!=='').map(([k,z])=>[k,typeof z==='number'?s(z):String(z)])),{_t:E}),T=Q.rates==='rks'?E:A_;
+  const need=(z,m)=>{if(z==null)left.add(m);return z;},on=e=>!e.x||Q.x[e.k];
+  const lowOn=!!Q.x.low,gw=v.gw||0,wk=FCD.walls,cut=wk[3].a*wk[3].uw*OTTVF.wall*gw*FCD.green.cut/1000,cl=x('cop')&&x('hrs')!=null&&x('days')!=null&&x('load')!=null,flh=cl?x('hrs')*x('days')*x('load')/100:0,kL=lowOn&&okW?walls.reduce((a,w,i)=>a+w.w*wk[i].shgf*wk[i].clf*(wk[i].sc-FCD.lowE.sc),0)/1000:0;
+  const mk=(kind,j)=>{const o=npBlankOpt(kind==='demo'?'Demolition and new build':'Adaptive reuse'),f=o.f,put=(k,z,t)=>{if(z!=null){f[k]=typeof z==='number'?s(z):z;o.t[k]=t||T;}};o.kind=kind;
+    QKE.forEach(e=>{if(!on(e))return;let n=q[e.m],lump=null;if(e.k==='ext'&&v.extL!=null)lump=v.extL;if(n==null&&lump==null){if(e.m==='site'||e.m==='seat')left.add(`${QKM[e.m][0]} is blank, so ${e.n.toLowerCase()} are left out`);return;}if(!n&&lump==null)return;
+      const col=j&&(!e.keep||Q.k[e.k])?1:0,c=lump!=null?1:need(rate(`c.${e.k}.${col}`),`${e.n}: the cost rate is blank`),kg=rate(`e.${e.k}.${col}`),nm=e.n+(j&&e.keep&&Q.k[e.k]?' (kept and repaired)':'');
+      if(lump!=null)o.r.cost.push(R({n:nm,g:e.g,ls:lump}));else if(c)o.r.cost.push(R({n:nm,g:e.g,q:n,u:QKM[e.m][1],rt:c}));
+      if(n&&kg)o.r.carbon.push(R({n:nm,q:n,u:QKM[e.m][1],f:kg}));});
+    put('prel',need(rate(`a.prel.${j}`),'Preliminaries are blank'));put('prelU','pct');['cont','tax','sup','fees','sst','misc'].forEach(k=>put(k,rate(`a.${k}.${j}`)));
+    if(q.ex){if(j){if(x('ws')!=null)o.r.waste.push(R({n:'Strip-out waste',q:q.ex*x('ws')}));}else{if(x('wd')!=null)o.r.waste.push(R({n:'Demolition waste',q:q.ex*x('wd')}));if(x('wf')!=null&&q.grd)o.r.waste.push(R({n:'Foundation waste',q:q.grd*x('wf')}));}}put('wasteIn','yes');
+    if(okW)walls.forEach((w,i)=>{if(!w.g)return;const z=wk[i];o.r.wall.push(R(Object.assign({dir:w.n,gross:w.g,glass:w.w,a:z.a,uw:z.uw,uf:z.uf,sc:z.sc,of:z.of,shgf:z.shgf,clf:z.clf},lowOn?{uf2:FCD.lowE.uf,sc2:FCD.lowE.sc}:{},w.d==='W'&&gw?{ga:gw,gc:FCD.green.cut*100}:{})));});
+    ['cop','hrs','days','load'].forEach(k=>put(k,x(k),A_));
+    const eui=need(x('eui'),'Electricity used is blank');if(eui)o.r.equip.push(R({n:'Whole building, average load',kw:eui*v.gfa/8760,q:1,h:24,d:365,lf:100}));
+    const sv=(n,k)=>{if(k>0)o.r.save.push(R({n,k}));};if(cl&&flh){sv('Low-E glass',kL/x('cop')*flh);sv('Green façade',cut/x('cop')*flh);}if(Q.x.ins&&q.roof)sv('Roof insulation',(x('insS')||0)*q.roof);if(Q.x.fins)sv('Shading fins',x('finS'));if(Q.x.atr)sv('Skylight vents',x('atrS'));
+    put('tar',need(x('tar'),'Electricity tariff is blank'));put('fixm',x('fixm'));if(v.kwp){put('kwp',v.kwp,E);put('yld',x('yld'));}put('ef',x('ef'),A_);put('dec',x('dec'),A_);
+    const wt=need(x('wat'),'Water used is blank');if(wt!=null)put('wm3',wt*v.gfa/12);['w1','wlim','w2','wfix'].forEach(k=>put(k,x(k)));
+    const m=need(x('mnt'),'Maintenance is blank');if(m)o.r.maint.push(R({n:'Yearly maintenance, by floor area',x:1,m:m*v.gfa}));
+    QKN.forEach(z=>{if(z.x&&!Q.x[z.x])return;const n=q[z.m],c=rate(`n.${z.k}.c`),l=rate(`n.${z.k}.l`);if(!n||!c||!l)return;o.r.repl.push(R({n:z.n,c:c*n,life:Math.round(l),once:z.once?'once':''}));});if(!o.r.repl.length)left.add('No parts to replace have a rate');
+    const el=need(x('eol'),'End of life is blank');if(el)o.r.eol.push(R({n:'Demolition and disposal, by floor area',q:v.gfa,u:'m²',rt:el}));put('gitaOn','no');put('gtfsOn','no');
+    if(gw&&rate('c.gw.0')!=null)o.r.fac.push(R({n:'Green façade',g:'1',q:gw,u:'m²',rt:rate('c.gw.0')}));if(lowOn&&q.win&&x('flow')!=null)o.r.fac.push(R({n:'Low-E glass',g:'2',q:q.win,u:'m²',rt:x('flow')}));return o;};
+  const np=npBlank(),P=np.p,pt=(k,z,t)=>{if(z!=null&&z!==''){P[k]=typeof z==='number'?s(z):z;np.t[k]=t||E;}};pt('name',v.name||'Quick estimate');pt('btype',v.use);pt('gfa',v.gfa,A_);pt('age',v.age,A_);pt('base',Q.rates==='rks'?'2026':String(new Date().getFullYear()),A_);pt('n',v.n,A_);pt('r',x('r'),T);pt('e',x('e'),T);
+  np.opts=[];if(Q.o.demo)np.opts.push(mk('demo',0));if(Q.o.reuse){np.opts.push(mk('reuse',1));const nk=QKE.filter(e=>e.keep&&!Q.k[e.k]&&(q[e.m]||0)>0);if(nk.length)X.warn=`Adaptive reuse prices ${nk.map(e=>e.n.toLowerCase()).join(', ')} as new. The cost of taking down the old parts is only covered by the strip-out rate.`;}
+  X.np=np;X.X=npEval(np);X.left=[...left];X.errs.push(...X.X.errs.map(e=>e.m));return X;}
+function qkExample(){const Q=qkBlank();Q.f={name:'RKS 1 café (quick check)',use:'Café',gfa:'165.31',fl:'2',fh:'3',site:'1140',seat:'77',age:'23',n:'50',rf:'hip',gw:'14',kwp:'6'};QKE.forEach(e=>{if(e.keep)Q.k[e.k]=1;if(e.x)Q.x[e.k]=1;});
+  Object.assign(Q.q,{grd:'161',upp:'54',ex:'215',roof:'265'});FCD.walls.forEach((w,i)=>{Q.q['g'+QKW[i][0]]=String(w.gross);Q.q['w'+QKW[i][0]]=String(w.glass);});Q.rates='rks';return Q;}
+/* ---------- screens ---------- */
+let NM='home',QC=null,qkSel=0,qkView=null;   // NM: which part of New project is open
+const qkQ=()=>NP.q||(NP.q=qkBlank()),qkN=v=>v==null?'–':v.toLocaleString('en-MY',{maximumFractionDigits:v>=100?0:2}),qkTag=t=>`<span class="tag ${t}" style="cursor:default">${t}</span>`;
+const npHasDetail=np=>Object.keys(np.p).length>0||np.opts.length>1||np.opts.some(o=>o.kind||Object.keys(o.f).length||NPROWS.some(k=>o.r[k].length));
+function qkMode(m){NM=m;npRender();npSave();}
+function qkField(f,Q){const id='qf_'+f.k;return`<div class="npF"><label for="${id}">${f.l}${f.req?' <span class="muted">(needed)</span>':''}</label><span class="bx">${f.opts?npSel(f.opts,Q.f[f.k],`id="${id}" data-qf="${f.k}"`):`<input type="text" ${f.txt?'':'inputmode="decimal"'} maxlength="120" autocomplete="off" id="${id}" data-qf="${f.k}" value="${esc(Q.f[f.k]||'')}" aria-describedby="${id}e">`}${f.u?`<span class="un">${f.u}</span>`:''}</span><span class="er" id="${id}e"></span><span class="hp" id="${id}h">${f.h||''}</span></div>`;}
+const qkTick=(a,k,l,on)=>`<label class="qkT"><input type="checkbox" data-${a}="${k}"${on?' checked':''}><span>${l}</span></label>`;
+function qkRates(){const Q=qkQ(),b=$('#qkRt'),own=Q.rates==='own';$$('[data-qa=rks],[data-qa=own]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.qa===Q.rates));if(!Q.rates){b.innerHTML='';return;}
+  const cell=(p,m)=>own?`<td class="n"><input type="text" inputmode="decimal" maxlength="40" autocomplete="off" data-qr="${p}" value="${esc(Q.own[p]||'')}" aria-label="${esc(m)}"></td>`:`<td class="n">${QKR[p]?qkN(QKR[p]):p[0]==='e'?'–':'0'}</td>`,tag=own?A_:E_;
+  b.innerHTML=`${own?`<div class="flex" style="margin:12px 0"><button type="button" class="btn" data-qa="copy">Start from the RKS 1 rates and edit them</button><button type="button" class="btn" data-qa="clr">Clear my rates</button></div>`:''}
+   <p class="hint">${own?'Type the rates you have. A blank rate is left out of the estimate and listed below the results.':'Each rate is an RKS 1 amount divided by the RKS 1 quantity for that measure. The amounts come from the BQ, PDA, EC Summary and LCC workbooks.'} ${qkTag(tag)}</p>
+   <details class="how"${own?' open':''}><summary>Show details: cost and carbon rates</summary><div class="lcScroll"><table class="tbl qkTb"><thead><tr><th>Element</th><th>Measure</th><th class="n">New, RM</th><th class="n">In reuse, RM</th><th class="n">New, kgCO₂e</th><th class="n">In reuse, kgCO₂e</th></tr></thead><tbody>${QKE.map(e=>`<tr><td>${e.n}${e.keep?'<small>In reuse: the rate when it is kept</small>':''}</td><td>${QKM[e.m][0]}</td>${cell(`c.${e.k}.0`,e.n+', new, RM')}${cell(`c.${e.k}.1`,e.n+', in reuse, RM')}${cell(`e.${e.k}.0`,e.n+', new, carbon')}${cell(`e.${e.k}.1`,e.n+', in reuse, carbon')}</tr>`).join('')}</tbody></table></div></details>
+   <details class="how"><summary>Show details: percentages and fees</summary><div class="lcScroll"><table class="tbl qkTb"><thead><tr><th>Item</th><th>Unit</th><th class="n">Demolition and new build</th><th class="n">Adaptive reuse</th></tr></thead><tbody>${QKA.map(a=>`<tr><td>${a[1]}</td><td>${a[2]}</td>${cell(`a.${a[0]}.0`,a[1]+', new build')}${cell(`a.${a[0]}.1`,a[1]+', reuse')}</tr>`).join('')}</tbody></table></div></details>
+   <details class="how"><summary>Show details: running costs, waste and façade</summary><div class="lcScroll"><table class="tbl qkTb"><thead><tr><th>Item</th><th>Unit</th><th class="n">Rate</th></tr></thead><tbody>${QKX.map(a=>`<tr><td>${a[1]}</td><td>${a[2]}</td>${cell('x.'+a[0],a[1])}</tr>`).join('')}</tbody></table></div><p class="hint">OTTV also uses the wall and glass values of RKS 1 Part 3 (α 0.6, Uw 2.13, Uf 5.7, SC 0.60; Low-E Uf 2.59, SC 0.32). ${qkTag(A_)}</p></details>
+   <details class="how"><summary>Show details: parts to replace</summary><div class="lcScroll"><table class="tbl qkTb"><thead><tr><th>Part</th><th>Measure</th><th class="n">Cost each time, RM</th><th class="n">Life, years</th></tr></thead><tbody>${QKN.map(z=>`<tr><td>${esc(z.n)}${z.once?'<small>Once only</small>':''}</td><td>${QKM[z.m][0]}</td>${cell(`n.${z.k}.c`,z.n+', cost')}${cell(`n.${z.k}.l`,z.n+', life')}</tr>`).join('')}</tbody></table></div></details>
+   ${own?'':`<details class="how"><summary>Show details: RKS 1 quantities behind these rates</summary><table class="tbl qkTb"><thead><tr><th>Measure</th><th class="n">RKS 1</th><th>Source</th></tr></thead><tbody>${[['gfa','GFA Schedule',S_],['grd','Take-off T01, with car porch and terrace',S_],['upp','Take-off T01',S_],['roof','BQ, sloping roof area',S_],['wall','Part 3, wall area less windows',S_],['win','Part 3, window schedule',S_],['seat','Furniture layout',S_],['site','3D model, not a survey',A_]].map(z=>`<tr><td>${QKM[z[0]][0]}</td><td class="n">${qkN(QK1[z[0]])} ${QKM[z[0]][1]}</td><td>${z[1]} ${qkTag(z[2])}</td></tr>`).join('')}</tbody></table></details>`}`;}
+function qkRender(){const Q=qkQ(),b=$('#qkBox');
+  b.innerHTML=`<section class="card npC"><h2>1. Basic details</h2><p class="hint">Blank boxes are fine if you do not know yet. Only the needed ones must be filled in.</p><div class="npG">${QKF.map(f=>qkField(f,Q)).join('')}</div>
+    <div class="qkRow"><div><h3>Options to compare</h3>${qkTick('qo','demo','Demolition and new build',Q.o.demo)}${qkTick('qo','reuse','Adaptive reuse',Q.o.reuse)}</div><div id="qkKeep"><h3>What adaptive reuse keeps</h3><div class="qkTs">${QKE.filter(e=>e.keep).map(e=>qkTick('qk',e.k,e.k==='wall'?'External walls':e.k==='win'?'Windows':e.k==='upper'?'Upper floor':e.n,Q.k[e.k])).join('')}</div></div></div></section>
+   <section class="card npC"><h2>2. Shape and size</h2><p class="hint" id="qkShape"></p><div class="npG">${QKS.map(f=>qkField(f,Q)).join('')}</div>
+    <details class="how" id="qkQd"><summary>Show details: areas used, and type your own</summary><table class="tbl qkTb"><thead><tr><th>Area, m²</th><th class="n">Worked out</th><th class="n">Your own</th><th>Used</th></tr></thead><tbody>${QKQ.map(q=>`<tr><td>${q[1]}</td><td class="n" data-qw="${q[0]}"></td><td class="n"><input type="text" inputmode="decimal" maxlength="40" autocomplete="off" data-qq="${q[0]}" value="${esc(Q.q[q[0]]||'')}" aria-label="${q[1]}, your own"></td><td data-qt="${q[0]}"></td></tr>`).join('')}</tbody></table></details></section>
+   ${lyHtml()}
+   <section class="card npC"><h2>4. Rates</h2><p class="hint">Choose where the prices, carbon factors and running costs come from.</p><div class="qkCh"><button type="button" data-qa="rks"><b>Use RKS 1 rates</b><span>From our own BQ, PDA, carbon and LCC files. Best for a small café or similar building.</span></button><button type="button" data-qa="own"><b>Use my own rates</b><span>Type your own, or start from the RKS 1 rates and change them.</span></button></div>
+    <h3>Features to include</h3><p class="hint">Not ticked means not in the cost.</p><div class="qkTs">${QKE.filter(e=>e.x).map(e=>qkTick('qx',e.k,e.n,Q.x[e.k])).join('')}</div><div id="qkRt"></div></section>
+   <section class="npC" id="qkRes"><div class="qkRh"><h2>5. Results</h2><div class="npF qkRg"><label for="qkRg">Show a range of ±</label><span class="bx"><input type="text" inputmode="decimal" maxlength="6" autocomplete="off" id="qkRg" value="${esc(Q.rg||'')}"><span class="un">%</span>${qkTag(A_)}</span><span class="er" id="qkRge"></span></div></div><div id="qkMs" role="status"></div><div id="qkR1"></div>
+    <div id="qkC" hidden><div class="cfBar"><h2>Yearly cash flow</h2><div class="seg" id="qkSg"></div></div><div class="cf" id="qkCf"></div></div><div id="qkR2"></div></section>`;
+  if(qkView)cfDrop(qkView);qkView=null;['cfq1','cfq2'].forEach(k=>{if(CH[k]){CH[k].destroy();delete CH[k];}});qkRates();qkLive(true);lyInit();}
+// the engine row format used by the yearly charts
+function qkRows(R,n){return{n,std:true,rows:R.rows.map(r=>({t:r.t,capex:r.c.build,energy:r.c.elec,water:r.c.water,maint:r.c.maint+r.c.water,repl:r.c.repl,res:r.c.eol,inc:r.c.inc,net:r.net,df:r.df,pv:r.pv,cum:r.cum,ev:r.ev}))};}
+function qkLive(noSave){const Q=qkQ(),C=QC=qkCalc(Q),X=C.X,fmt=v=>v==null?'–':v.toLocaleString('en-MY',{maximumFractionDigits:1});
+  QKF.concat(QKS).forEach(f=>{const c=f.opts?{}:npCheck(f,Q.f[f.k]),i=$('#qf_'+f.k);if(c.er)i.setAttribute('aria-invalid','true');else i.removeAttribute('aria-invalid');$(`#qf_${f.k}e`).textContent=c.er?evCap(c.er)+'.':'';});
+  $('#qf_L').placeholder=C.L?fmt(C.L):'';$('#qf_W').placeholder=C.W?fmt(C.W):'';$('#qf_wwr').placeholder='35';$('#qf_pit').placeholder='30';$('#qkKeep').hidden=!Q.o.reuse;
+  $('#qkShape').innerHTML=C.G?`Using your drawing in part 3: <b>${fmt(C.G.gfa)} m² on ${C.G.n} ${C.G.n===1?'floor':'floors'}</b> ${qkTag(E_)}. The length and width here are not used.`:C.L?`${C.v.L&&C.v.W?'Rectangle':'No layout yet, so a simple rectangle is worked out from the GFA'}: <b>${fmt(C.L)} m × ${fmt(C.W)} m</b> ${qkTag(A_)}. Change the length and width if you know them.${C.diff?` <span class="qkW">This shape gives ${fmt(C.diff)} m² of floor area, but the GFA above is ${fmt(C.v.gfa)} m². The GFA above is used for the rates.</span>`:''}`:'Enter the GFA and number of floors first. A simple rectangle is then worked out for you.';
+  QKQ.forEach(([k])=>{$(`[data-qw="${k}"]`).textContent=fmt(C.A[k]);$(`[data-qt="${k}"]`).innerHTML=C.own[k]!=null?'Your own '+qkTag(A_):C.A[k]!=null?'Worked out '+qkTag(E_):'';});
+  const rx=npCheck({num:1,min:0,max:95},Q.rg),rg=rx.er?null:rx.v;$('#qkRge').textContent=rx.er?evCap(rx.er)+'.':'';if(rx.er)$('#qkRg').setAttribute('aria-invalid','true');else $('#qkRg').removeAttribute('aria-invalid');
+  const li=a=>`<ul>${a.slice(0,10).map(m=>`<li>${esc(m)}</li>`).join('')}${a.length>10?`<li>and ${a.length-10} more</li>`:''}</ul>`,ok=X&&X.ok.length&&!C.errs.length;
+  $('#qkMs').innerHTML=(C.errs.length?`<div class="npBad"><b>Please fix</b>${li([...new Set(C.errs)])}</div>`:'')+(C.miss.length?`<div class="npGap"><b>Still needed for a result</b>${li(C.miss)}</div>`:'');
+  $('#qkC').hidden=!ok;if(!ok){$('#qkR1').innerHTML=$('#qkR2').innerHTML='';if(!noSave)npSave();npStat();return;}
+  const P=X.P,ad=npAdvice(X),K=X.ok,T=npTables(X),card=t=>`<div class="card npC"><h2>${esc(t.t)}</h2>${npTblH(t)}</div>`,g=id=>T.filter(t=>t.id===id),band=(v,f)=>rg?`<small>${f(v*(1-rg/100))} to ${f(v*(1+rg/100))}</small>`:'',co=v=>npT1(v)+' tCO₂e';
+  $('#qkR1').innerHTML=`<p class="lcLimits qkNote"><b>Early estimate based on one project, RKS 1 (165.31 m² café). Not a tender price.</b> Results are less reliable for a very different size or type of building.</p>
+    ${qkQ().rates==='rks'&&C.v.use&&!/caf|rest|food|kopi|bistro|baker|canteen|kitchen|f\s*&\s*b/i.test(C.v.use)?`<div class="npGap"><b>Check the running costs.</b> RKS 1 is a café with a kitchen, so its electricity (622 kWh per m² a year) and water are likely too high for: ${esc(C.v.use)}. Choose "Use my own rates" and change them.</div>`:''}
+    ${rg?'':'<p class="hint">Type a ± % above to show each main total as a range.</p>'}
+    <div class="qkO">${K.map(o=>`<article class="card" style="--c:${NPCOL[o.kind==='demo'?0:1]}"><h3>${esc(o.name)}</h3><dl class="num"><div><dt>Build cost, PDA total</dt><dd>${rm(o.build)}${band(o.build,rm)}</dd></div><div><dt>${X.n}-year cost (NPV)</dt><dd>${rm(o.lcc)}${band(o.lcc,rm)}</dd></div><div><dt>Upfront carbon</dt><dd>${o.carbon==null?'–':co(o.carbon)+band(o.carbon,co)}</dd></div><div class="s"><dt>Build cost per m²</dt><dd>${rm(o.build/P.gfa)}</dd></div><div class="s"><dt>Carbon per m²</dt><dd>${o.carbon==null?'–':f0(o.carbon*1000/P.gfa)+' kgCO₂e'}</dd></div><div class="s"><dt>OTTV, limit 50 W/m²</dt><dd>${o.ottvEnd==null?'–':o.ottvEnd.toFixed(2)+(o.ottvEnd>50?' (above)':' (within)')}</dd></div></dl></article>`).join('')}</div>
+    <div class="recBand npBand"><div><div class="eyebrow">Recommendation</div><h2>${esc(ad.head)}</h2>${ad.why.map(w=>`<p>${esc(w)}</p>`).join('')}</div></div>${ad.trade.length||C.warn?`<div class="card npC"><h2>Trade-offs to weigh</h2><ul class="npUl">${ad.trade.concat(C.warn||[]).map(w=>`<li>${esc(w)}</li>`).join('')}</ul></div>`:''}`;
+  const fc=g('fac').slice(0,1).map(t=>Object.assign({},t,{t:'Façade LCCA: green façade and Low-E glass',h:['Measure','Green façade','Low-E glass','Both']}));
+  $('#qkR2').innerHTML=`<div class="npTwo">${g('pda').map(card).join('')}${g('lcc').map(card).join('')}</div><div class="npTwo">${g('ec').map(card).join('')}${g('ottv').map(card).join('')}</div>${fc.length?fc.map(card).join(''):'<div class="card npC"><h2>Façade LCCA</h2><p class="hint" style="margin:0">Tick Low-E glass in part 4, or enter a green façade area in part 2, to test if it pays back.</p></div>'}
+    ${C.left.length?`<div class="npGap"><b>Left out of this estimate</b>${li(C.left)}</div>`:''}<div class="npFoot"><button type="button" class="btn pri" data-qa="cont">Continue in detailed estimate</button><button type="button" class="btn" data-qa="pdf">Export results as PDF</button></div><p class="hint" style="margin-top:10px">Continue fills in the nine detailed steps with these values, tagged ${qkTag(E_)}, so you can replace them one by one.</p>`;
+  qkSel=Math.min(qkSel,K.length-1);$('#qkSg').innerHTML=K.map((o,i)=>`<button type="button" data-qs="${i}" class="${i===qkSel?'on':''}">${esc(o.name)}</button>`).join('');$('#qkSg').hidden=K.length<2;
+  if(window.cfMake){if(!qkView){qkView=cfMake('qkCf','cfq',{R:()=>{const o=QC&&QC.X&&QC.X.ok[qkSel];return o&&o.rows?qkRows(o,QC.X.n):null;},P:()=>QC.X.P,short:e=>e.name.split(/[ ,]/)[0],lines:()=>QC.X.ok.map(o=>({R:qkRows(o,QC.X.n),name:o.name,c:o.kind==='demo'?CA:CB}))});qkView.y=Math.min(15,X.n);chartTheme();}qkView.draw();}
+  if(!noSave)npSave();npStat();}
+async function qkPDF(btn){const C=QC;if(!C||!C.X)return;const old=btn.textContent;btn.disabled=true;btn.textContent='Preparing PDF…';const k=NP,x=NX;let b;
+  try{NP=C.np;NX=C.X;b=npReport();}finally{NP=k;NX=x;}
+  const rg=npNum(qkQ().rg),nt=[{t:'p',k:'amb',x:'Early estimate based on one project, RKS 1 (165.31 m² café). Not a tender price. Results are less reliable for a very different size or type of building.'}];if(rg>0)C.X.ok.forEach(o=>nt.push({t:'p',x:`${o.name}, range of ±${rg}% (ASSUMPTION): build cost ${rm(o.build*(1-rg/100))} to ${rm(o.build*(1+rg/100))}, life cycle cost ${rm(o.lcc*(1-rg/100))} to ${rm(o.lcc*(1+rg/100))}.`}));b.splice(2,0,...nt);b.push(...lyImgs(NP.q));b=b.filter(z=>!(z.t==='p'&&/^Step \d/.test(z.x||'')));
+  try{let blob=null;try{blob=await lccPDF(b,`${C.np.p.name} · Quick estimate`);}catch(e){console.warn('Quick PDF failed',e);}if(blob&&await saveFile((C.np.p.name.normalize('NFD').replace(/[^\w\- ]+/g,'').trim().replace(/\s+/g,'_')||'Quick')+'_quick_estimate.pdf',blob))return;$('#boardSheet').innerHTML=lccSheet(b);dlg('Quick estimate',`<p class="muted small">${NOSAVE}</p><div class="sheetPrev">${$('#boardSheet').innerHTML}</div>`);}finally{btn.disabled=false;btn.textContent=old;}}
+function qkGo(){const C=QC;if(!C||!C.np)return;const go=()=>{npSnap();const q=NP.q;NP=clone(C.np);NP.q=q;NU={s:9,o:0,t:0,ao:0};NM='detail';npRender();npSave();npSay('The nine steps are filled in from the quick estimate, tagged Estimate. Open any step to replace a value.',true);scrollTo(0,0);};
+  if(npHasDetail(NP)){dlg('Replace the detailed estimate?','<p style="margin:0">The nine steps already have entries. They will be replaced with the quick estimate values.</p><div class="flex" style="margin-top:16px"><button class="btn pri" id="npYes">Replace them</button><button class="btn" id="npNo">Keep them</button></div>');$('#npYes').onclick=()=>{closeDlg();go();};$('#npNo').onclick=closeDlg;}else go();}
+{const root=$('#tab-newp'),ed=e=>{const x=e.target,d=x.dataset;if(!x.closest('#qkBox'))return;const Q=qkQ(),set=(o,k)=>{if(x.value.trim())o[k]=x.value;else delete o[k];},tk=(o,k)=>{if(x.checked)o[k]=1;else delete o[k];};
+    if(d.qf)set(Q.f,d.qf);else if(d.qq)set(Q.q,d.qq);else if(d.qr)set(Q.own,d.qr);else if(d.qo)tk(Q.o,d.qo);else if(d.qk)tk(Q.k,d.qk);else if(d.qx)tk(Q.x,d.qx);else if(x.id==='qkRg')Q.rg=x.value.trim();else return;qkLive();};
+  root.addEventListener('input',ed);root.addEventListener('change',e=>{if(e.target.tagName==='SELECT')ed(e);});
+  root.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset,Q=NP.q;if(d.nm){qkMode(d.nm);return;}if(d.qs!=null){qkSel=+d.qs;$$('#qkSg button').forEach((z,i)=>z.classList.toggle('on',i===qkSel));qkView.draw();return;}
+    const a=d.qa;if(!a)return;if(a==='rks'||a==='own'){Q.rates=a;qkRates();qkLive();}else if(a==='copy'){Object.keys(QKR).forEach(p=>Q.own[p]=String(+QKR[p].toFixed(4)));qkRates();qkLive();}else if(a==='clr'){Q.own={};qkRates();qkLive();}else if(a==='cont')qkGo();else if(a==='pdf')qkPDF(b);});}
+/* ===================== DRAW LAYOUT (New project, quick estimate) =====================
+   The drawing is a list of rooms (rectangles in metres) with doors and windows fixed to a side of a room.
+   lyGeo works out every area from it; qkCalc uses those areas. Nothing here changes the RKS 1 pages.
+   Sides of a room: 0 top, 1 right, 2 bottom, 3 left. north = the direction the top of the drawing faces, in degrees. */
+const LYT={cafe:['Café','#ead6ad'],kitchen:['Kitchen','#cdd7e2'],toilet:['Toilet','#c6dee6'],store:['Store','#dcd3c4'],office:['Office','#dbe1c9'],stairs:['Stairs','#d8d2df'],terrace:['Terrace','#cfe0c2'],void:['Void','#ffffff']};
+const LYS=['Top','Right','Bottom','Left'],lyR=(v,d=1000)=>Math.round(v*d)/d,lyBlank=()=>({north:0,fl:[{r:[],o:[]}]}),lyIn=r=>r.t!=='terrace'&&r.t!=='void',lyHas=L=>!!L&&L.fl.some(f=>f.r.some(lyIn));
+const lyLen=(r,s)=>s%2?r.h:r.w;
+/* reads a layout from a file: unknown things are dropped, sizes are limited */
+function lyClean(z){if(!z||!Array.isArray(z.fl))return null;const n=(v,a,b)=>{v=+v;return isFinite(v)?lyR(Math.min(b,Math.max(a,v))):null;},out={north:((Math.round(+z.north||0)%360)+360)%360,fl:[]};let id=1;
+  z.fl.slice(0,3).forEach(f=>{const g={r:[],o:[]},m={};if(!f||typeof f!=='object'){out.fl.push(g);return;}(Array.isArray(f.r)?f.r:[]).slice(0,60).forEach(r=>{if(!r)return;const x=n(r.x,-500,500),y=n(r.y,-500,500),w=n(r.w,.1,500),h=n(r.h,.1,500);if([x,y,w,h].some(v=>v==null)||!LYT[r.t])return;m[r.i]=id;g.r.push({i:id++,t:r.t,n:String(r.n||'').slice(0,40),x,y,w,h});});
+    (Array.isArray(f.o)?f.o:[]).slice(0,200).forEach(o=>{if(!o||!m[o.r])return;const p=n(o.p,0,500),w=n(o.w,.1,50),h=n(o.h,.1,20);if(p==null||w==null||h==null)return;g.o.push({i:id++,k:o.k==='d'?'d':'w',r:m[o.r],s:[0,1,2,3].includes(o.s)?o.s:0,p,w,h});});
+    const b=f.bg;if(b&&typeof b.d==='string'&&b.d.length<2e6&&/^data:image\/(jpeg|png);base64,[A-Za-z0-9+/=]+$/.test(b.d)){const c={d:b.d,w:n(b.w,1,1e4),h:n(b.h,1,1e4),s:+b.s>0&&+b.s<100?+b.s:.02,x:n(b.x,-1000,1000),y:n(b.y,-1000,1000),a:n(b.a,.1,1)||.5};if(c.w&&c.h&&c.x!=null&&c.y!=null)g.bg=c;}
+    out.fl.push(g);});if(!out.fl.length)out.fl.push({r:[],o:[]});return out;}
+/* all areas, walls and openings. One shared grid of cells for every floor: 0 outside, 1 floor, 2 void, 3 terrace */
+function lyGeo(L){const X=[...new Set(L.fl.flatMap(f=>f.r.flatMap(r=>[lyR(r.x),lyR(r.x+r.w)])))].sort((a,b)=>a-b),Y=[...new Set(L.fl.flatMap(f=>f.r.flatMap(r=>[lyR(r.y),lyR(r.y+r.h)])))].sort((a,b)=>a-b),nx=Math.max(0,X.length-1),ny=Math.max(0,Y.length-1),dx=i=>X[i+1]-X[i],dy=j=>Y[j+1]-Y[j];
+  const dir=s=>Math.round(((s*90+L.north)%360)/90)%4,G={X,Y,nx,ny,fl:[],g:[0,0,0,0],w:[0,0,0,0],lenByDir:[0,0,0,0],any:false,gfa:0,terr:0,dir};
+  L.fl.forEach((f,fi)=>{const c=new Uint8Array(nx*ny),m=new Int32Array(nx*ny).fill(-1),at=(i,j)=>i<0||j<0||i>=nx||j>=ny?0:c[j*nx+i],inn=(i,j)=>{const v=at(i,j);return v===1||v===2;};
+    const paint=(k,v)=>f.r.forEach(r=>{if(!k(r))return;const a=X.indexOf(lyR(r.x)),b=X.indexOf(lyR(r.x+r.w)),p=Y.indexOf(lyR(r.y)),q=Y.indexOf(lyR(r.y+r.h));for(let j=p;j<q;j++)for(let i=a;i<b;i++){const z=j*nx+i;if(v===2&&c[z]!==1&&c[z]!==0)continue;c[z]=v;if(v===1)m[z]=r.i;}});
+    paint(r=>r.t==='terrace',3);paint(lyIn,1);paint(r=>r.t==='void',2);
+    const F={c,m,area:0,out:0,terr:0,per:0,ext:[],int:[],op:[]};for(let j=0;j<ny;j++)for(let i=0;i<nx;i++){const v=c[j*nx+i],a=dx(i)*dy(j);if(v===1)F.area+=a;if(v===1||v===2)F.out+=a;if(v===3)F.terr+=a;}
+    const run=(n1,n2,test,push)=>{for(let a=0;a<n1;a++){let st=-1,key=null;for(let b=0;b<=n2;b++){const k=b<n2?test(a,b):null;if(k!==key){if(key!=null)push(a,st,b,key);st=b;key=k;}}}};
+    [[0,-1],[2,1]].forEach(([s,d])=>run(ny,nx,(j,i)=>inn(i,j)&&!inn(i,j+d)?s:null,(j,a,b)=>F.ext.push({s,ax:'x',c:s?Y[j+1]:Y[j],a0:X[a],a1:X[b]})));
+    [[3,-1],[1,1]].forEach(([s,d])=>run(nx,ny,(i,j)=>inn(i,j)&&!inn(i+d,j)?s:null,(i,a,b)=>F.ext.push({s,ax:'y',c:s===1?X[i+1]:X[i],a0:Y[a],a1:Y[b]})));
+    run(ny-1,nx,(j,i)=>at(i,j)===1&&at(i,j+1)===1&&m[j*nx+i]!==m[(j+1)*nx+i]?m[j*nx+i]+'|'+m[(j+1)*nx+i]:null,(j,a,b)=>F.int.push({ax:'x',c:Y[j+1],a0:X[a],a1:X[b]}));
+    run(nx-1,ny,(i,j)=>at(i,j)===1&&at(i+1,j)===1&&m[j*nx+i]!==m[j*nx+i+1]?m[j*nx+i]+'|'+m[j*nx+i+1]:null,(i,a,b)=>F.int.push({ax:'y',c:X[i+1],a0:Y[a],a1:Y[b]}));
+    F.ext.forEach(e=>{e.d=dir(e.s);F.per+=e.a1-e.a0;G.lenByDir[e.d]+=e.a1-e.a0;});
+    f.o.forEach(o=>{const r=f.r.find(q=>q.i===o.r);if(!r)return;const w=Math.min(o.w,lyLen(r,o.s)),p=Math.min(o.p,lyLen(r,o.s)-w),v=o.s%2,a0=(v?r.y:r.x)+p,c0=[r.y,r.x+r.w,r.y+r.h,r.x][o.s],mid=a0+w/2,on=e=>e.ax===(v?'y':'x')&&Math.abs(e.c-c0)<.02&&mid>e.a0&&mid<e.a1,e=F.ext.find(q=>q.s===o.s&&on(q)),q={o,k:o.k,ax:v?'y':'x',c:c0,a0,a1:a0+w,h:o.h,e:e||null,t:e?null:F.int.find(on)||null};F.op.push(q);if(e){G.w[e.d]+=w*o.h;G.any=true;}});
+    G.fl.push(F);G.gfa+=F.area;G.terr+=F.terr;});
+  G.n=0;G.fl.forEach((F,i)=>{if(F.out>0)G.n=i+1;});G.grd=G.fl[0].area;G.upp=G.gfa-G.grd;G.per=G.fl[0].per;
+  G.top=new Int8Array(nx*ny).fill(-1);G.plan=0;for(let z=0;z<nx*ny;z++){for(let i=G.fl.length-1;i>=0;i--){const v=G.fl[i].c[z];if(v===1||v===2){G.top[z]=i;break;}}if(G.top[z]>=0)G.plan+=dx(z%nx)*dy(Math.floor(z/nx));}
+  return G;}
+// joins equal cells into rectangles [x0,y0,x1,y1]
+function lyRects(G,test){const{nx,ny,X,Y}=G,u=new Uint8Array(nx*ny),out=[],ok=(i,j)=>!u[j*nx+i]&&test(j*nx+i);for(let j=0;j<ny;j++)for(let i=0;i<nx;i++){if(!ok(i,j))continue;let a=i;while(a<nx&&ok(a,j))a++;let b=j+1;for(;b<ny;b++){let f=true;for(let k=i;k<a;k++)if(!ok(k,b)){f=false;break;}if(!f)break;}for(let q=j;q<b;q++)for(let k=i;k<a;k++)u[q*nx+k]=1;out.push([X[i],Y[j],X[a],Y[b]]);}return out;}
+/* ---------- drawing tool ---------- */
+const LY={f:0,tool:'sel',t:'cafe',snap:.5,vx:-2,vy:-2,s:30,sel:null,hist:[],redo:[],cal:null,ww:1.2,wh:1.2,dw:.9,dh:2.1,drag:null,pts:new Map(),pin:null,fit:true};
+const lyL=()=>{const Q=qkQ();return Q.lay||(Q.lay=lyBlank());},lyF=()=>{const L=lyL();LY.f=Math.min(LY.f,L.fl.length-1);return L.fl[LY.f];},lySm=()=>innerWidth<=620,lyM=v=>v.toLocaleString('en-MY',{maximumFractionDigits:2}),lySelR=()=>LY.sel&&LY.sel.k==='r'?lyF().r.find(r=>r.i===LY.sel.i):null,lySelO=()=>LY.sel&&LY.sel.k==='o'?lyF().o.find(o=>o.i===LY.sel.i):null;
+const lySnapTx=()=>{const L=lyL();return JSON.stringify({north:L.north,fl:L.fl.map(f=>({r:f.r,o:f.o}))});};
+function lyPut(tx){const L=lyL(),z=JSON.parse(tx),bg=L.fl.map(f=>f.bg);L.north=z.north;L.fl=z.fl;L.fl.forEach((f,i)=>{if(bg[i])f.bg=bg[i];});LY.f=Math.min(LY.f,L.fl.length-1);LY.sel=null;}
+function lyKeep(tx){LY.hist.push(tx);if(LY.hist.length>80)LY.hist.shift();LY.redo=[];}
+function lyEdit(fn){const t=lySnapTx();fn();if(lySnapTx()!==t)lyKeep(t);lyAll();}
+const lyId=()=>{let m=0;lyL().fl.forEach(f=>f.r.concat(f.o).forEach(z=>m=Math.max(m,z.i)));return m+1;},lyNm=t=>{const n=lyF().r.filter(r=>r.t===t).length;return LYT[t][0]+(n?' '+(n+1):'');};
+function lyUndo(back){const a=back?LY.hist:LY.redo,b=back?LY.redo:LY.hist;if(!a.length)return;b.push(lySnapTx());lyPut(a.pop());lyAll();}
+function lyFitO(f){f.o=f.o.filter(o=>f.r.some(r=>r.i===o.r));f.o.forEach(o=>{const l=lyLen(f.r.find(r=>r.i===o.r),o.s);if(o.w>l)o.w=lyR(l);o.p=lyR(Math.max(0,Math.min(o.p,l-o.w)));});}
+function lyDel(){const f=lyF(),s=LY.sel;if(!s)return;lyEdit(()=>{if(s.k==='r'){f.r=f.r.filter(r=>r.i!==s.i);f.o=f.o.filter(o=>o.r!==s.i);}else f.o=f.o.filter(o=>o.i!==s.i);LY.sel=null;});}
+function lyCopy(){const r=lySelR(),f=lyF();if(!r)return;if(f.r.length>=60)return lyMsg('This floor is full. It holds 60 rooms.');lyEdit(()=>{const id=lyId(),c=Object.assign({},r,{i:id,x:lyR(r.x+r.w),n:(r.n+' copy').slice(0,40)});f.r.push(c);let k=id+1;f.o.filter(o=>o.r===r.i).forEach(o=>f.o.push(Object.assign({},o,{i:k++,r:id})));LY.sel={k:'r',i:id};});}
+function lyAddRoom(x,y,w,h,t){const f=lyF();if(f.r.length>=60)return lyMsg('This floor is full. It holds 60 rooms.');lyEdit(()=>{const id=lyId();f.r.push({i:id,t:t||LY.t,n:lyNm(t||LY.t),x:lyR(x),y:lyR(y),w:lyR(w),h:lyR(h)});LY.sel={k:'r',i:id};});}
+function lyAddO(k,r,s,mid){const f=lyF(),l=lyLen(r,s),w=Math.min(k==='d'?LY.dw:LY.ww,l),h=k==='d'?LY.dh:LY.wh;if(f.o.length>=200)return;const taken=f.o.filter(o=>o.r===r.i&&o.s===s);let p=mid==null?(l-w)/2:mid-w/2;if(mid==null&&taken.length)p=Math.max(...taken.map(o=>o.p+o.w))+.3;p=Math.max(0,Math.min(l-w,Math.round(p/LY.snap)*LY.snap));if(taken.some(o=>p<o.p+o.w-1e-6&&p+w>o.p+1e-6))return lyMsg('There is no room for it there. Move the other one first, or use a smaller width.');lyEdit(()=>{const id=lyId();f.o.push({i:id,k,r:r.i,s,p:lyR(p),w:lyR(w),h:lyR(h)});LY.sel={k:'o',i:id};});}
+function lyMsg(t){const e=$('#lyMsg');if(e)e.textContent=t||({sel:'Press a room to select it. Drag it to move it, or drag a white handle to resize it. Drag an empty place to move the view.',room:'Drag on the grid to draw a room. Join rooms to make an L-shape.',win:'Press a wall to add a window.',door:'Press a wall to add a door.'}[LY.tool]);}
+const lyPx=(x,y)=>[(x-LY.vx)*LY.s,(y-LY.vy)*LY.s];
+function lyZoomFit(){const v=$('#lySvg'),L=lyL();if(!v||!v.clientWidth)return;const R=L.fl.flatMap(f=>f.r),b=L.fl[LY.f].bg;let a=[0,0,12,8];if(R.length)a=[Math.min(...R.map(r=>r.x)),Math.min(...R.map(r=>r.y)),Math.max(...R.map(r=>r.x+r.w)),Math.max(...R.map(r=>r.y+r.h))];else if(b)a=[b.x,b.y,b.x+b.w*b.s,b.y+b.h*b.s];
+  LY.s=Math.min(120,Math.max(3,Math.min(v.clientWidth/(a[2]-a[0]+3),v.clientHeight/(a[3]-a[1]+3))));LY.vx=(a[0]+a[2])/2-v.clientWidth/2/LY.s;LY.vy=(a[1]+a[3])/2-v.clientHeight/2/LY.s;}
+function lyZoom(k,px,py){const v=$('#lySvg');if(px==null){px=v.clientWidth/2;py=v.clientHeight/2;}const x=LY.vx+px/LY.s,y=LY.vy+py/LY.s;LY.s=Math.min(200,Math.max(2,LY.s*k));LY.vx=x-px/LY.s;LY.vy=y-py/LY.s;lyDraw();}
+function lyDraw(){const v=$('#lySvg');if(!v)return;if(LY.fit&&v.clientWidth){LY.fit=false;lyZoomFit();}const L=lyL(),f=lyF(),G=LY.G=lyGeo(L),F=G.fl[LY.f],W=v.clientWidth||600,H=v.clientHeight||400,s=LY.s,line=(e,c,w,x='')=>{const a=e.ax==='x'?[e.a0,e.c,e.a1,e.c]:[e.c,e.a0,e.c,e.a1],p=lyPx(a[0],a[1]),q=lyPx(a[2],a[3]);return`<line x1="${p[0].toFixed(1)}" y1="${p[1].toFixed(1)}" x2="${q[0].toFixed(1)}" y2="${q[1].toFixed(1)}" stroke="${c}" stroke-width="${w}" ${x}/>`;};
+  let h='';if(f.bg){const p=lyPx(f.bg.x,f.bg.y);h+=`<image href="${f.bg.d}" x="${p[0]}" y="${p[1]}" width="${f.bg.w*f.bg.s*s}" height="${f.bg.h*f.bg.s*s}" preserveAspectRatio="none" opacity="${f.bg.a}"/>`;}
+  const st=s>=14?1:s>=5?5:10;for(let x=Math.ceil(LY.vx/st)*st;(x-LY.vx)*s<W;x+=st){const p=((x-LY.vx)*s).toFixed(1);h+=`<line x1="${p}" y1="0" x2="${p}" y2="${H}" class="${x%5?'g1':'g5'}"/>`;}for(let y=Math.ceil(LY.vy/st)*st;(y-LY.vy)*s<H;y+=st){const p=((y-LY.vy)*s).toFixed(1);h+=`<line x1="0" y1="${p}" x2="${W}" y2="${p}" class="${y%5?'g1':'g5'}"/>`;}
+  if(LY.f)h+=`<g class="below">${lyRects(G,z=>G.fl[LY.f-1].c[z]===1||G.fl[LY.f-1].c[z]===2).map(r=>{const p=lyPx(r[0],r[1]);return`<rect x="${p[0]}" y="${p[1]}" width="${(r[2]-r[0])*s}" height="${(r[3]-r[1])*s}"/>`;}).join('')}${G.fl[LY.f-1].ext.map(e=>line(e,'#8d877b',2,'stroke-dasharray="6 5"')).join('')}</g>`;
+  const ord=f.r.slice().sort((a,b)=>(a.t==='terrace'?0:a.t==='void'?2:1)-(b.t==='terrace'?0:b.t==='void'?2:1));
+  h+=ord.map(r=>{const p=lyPx(r.x,r.y),w=r.w*s,z=r.h*s,on=LY.sel&&LY.sel.k==='r'&&LY.sel.i===r.i,tx=p[0]+w/2,ty=p[1]+z/2,big=w>74&&z>42,max=Math.floor(w/8);return`<g data-ri="${r.i}"><rect x="${p[0]}" y="${p[1]}" width="${w}" height="${z}" fill="${r.t==='void'?'url(#lyV)':LYT[r.t][1]}" fill-opacity="${f.bg?.62:.95}" stroke="${on?'#23231f':'#8d877b'}" stroke-width="${on?2.5:1}"${r.t==='terrace'?' stroke-dasharray="5 4"':''}/>${big?`<text x="${tx}" y="${ty-3}">${esc(r.n.length>max?r.n.slice(0,Math.max(1,max-1))+'…':r.n)}</text><text x="${tx}" y="${ty+15}" class="d">${lyM(lyR(r.w*r.h,100))} m²</text>`:''}</g>`;}).join('');
+  h+=F.int.map(e=>line(e,'#6f6a62',2)).join('')+F.ext.map(e=>line(e,'#23231f',5,'stroke-linecap="square"')).join('');
+  h+=F.op.map(q=>{const on=LY.sel&&LY.sel.k==='o'&&LY.sel.i===q.o.i;return`<g data-oi="${q.o.i}">${line(q,'transparent',22)}${line(q,on?'#23231f':'#fff',on?11:8)}${line(q,q.k==='d'?'#b4653f':'#3f86c6',5)}</g>`;}).join('');
+  const r=lySelR();if(r&&!lySm()){const p=lyPx(r.x,r.y),w=r.w*s,z=r.h*s;h+=[['nw',0,0],['n',.5,0],['ne',1,0],['e',1,.5],['se',1,1],['s',.5,1],['sw',0,1],['w',0,.5]].map(([k,a,b])=>`<g data-h="${k}"><circle cx="${p[0]+w*a}" cy="${p[1]+z*b}" r="14" fill="transparent"/><rect x="${p[0]+w*a-5}" y="${p[1]+z*b-5}" width="10" height="10" class="hd"/></g>`).join('');h+=`<text x="${p[0]+w/2}" y="${p[1]-12}" class="m">${lyM(r.w)} m × ${lyM(r.h)} m</text>`;}
+  const d=LY.drag;if(d&&d.k==='new'&&d.r){const p=lyPx(d.r.x,d.r.y);h+=`<rect x="${p[0]}" y="${p[1]}" width="${d.r.w*s}" height="${d.r.h*s}" fill="${LYT[LY.t][1]}" fill-opacity=".7" stroke="#23231f" stroke-width="2"/><text x="${p[0]+d.r.w*s/2}" y="${p[1]-12}" class="m">${lyM(d.r.w)} m × ${lyM(d.r.h)} m</text>`;}
+  if(LY.cal)h+=LY.cal.map(c=>{const p=lyPx(c[0],c[1]);return`<circle cx="${p[0]}" cy="${p[1]}" r="7" fill="#b4653f" stroke="#fff" stroke-width="2"/>`;}).join('');
+  const bar=[1,2,5,10,20,50].find(b=>b*s>=60)||50,na=-L.north;h+=`<g class="sc" transform="translate(16 ${H-18})"><path d="M0 -6V0H${bar*s}V-6"/><text x="${bar*s/2}" y="-8" class="m">${bar} m</text></g><g transform="translate(${W-34} 40) rotate(${na})" class="na"><circle r="21"/><path d="M0 -15 7 9 0 4 -7 9Z"/><text y="-24" transform="rotate(${-na} 0 -24)" class="m">N</text></g>`;
+  v.innerHTML=`<defs><pattern id="lyV" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="9" height="9" fill="#fff"/><line x1="0" y1="0" x2="0" y2="9" stroke="#b9b3a6" stroke-width="2"/></pattern></defs>`+h;
+  $('#lyEmpty').hidden=!!f.r.length||!!d||!!f.bg;}
+function lyBar(){const L=lyL(),f=lyF();$$('[data-lt]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lt===LY.tool));$('#lySvg').dataset.t=LY.cal?'cal':LY.tool;
+  $('#lyFl').innerHTML=L.fl.map((x,i)=>`<button type="button" data-lf="${i}" aria-selected="${i===LY.f}">Floor ${i+1}</button>`).join('')+(L.fl.length<3?'<button type="button" data-la="addf">+ Add floor</button>':'');
+  $('#lyUn').disabled=!LY.hist.length;$('#lyRe').disabled=!LY.redo.length;$('#lyClr').disabled=!f.r.length;$('#lyCb').hidden=!LY.f||!!f.r.length||!L.fl[LY.f-1].r.length;$('#lyRf').hidden=L.fl.length<2;$('#lyNo').value=L.north;
+  $('#lyBg').innerHTML=f.bg?`<button type="button" class="btn sm" data-la="cal">Set the scale</button><label class="lyO">Picture strength <input type="range" min=".1" max="1" step=".1" value="${f.bg.a}" id="lyOp"></label><button type="button" class="btn sm" data-la="bgx">Remove picture</button>`:'<button type="button" class="btn sm" data-la="bg">Trace a floor plan picture</button>';
+  $('#lySz').innerHTML=LY.tool==='win'||LY.tool==='door'?[['w','Width'],['h','Height']].map(([k,l])=>`<label>${l} <input type="text" inputmode="decimal" maxlength="6" data-ld="${(LY.tool==='door'?'d':'w')+k}" value="${LY[(LY.tool==='door'?'d':'w')+k]}"> m</label>`).join(''):LY.tool==='room'?`<label>Room type ${npSel(Object.keys(LYT).map(k=>[k,LYT[k][0]]),LY.t,'id="lyTy"')}</label>`:'';}
+const lyNum=(l,k,v,u='m')=>`<label class="lyN">${l}<span><input type="text" inputmode="decimal" maxlength="8" autocomplete="off" data-lp="${k}" value="${v}"> ${u}</span></label>`,lyTypes=v=>npSel(Object.keys(LYT).map(k=>[k,LYT[k][0]]),v,'data-lp="t"');
+function lyPanel(){const r=lySelR(),o=lySelO(),b=$('#lyP');if(r)b.innerHTML=`<h3>Selected room</h3><label class="lyN">Name<span><input type="text" class="wd" maxlength="40" autocomplete="off" data-lp="n" value="${esc(r.n)}"></span></label><label class="lyN">Type<span>${lyTypes(r.t)}</span></label>${lyNum('Length, left to right','w',r.w)}${lyNum('Width, top to bottom','h',r.h)}${lyNum('From left','x',r.x)}${lyNum('From top','y',r.y)}
+     <div class="flex" style="margin:10px 0 0"><button type="button" class="btn sm" data-la="copy">Copy</button><button type="button" class="btn sm" data-la="del">Delete</button></div>
+     <h3>Add to this room</h3><label class="lyN">Wall<span>${npSel(LYS.map((x,i)=>[String(i),x]),String(LY.ps||0),'id="lyPs"')}</span></label><div class="flex" style="margin-top:8px"><button type="button" class="btn sm" data-la="aw">Add window</button><button type="button" class="btn sm" data-la="ad">Add door</button></div>`;
+  else if(o){const q=LY.G.fl[LY.f].op.find(z=>z.o.i===o.i);b.innerHTML=`<h3>Selected ${o.k==='d'?'door':'window'}</h3>${lyNum('Width','w',o.w)}${lyNum('Height','h',o.h)}${lyNum('From the corner','p',o.p)}<p class="hint" style="margin:8px 0">${q&&q.e?`On an outside wall facing ${WDIR[q.e.d*2].toLowerCase()}.`:'On an inside wall, so it is not counted in the window area.'}</p><button type="button" class="btn sm" data-la="del">Delete</button>`;}
+  else b.innerHTML='<h3>Nothing selected</h3><p class="hint" style="margin:0">Draw a room, or press one to change its name, type or size.</p>';}
+function lyList(){const f=lyF();$('#lyL').innerHTML=f.r.map(r=>`<div class="lyRow" data-lr="${r.i}"><label>Name<input type="text" maxlength="40" autocomplete="off" data-lp="n" value="${esc(r.n)}"></label><label>Type${lyTypes(r.t)}</label>${[['w','Length, m'],['h','Width, m'],['x','From left, m'],['y','From top, m']].map(([k,l])=>`<label>${l}<input type="text" inputmode="decimal" maxlength="8" autocomplete="off" data-lp="${k}" value="${r[k]}"></label>`).join('')}<div class="ac"><button type="button" class="tyLink" data-la="pick">Doors and windows</button><button type="button" class="tyLink" data-la="rowx">Delete</button></div></div>`).join('')||'<p class="muted" style="margin:0">No rooms on this floor yet.</p>';}
+function lyQty(){const L=lyL(),G=LY.G||lyGeo(L),b=$('#lyQ'),Q=qkQ(),fh=npNum(Q.f.fh);if(!lyHas(L)){b.innerHTML='<h3>Areas from the drawing</h3><p class="hint" style="margin:0">Draw at least one room. Until then, the estimate uses the simple rectangle in part 2.</p>';return;}
+  const C=QC,m=v=>lyM(lyR(v,100))+' m²',wall=G.lenByDir.map((l,i)=>fh>0?l*fh:null),tw=wall[0]==null?null:wall.reduce((a,x)=>a+x,0),ww=G.w.reduce((a,x)=>a+x,0),row=(l,v)=>`<div><dt>${l}</dt><dd>${v}</dd></div>`,ty=npNum(Q.f.gfa),df=ty>0&&Math.abs(ty-G.gfa)/G.gfa>.005;
+  b.innerHTML=`<h3>Areas from the drawing</h3><dl class="num">${row('GFA, voids not counted',m(G.gfa))}${row('Ground floor area',m(G.grd))}${row('Perimeter, ground floor',lyM(lyR(G.per,100))+' m')}${G.terr?row('Terraces, listed apart',m(G.terr)):''}${row('Outside wall area',tw==null?'needs the floor height':m(tw))}${QKW.map(([k,n],i)=>row('Windows and doors, '+n.toLowerCase(),G.any?m(G.w[i]):'not drawn')).join('')}${row('Windows to walls (WWR)',tw&&G.any?lyM(lyR(ww/tw*100,10))+'%':'not drawn')}${row('Roof area',C&&C.G?m(C.A.roof):m(G.plan))}</dl>
+   ${df?`<div class="npGap" role="status"><b>The GFA is not the same.</b> You typed ${m(ty)} and the drawing has ${m(G.gfa)}. Which one should the estimate use?<div class="flex" style="margin-top:8px"><button type="button" class="btn sm" data-la="gt" aria-pressed="${Q.gs!=='drawn'}">Typed: ${m(ty)}</button><button type="button" class="btn sm" data-la="gd" aria-pressed="${Q.gs==='drawn'}">Drawn: ${m(G.gfa)}</button></div></div>`:''}${G.any?'':`<p class="hint" style="margin:8px 0 0">No windows drawn yet, so the ${Q.f.wwr||35}% in part 2 is used.</p>`}${L.north%90?'<p class="hint" style="margin:8px 0 0">OTTV has values for four directions, so each wall uses the nearest one.</p>':''}`;}
+let lyT=0;
+function lyAll(){lyDraw();lyBar();lyPanel();if(!$('#lyL').contains(document.activeElement))lyList();lyQty();lyMsg();clearTimeout(lyT);lyT=setTimeout(()=>{if($('#lyQ')){qkLive();lyQty();l3Build();}},90);}
+function lyHtml(){const q=lySm();return`<section class="card npC" id="lyS"><h2>3. Draw the layout <span class="muted" style="font-size:15px;font-weight:400">(optional)</span></h2><p class="hint">Draw rooms on a grid in metres. The areas, cost, carbon and life cycle cost update as you draw.</p>
+  <div class="tyTabs lyFl" id="lyFl" role="tablist" aria-label="Floors"></div>
+  <div class="lyTb"><div class="fcPick lyTo" role="group" aria-label="Drawing tool"><button type="button" data-lt="sel">Select</button><button type="button" data-lt="room">Room</button><button type="button" data-lt="win">Window</button><button type="button" data-lt="door">Door</button></div><div id="lySz" class="lySz"></div><div class="lyB"><button type="button" class="btn sm" data-la="undo" id="lyUn">Undo</button><button type="button" class="btn sm" data-la="redo" id="lyRe">Redo</button><button type="button" class="btn sm" data-la="zi" aria-label="Zoom in">+</button><button type="button" class="btn sm" data-la="zo" aria-label="Zoom out">−</button><button type="button" class="btn sm" data-la="fit">Fit</button><button type="button" class="btn sm" data-la="clr" id="lyClr">Clear floor</button></div></div>
+  <p class="lyHint" id="lyMsg" role="status"></p><p class="lyPh">On a phone, type the room sizes in the list below. The drawing updates by itself.</p>
+  <div class="lyG"><div class="lyC"><svg id="lySvg" tabindex="0" role="application" aria-label="Floor plan drawing. Use the room list below to type sizes instead."></svg><div class="lyE" id="lyEmpty">Nothing drawn on this floor yet.<br>Choose Room, then drag on the grid.</div></div><aside class="lyA"><div id="lyP"></div><div id="lyQ"></div></aside></div>
+  <div class="lyX"><label>Snap ${npSel([['0.5','every 0.5 m'],['0.1','every 0.1 m']],String(LY.snap),'id="lySn"')}</label><label>Top of the drawing faces ${npSel(Array.from({length:24},(_,i)=>[String(i*15),i%3?i*15+'°':WDIR[i/3]+` (${i*15}°)`]),'0','id="lyNo"')}</label><button type="button" class="btn sm" data-la="cb" id="lyCb">Copy the floor below</button><button type="button" class="btn sm" data-la="rf" id="lyRf">Remove this floor</button><span id="lyBg" class="lyBgc"></span><input type="file" id="lyFi" accept="image/png,image/jpeg,image/webp" hidden></div>
+  <details class="how" id="lyLd"${q?' open':''}><summary>Room list: type the sizes</summary><div id="lyL"></div><button type="button" class="btn" data-la="addr" style="margin-top:10px">Add a room</button></details>
+  <div id="l3W"><h3>3D model</h3><p class="hint">Simple 3D model from your layout, not a design drawing. Drag to turn it. Press a part to see its size, cost and carbon.</p><div class="l3T"><div class="fcPick" role="group" aria-label="Show" id="l3F"></div><button type="button" class="btn sm" data-l3="roof" id="l3R" aria-pressed="false">Hide roof</button><div class="fcPick" role="group" aria-label="Colours" id="l3K"><button type="button" data-l3="mat">Materials</button><button type="button" data-l3="kept">Kept and new</button></div><button type="button" class="btn sm" data-l3="zi" aria-label="Zoom in on the 3D model">+</button><button type="button" class="btn sm" data-l3="zo" aria-label="Zoom out of the 3D model">−</button><button type="button" class="btn sm" data-l3="rst">Reset view</button></div>
+   <div class="l3G"><div class="l3C" id="l3C"></div><aside id="l3I" aria-live="polite"></aside></div></div></section>`;}
+function lyPic(file){const u=URL.createObjectURL(file),m=new Image();m.onload=()=>{URL.revokeObjectURL(u);const k=Math.min(1,1400/Math.max(m.width,m.height)),c=document.createElement('canvas');c.width=Math.max(1,Math.round(m.width*k));c.height=Math.max(1,Math.round(m.height*k));const g=c.getContext('2d');g.fillStyle='#fff';g.fillRect(0,0,c.width,c.height);g.drawImage(m,0,0,c.width,c.height);lyF().bg={d:c.toDataURL('image/jpeg',.72),w:c.width,h:c.height,s:20/c.width,x:0,y:0,a:.5};LY.fit=!lyF().r.length;LY.cal=[];lyAll();lyMsg('Now set the scale. Press one end of a length you know, for example a wall.');};m.onerror=()=>{URL.revokeObjectURL(u);lyMsg('That picture could not be opened. Use a JPG or PNG picture.');};m.src=u;}
+function lyCalPt(x,y){LY.cal.push([x,y]);lyDraw();if(LY.cal.length<2){lyMsg('Now press the other end of that length.');return;}const[a,b]=LY.cal,d=Math.hypot(a[0]-b[0],a[1]-b[1]);if(d<.01){LY.cal=[];lyDraw();lyMsg('The two points are the same. Press one end again.');return;}
+  dlg('Set the scale',`<div class="npF"><label for="lyD">Real distance between the two points</label><span class="bx"><input type="text" inputmode="decimal" id="lyD" maxlength="8" autocomplete="off"><span class="un">m</span></span><span class="er" id="lyDe" role="alert"></span></div><div class="flex" style="margin-top:14px"><button class="btn pri" id="lyDy">Set the scale</button><button class="btn" id="lyDn">Cancel</button></div>`);$('#lyD').focus();
+  $('#lyDn').onclick=()=>{closeDlg();LY.cal=null;lyAll();};$('#lyDy').onclick=()=>{const v=npNum($('#lyD').value);if(!(v>0&&v<=1000)){$('#lyDe').textContent='Enter a distance in metres, for example 9.6.';return;}const g=lyF().bg,k=v/d;closeDlg();if(g){g.x=lyR(a[0]-(a[0]-g.x)*k);g.y=lyR(a[1]-(a[1]-g.y)*k);g.s*=k;}LY.cal=null;LY.tool='room';LY.fit=!lyF().r.length;lyAll();lyMsg('Scale set. Now draw the rooms over the picture.');};}
+/* the drawing area: mouse, pen and touch */
+function lyInit(){const v=$('#lySvg');if(LY.own!==NP.q){LY.own=NP.q;LY.hist=[];LY.redo=[];LY.f=0;LY.sel=null;LY.tool='sel';L3.fl=-1;L3.done=false;}   // another project: forget the old undo steps
+  LY.fit=true;LY.drag=null;LY.cal=null;LY.pts.clear();lyAll();l3Mount();
+  const pos=e=>{const b=v.getBoundingClientRect();return[LY.vx+(e.clientX-b.left)/LY.s,LY.vy+(e.clientY-b.top)/LY.s,e.clientX-b.left,e.clientY-b.top];};
+  const edge=(z,ax,skip)=>{const t=9/LY.s;let best=null,bd=t;lyF().r.forEach(r=>{if(r.i===skip)return;(ax?[r.y,r.y+r.h]:[r.x,r.x+r.w]).forEach(q=>{const d=Math.abs(q-z);if(d<bd){bd=d;best=q;}});});return best==null?lyR(Math.round(z/LY.snap)*LY.snap):best;};
+  v.onpointerdown=e=>{const t=e.target,p=pos(e);if(lySm()){const g=t.closest('[data-oi],[data-ri]');LY.sel=g?{k:g.dataset.oi?'o':'r',i:+(g.dataset.oi||g.dataset.ri)}:null;lyDraw();lyPanel();return;}
+    LY.pts.set(e.pointerId,p);try{v.setPointerCapture(e.pointerId);}catch(_){}v.focus({preventScroll:true});e.preventDefault();
+    if(LY.pts.size===2){if(LY.drag&&LY.drag.tx&&LY.drag.k!=='new')lyPut(LY.drag.tx);LY.drag=null;const[a,b]=[...LY.pts.values()];LY.pin={d:Math.hypot(a[2]-b[2],a[3]-b[3]),s:LY.s,mx:(a[2]+b[2])/2,my:(a[3]+b[3])/2,x:LY.vx+(a[2]+b[2])/2/LY.s,y:LY.vy+(a[3]+b[3])/2/LY.s};return;}
+    if(LY.pts.size>2)return;if(LY.cal){lyCalPt(p[0],p[1]);return;}
+    if(LY.tool==='room'){LY.drag={k:'new',x:edge(p[0],0),y:edge(p[1],1),r:null};return;}
+    if(LY.tool==='win'||LY.tool==='door'){let best=null,bd=22/LY.s;lyF().r.forEach(r=>{if(r.t==='terrace'||r.t==='void')return;[0,1,2,3].forEach(s=>{const V=s%2,a=V?p[1]-r.y:p[0]-r.x,l=lyLen(r,s),c=[r.y,r.x+r.w,r.y+r.h,r.x][s],d=Math.abs((V?p[0]:p[1])-c);if(a>=0&&a<=l&&d<bd){bd=d;best=[r,s,a];}});});if(best)lyAddO(LY.tool==='door'?'d':'w',...best);else lyMsg('Press closer to a wall.');return;}
+    const h=t.closest('[data-h]'),o=t.closest('[data-oi]'),r=t.closest('[data-ri]'),tx=lySnapTx();
+    if(h){const q=lySelR();LY.drag={k:'size',h:h.dataset.h,r:q,o:Object.assign({},q),p,tx};}
+    else if(o){LY.sel={k:'o',i:+o.dataset.oi};const q=lySelO();LY.drag={k:'open',q,o:q.p,p,tx};lyDraw();lyPanel();}
+    else if(r){LY.sel={k:'r',i:+r.dataset.ri};const q=lySelR();LY.drag={k:'move',r:q,o:Object.assign({},q),p,tx};lyDraw();lyPanel();}
+    else{LY.sel=null;LY.drag={k:'pan',vx:LY.vx,vy:LY.vy,p};lyDraw();lyPanel();}};
+  v.onpointermove=e=>{if(!LY.pts.has(e.pointerId))return;const p=pos(e);LY.pts.set(e.pointerId,p);if(LY.pin&&LY.pts.size===2){const[a,b]=[...LY.pts.values()],mx=(a[2]+b[2])/2,my=(a[3]+b[3])/2;LY.s=Math.min(200,Math.max(2,LY.pin.s*Math.hypot(a[2]-b[2],a[3]-b[3])/Math.max(20,LY.pin.d)));LY.vx=LY.pin.x-mx/LY.s;LY.vy=LY.pin.y-my/LY.s;lyDraw();return;}
+    const d=LY.drag;if(!d)return;if(d.k==='pan'){LY.vx=d.vx-(p[2]-d.p[2])/LY.s;LY.vy=d.vy-(p[3]-d.p[3])/LY.s;lyDraw();return;}
+    if(d.k==='new'){const x=edge(p[0],0),y=edge(p[1],1);d.r={x:Math.min(x,d.x),y:Math.min(y,d.y),w:Math.abs(x-d.x),h:Math.abs(y-d.y)};lyDraw();return;}
+    const mx=p[0]-d.p[0],my=p[1]-d.p[1];if(!d.go&&Math.hypot(p[2]-d.p[2],p[3]-d.p[3])<4)return;d.go=true;
+    if(d.k==='move'){const f=(z,l,ax)=>{const a=edge(z,ax,d.r.i),b=edge(z+l,ax,d.r.i)-l;return lyR(Math.abs(a-z)<=Math.abs(b-z)?a:b);};d.r.x=f(d.o.x+mx,d.o.w,0);d.r.y=f(d.o.y+my,d.o.h,1);}
+    else if(d.k==='size'){const r=d.r,o=d.o,mn=Math.max(.3,LY.snap);if(d.h.includes('e'))r.w=lyR(Math.max(mn,edge(o.x+o.w+mx,0,r.i)-o.x));if(d.h.includes('s'))r.h=lyR(Math.max(mn,edge(o.y+o.h+my,1,r.i)-o.y));if(d.h.includes('w')){const x=Math.min(o.x+o.w-mn,edge(o.x+mx,0,r.i));r.x=lyR(x);r.w=lyR(o.x+o.w-x);}if(d.h.includes('n')){const y=Math.min(o.y+o.h-mn,edge(o.y+my,1,r.i));r.y=lyR(y);r.h=lyR(o.y+o.h-y);}lyFitO(lyF());}
+    else if(d.k==='open'){const r=lyF().r.find(z=>z.i===d.q.r),l=lyLen(r,d.q.s);d.q.p=lyR(Math.max(0,Math.min(l-d.q.w,Math.round((d.o+(d.q.s%2?my:mx))/.1)*.1)));}
+    lyDraw();lyQty();clearTimeout(lyT);lyT=setTimeout(()=>{if($('#lyQ')){qkLive();l3Build();}},120);};
+  const up=e=>{if(!LY.pts.has(e.pointerId))return;LY.pts.delete(e.pointerId);if(LY.pin){if(LY.pts.size<2){LY.pin=null;LY.pts.clear();lyAll();}return;}const d=LY.drag;LY.drag=null;if(!d)return;
+    if(d.k==='new'){if(d.r&&d.r.w>=.3&&d.r.h>=.3&&e.type==='pointerup')lyAddRoom(d.r.x,d.r.y,d.r.w,d.r.h);else{lyDraw();lyMsg('Drag to draw a room. A single press does not make one.');}return;}
+    if(d.k!=='pan'&&d.tx){if(e.type!=='pointerup')lyPut(d.tx);else if(d.go&&lySnapTx()!==d.tx)lyKeep(d.tx);lyAll();}};
+  v.onpointerup=up;v.onpointercancel=up;v.onwheel=e=>{if(!e.ctrlKey&&document.activeElement!==v)return;e.preventDefault();const p=pos(e);lyZoom(e.deltaY<0?1.12:1/1.12,p[2],p[3]);};
+  v.onkeydown=e=>{const k=e.key,z=(e.ctrlKey||e.metaKey)&&k.toLowerCase();if(z==='z'){e.preventDefault();lyUndo(!e.shiftKey);return;}if(z==='y'){e.preventDefault();lyUndo(false);return;}const r=lySelR(),A={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]}[k];if((k==='Delete'||k==='Backspace')&&LY.sel){e.preventDefault();lyDel();}else if(A&&r){e.preventDefault();lyEdit(()=>{r.x=lyR(r.x+A[0]*LY.snap);r.y=lyR(r.y+A[1]*LY.snap);});}else if(k==='Escape'){LY.sel=null;LY.cal=null;LY.tool='sel';lyAll();}};
+  $('#lyFi').onchange=e=>{const f=e.target.files[0];e.target.value='';if(f)lyPic(f);};
+  if(LY.ro)LY.ro.disconnect();let w0=v.clientWidth;LY.ro=new ResizeObserver(()=>{if(v.clientWidth&&v.clientWidth!==w0){if(!w0)LY.fit=true;w0=v.clientWidth;lyDraw();}});LY.ro.observe(v);}
+/* typed changes: the box keeps the cursor, only the drawing and figures refresh */
+function lyType(x){const d=x.dataset;if(d.ld){const v=npNum(x.value),ok=v>=.1&&v<=(d.ld[1]==='h'?20:50);x.toggleAttribute('aria-invalid',!ok);if(!ok)x.setAttribute('aria-invalid','true');else LY[d.ld]=lyR(v);return;}
+  if(!d.lp)return;const row=x.closest('[data-lr]'),f=lyF(),t=row?f.r.find(r=>r.i===+row.dataset.lr):lySelR()||lySelO();if(!t)return;const k=d.lp;if(k==='n')t.n=x.value.slice(0,40);else if(k==='t'){const auto=t.n===LYT[t.t][0]||/^.+ \d+$/.test(t.n)&&t.n.startsWith(LYT[t.t][0]);t.t=x.value;if(auto){t.n='';t.n=lyNm(t.t).replace(/ 1$/,'');}}
+  else{const v=npNum(x.value),o=!('x' in t),lim=k==='x'||k==='y'?[-500,500]:k==='p'?[0,500]:o?[.1,k==='h'?20:50]:[.1,500],ok=v!=null&&v>=lim[0]&&v<=lim[1];x.removeAttribute('aria-invalid');if(!ok){x.setAttribute('aria-invalid','true');lyMsg(`Enter a number from ${lim[0]} to ${lim[1]}.`);return;}t[k]=lyR(v);lyMsg();}
+  lyFitO(f);lyDraw();lyQty();clearTimeout(lyT);lyT=setTimeout(()=>{if($('#lyQ')){qkLive();lyQty();l3Build();}},150);}
+{const root=$('#tab-newp');let pre=null;const inL=e=>e.target.closest&&e.target.closest('#lyS');
+  root.addEventListener('focusin',e=>{if(inL(e)&&e.target.dataset.lp)pre=lySnapTx();});
+  root.addEventListener('input',e=>{if(!inL(e))return;const x=e.target;if(x.id==='lyOp'){lyF().bg.a=+x.value;lyDraw();return;}if(x.tagName!=='SELECT')lyType(x);});
+  root.addEventListener('change',e=>{if(!inL(e))return;const x=e.target;if(x.id==='lySn'){LY.snap=+x.value;return;}if(x.id==='lyTy'){LY.t=x.value;return;}if(x.id==='lyPs'){LY.ps=+x.value;return;}if(x.id==='lyNo'){lyEdit(()=>{lyL().north=+x.value;});return;}if(x.id==='lyOp'){npSave();return;}if(x.tagName==='SELECT')lyType(x);if(x.dataset.lp&&pre!=null){if(lySnapTx()!==pre)lyKeep(pre);pre=lySnapTx();lyBar();if(x.closest('#lyL'))lyPanel();else lyList();}});
+  root.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||!b.closest('#lyS'))return;const d=b.dataset,f=lyF(),L=lyL();if(d.l3){l3Btn(d.l3);return;}if(d.l3f!=null){L3.fl=+d.l3f;l3Show();return;}if(d.lt){LY.tool=d.lt;LY.cal=null;lyAll();return;}if(d.lf!=null){LY.f=+d.lf;LY.sel=null;LY.cal=null;lyAll();return;}
+    const a=d.la;if(!a)return;const row=b.closest('[data-lr]');
+    if(a==='undo'||a==='redo')lyUndo(a==='undo');else if(a==='zi')lyZoom(1.25);else if(a==='zo')lyZoom(.8);else if(a==='fit'){LY.fit=true;lyDraw();}else if(a==='clr'){lyEdit(()=>{f.r=[];f.o=[];LY.sel=null;});lyMsg('Floor cleared. Press Undo to get it back.');}
+    else if(a==='addf'){lyEdit(()=>{L.fl.push({r:[],o:[]});LY.f=L.fl.length-1;LY.sel=null;});}else if(a==='rf'){delete f.bg;lyEdit(()=>{L.fl.splice(LY.f,1);LY.f=Math.max(0,LY.f-1);LY.sel=null;});lyMsg('Floor removed. Press Undo to get it back.');}
+    else if(a==='cb'){lyEdit(()=>{const s=L.fl[LY.f-1];let id=lyId();const m={};f.r=s.r.map(r=>{m[r.i]=id;return Object.assign({},r,{i:id++});});f.o=s.o.map(o=>Object.assign({},o,{i:id++,r:m[o.r]}));});}
+    else if(a==='bg')$('#lyFi').click();else if(a==='bgx'){delete f.bg;LY.cal=null;lyAll();}else if(a==='cal'){LY.cal=[];lyBar();lyDraw();lyMsg('Press one end of a length you know.');}
+    else if(a==='copy')lyCopy();else if(a==='del')lyDel();else if(a==='aw'||a==='ad')lyAddO(a==='ad'?'d':'w',lySelR(),+$('#lyPs').value);
+    else if(a==='addr'){const R=f.r;lyAddRoom(R.length?Math.max(...R.map(r=>r.x+r.w)):0,R.length?Math.min(...R.map(r=>r.y)):0,4,3,'cafe');LY.fit=true;lyAll();lyList();}
+    else if(a==='rowx'){LY.sel={k:'r',i:+row.dataset.lr};lyDel();lyList();}else if(a==='pick'){LY.sel={k:'r',i:+row.dataset.lr};lyDraw();lyPanel();$('#lyP').scrollIntoView({block:'center',behavior:REDUCED.matches?'instant':'smooth'});}
+    else if(a==='gt'||a==='gd'){qkQ().gs=a==='gd'?'drawn':'typed';qkLive();lyQty();}});}
+/* ---------- plan as a picture (PDF, and when 3D does not work) ---------- */
+function lyCanvas(L,fi,W=900,H=600){const c=document.createElement('canvas');c.width=W;c.height=H;const g=c.getContext('2d'),G=lyGeo(L),F=G.fl[fi],R=L.fl[fi].r;g.fillStyle='#fff';g.fillRect(0,0,W,H);if(!R.length)return c;const A=L.fl.flatMap(f=>f.r),x0=Math.min(...A.map(r=>r.x)),y0=Math.min(...A.map(r=>r.y)),x1=Math.max(...A.map(r=>r.x+r.w)),y1=Math.max(...A.map(r=>r.y+r.h)),s=Math.min((W-120)/(x1-x0),(H-110)/(y1-y0)),X=x=>(W-(x1-x0)*s)/2+(x-x0)*s,Y=y=>(H-(y1-y0)*s)/2+(y-y0)*s;
+  R.slice().sort((a,b)=>(a.t==='terrace'?0:a.t==='void'?2:1)-(b.t==='terrace'?0:b.t==='void'?2:1)).forEach(r=>{g.fillStyle=LYT[r.t][1];g.fillRect(X(r.x),Y(r.y),r.w*s,r.h*s);g.strokeStyle='#8d877b';g.lineWidth=1.5;g.strokeRect(X(r.x),Y(r.y),r.w*s,r.h*s);if(r.t==='void'){g.beginPath();g.moveTo(X(r.x),Y(r.y));g.lineTo(X(r.x+r.w),Y(r.y+r.h));g.moveTo(X(r.x+r.w),Y(r.y));g.lineTo(X(r.x),Y(r.y+r.h));g.stroke();}
+    if(r.w*s>70&&r.h*s>44){g.fillStyle='#23231f';g.textAlign='center';g.font='500 19px Inter, sans-serif';g.fillText(r.n,X(r.x+r.w/2),Y(r.y+r.h/2)-2,r.w*s-8);g.font='17px Inter, sans-serif';g.fillText(lyM(lyR(r.w*r.h,100))+' m²',X(r.x+r.w/2),Y(r.y+r.h/2)+20,r.w*s-8);}});
+  const ln=(e,col,w)=>{g.strokeStyle=col;g.lineWidth=w;g.beginPath();if(e.ax==='x'){g.moveTo(X(e.a0),Y(e.c));g.lineTo(X(e.a1),Y(e.c));}else{g.moveTo(X(e.c),Y(e.a0));g.lineTo(X(e.c),Y(e.a1));}g.stroke();};g.lineCap='square';F.int.forEach(e=>ln(e,'#6f6a62',3));F.ext.forEach(e=>ln(e,'#23231f',7));g.lineCap='butt';F.op.forEach(q=>{ln(q,'#fff',10);ln(q,q.k==='d'?'#b4653f':'#3f86c6',6);});
+  const b=[1,2,5,10,20,50].find(z=>z*s>=80)||50;g.strokeStyle=g.fillStyle='#23231f';g.lineWidth=2;g.beginPath();g.moveTo(24,H-30);g.lineTo(24,H-22);g.lineTo(24+b*s,H-22);g.lineTo(24+b*s,H-30);g.stroke();g.font='17px Inter, sans-serif';g.textAlign='left';g.fillText(b+' m',28,H-32);
+  g.save();g.translate(W-46,56);g.rotate(-L.north*Math.PI/180);g.beginPath();g.moveTo(0,-24);g.lineTo(10,14);g.lineTo(0,6);g.lineTo(-10,14);g.closePath();g.fill();g.restore();g.textAlign='center';g.fillText('N',W-46+Math.sin(-L.north*Math.PI/180)*38,62-Math.cos(L.north*Math.PI/180)*38);return c;}
+/* ---------- simple 3D model ---------- */
+const L3={fl:-1,roof:true,kept:false,th:.75,ph:1.02,r:20,t:null,parts:[],sel:null,bad:false};
+const L3C={wall:'#e9e2d3',int:'#f4f0e7',slab:'#bdb7ab',glass:'#7fb2cf',door:'#a0754f',roof:'#b4653f',flat:'#a9a498',stair:'#cbb893',terr:'#a9ba92',kept:'#6f7f55',new:'#d9a04a'};
+const L3E={slab0:'sub',slab:'upper',wall:'wall',win:'win',door:'win',int:'iwall',idoor:'iwall',roof:'roof',stair:'upper'},L3N={slab0:'Ground floor slab',slab:'Upper floor slab',wall:'Outside wall',win:'Window',door:'Outside door',int:'Inside wall',idoor:'Inside door',roof:'Roof',stair:'Stairs',terr:'Terrace'};
+function l3Fail(){L3.bad=true;const h=$('#l3C');if(!h)return;h.innerHTML='<p class="muted" style="padding:14px;margin:0">3D does not work on this device, so the 2D plan is shown.</p>';const L=lyL(),i=Math.max(0,Math.min(L3.fl,L.fl.length-1));if(lyHas(L)){const c=lyCanvas(L,i);c.className='l3P';h.append(c);}$$('[data-l3]').forEach(b=>b.disabled=true);}
+function l3Mount(){const h=$('#l3C');if(!h)return;if(L3.bad||!window.THREE){l3Fail();l3Tabs();return;}
+  try{if(!L3.rn){const cv=L3.cv=document.createElement('canvas');cv.tabIndex=0;cv.setAttribute('role','img');cv.setAttribute('aria-label','3D model of the layout. Use the arrow keys to turn it.');L3.rn=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true,preserveDrawingBuffer:true});L3.rn.setPixelRatio(Math.min(devicePixelRatio||1,2));L3.sc=new THREE.Scene();L3.cam=new THREE.PerspectiveCamera(36,1,.1,2000);L3.t=new THREE.Vector3();L3.grp=new THREE.Group();const s=new THREE.DirectionalLight(0xffffff,.62),s2=new THREE.DirectionalLight(0xffffff,.22);s.position.set(5,9,7);s2.position.set(-7,5,-6);L3.sc.add(L3.grp,s,s2,new THREE.HemisphereLight(0xffffff,0xb8b0a0,.55));
+      cv.addEventListener('webglcontextlost',e=>{e.preventDefault();l3Fail();});const P=new Map();let mv=0,pd=0,pr=0;
+      cv.addEventListener('pointerdown',e=>{P.set(e.pointerId,[e.clientX,e.clientY]);cv.setPointerCapture(e.pointerId);if(P.size===1)mv=0;if(P.size===2){const[a,b]=[...P.values()];pd=Math.hypot(a[0]-b[0],a[1]-b[1]);pr=L3.r;mv=99;}});
+      cv.addEventListener('pointermove',e=>{const o=P.get(e.pointerId);if(!o)return;const dx=e.clientX-o[0],dy=e.clientY-o[1];P.set(e.pointerId,[e.clientX,e.clientY]);if(P.size===2){const[a,b]=[...P.values()];L3.r=l3Lim(pr*pd/Math.max(10,Math.hypot(a[0]-b[0],a[1]-b[1])));}else{mv+=Math.abs(dx)+Math.abs(dy);L3.th-=dx*.008;L3.ph=Math.min(1.5,Math.max(.08,L3.ph-dy*.008));}l3Draw();});
+      const end=e=>{if(!P.delete(e.pointerId))return;if(e.type==='pointerup'&&mv<6&&!P.size)l3Pick(e);};cv.addEventListener('pointerup',end);cv.addEventListener('pointercancel',end);
+      cv.addEventListener('wheel',e=>{if(!e.ctrlKey&&document.activeElement!==cv)return;e.preventDefault();L3.r=l3Lim(L3.r*(e.deltaY>0?1.1:.9));l3Draw();},{passive:false});
+      cv.addEventListener('keydown',e=>{const k={ArrowLeft:[.12,0],ArrowRight:[-.12,0],ArrowUp:[0,-.1],ArrowDown:[0,.1]}[e.key];if(!k)return;e.preventDefault();L3.th+=k[0];L3.ph=Math.min(1.5,Math.max(.08,L3.ph+k[1]));l3Draw();});}
+    h.innerHTML='';h.append(L3.cv);if(L3.ro)L3.ro.disconnect();L3.ro=new ResizeObserver(()=>l3Draw());L3.ro.observe(h);l3Build(true);}catch(e){console.warn('3D layout not available',e);l3Fail();l3Tabs();}}
+const l3Lim=r=>Math.min(800,Math.max(3,r)),l3Mc={},l3Mat=(c,o)=>l3Mc[c+(o||1)]||(l3Mc[c+(o||1)]=new THREE.MeshLambertMaterial({color:c,side:THREE.DoubleSide,transparent:!!o,opacity:o||1}));
+function l3Colour(u){if(!L3.kept)return[L3C[{slab0:'slab',win:'glass',idoor:'door',stair:'stair'}[u.p]||(u.p==='roof'&&u.flat?'flat':u.p)],u.p==='win'?.55:0];if(u.p==='terr')return[L3C.terr,0];const e=L3E[u.p],k=QKE.find(z=>z.k===e).keep&&qkQ().k[e];return[k?L3C.kept:L3C.new,u.p==='win'?.75:0];}
+function l3Tabs(){const L=lyL(),n=L.fl.length,b=$('#l3F');if(!b)return;if(L3.fl>=n)L3.fl=-1;b.innerHTML=`<button type="button" data-l3f="-1" aria-pressed="${L3.fl<0}">Whole building</button>`+L.fl.map((f,i)=>`<button type="button" data-l3f="${i}" aria-pressed="${L3.fl===i}">Floor ${i+1}</button>`).join('');$('#l3R').textContent=L3.roof?'Hide roof':'Show roof';$('#l3R').setAttribute('aria-pressed',!L3.roof);$$('#l3K button').forEach(x=>x.setAttribute('aria-pressed',(x.dataset.l3==='kept')===L3.kept));$('#l3K').hidden=!qkQ().o.reuse;}
+function l3Build(fit){l3Tabs();if(!$('#l3W'))return;const L=lyL(),has=lyHas(L);$('#l3W').hidden=!has;if(L3.bad){if(has)l3Fail();return;}if(!L3.rn)return;const g=L3.grp;while(g.children.length){const m=g.children[0];g.remove(m);if(m.geometry)m.geometry.dispose();m.children.forEach(c=>c.geometry&&c.geometry.dispose());}L3.sel=null;l3Info(null);if(!has)return;
+  const G=lyGeo(L),Q=qkQ(),fh=Math.min(20,Math.max(2,npNum(Q.f.fh)||3)),ln=L3.lm||(L3.lm=new THREE.LineBasicMaterial({color:0x4a463e,transparent:true,opacity:.35})),put=(geo,u)=>{const m=new THREE.Mesh(geo,l3Mat(...l3Colour(u)));m.userData=u;if(u.p!=='win')m.add(new THREE.LineSegments(new THREE.EdgesGeometry(geo,30),ln));g.add(m);return m;},box=(x0,y0,z0,x1,y1,z1,u)=>{const a=x1-x0,b=y1-y0,c=z1-z0;if(a<.004||b<.004||c<.004)return;const q=new THREE.BoxGeometry(a,b,c);q.translate((x0+x1)/2,(y0+y1)/2,(z0+z1)/2);put(q,u);};
+  G.fl.forEach((F,i)=>{const y=i*fh;lyRects(G,z=>F.c[z]===1).forEach(r=>box(r[0],y-.2,r[1],r[2],y,r[3],{p:i?'slab':'slab0',f:i,q:(r[2]-r[0])*(r[3]-r[1])}));lyRects(G,z=>F.c[z]===3).forEach(r=>box(r[0],y-.2,r[1],r[2],y-.03,r[3],{p:'terr',f:i,q:(r[2]-r[0])*(r[3]-r[1])}));
+    const wall=(e,t,ext)=>{const ops=F.op.filter(q=>(ext?q.e:q.t)===e).map(q=>({q,a:Math.max(e.a0,q.a0),b:Math.min(e.a1,q.a1)})).sort((a,b)=>a.a-b.a),top=y+fh-(i<G.n-1?.2:0),net=(e.a1-e.a0)*fh-ops.reduce((s,o)=>s+(o.b-o.a)*Math.min(fh,o.q.h),0),U={p:ext?'wall':'int',f:i,q:Math.max(0,net),d:e.d},sd=ext?(e.s===0||e.s===3?t/2:-t/2):0,bx=(a,b,y0,y1,u,th=t)=>e.ax==='x'?box(a,y0,e.c+sd-th/2,b,y1,e.c+sd+th/2,u):box(e.c+sd-th/2,y0,a,e.c+sd+th/2,y1,b,u);let at=e.a0;
+      ops.forEach(o=>{if(o.a<at-1e-6)return;bx(at,o.a,y,top,U);const h=Math.min(o.q.h,top-y-.05),sill=o.q.k==='d'?0:Math.max(0,Math.min(.9,top-y-h-.1));bx(o.a,o.b,y,y+sill,U);bx(o.a,o.b,y+sill+h,top,U);bx(o.a,o.b,y+sill,y+sill+h,{p:o.q.k==='d'?(ext?'door':'idoor'):'win',f:i,q:(o.b-o.a)*o.q.h,d:e.d},o.q.k==='d'?.06:.03);at=o.b;});bx(at,e.a1,y,top,U);};
+    F.ext.forEach(e=>wall(e,.2,true));F.int.forEach(e=>wall(e,.1,false));
+    if(i<G.n-1)L.fl[i].r.filter(r=>r.t==='stairs').forEach(r=>{const V=r.h>r.w,l=(V?r.h:r.w)-.3,n=Math.max(4,Math.round(fh/.18)),st=l/n;for(let k=0;k<n;k++){const a=.15+k*st,yy=y+(k+1)*fh/n;V?box(r.x+.2,yy-.18,r.y+a,r.x+Math.min(r.w-.2,1.4),yy,r.y+a+st,{p:'stair',f:i,q:r.w*r.h}):box(r.x+a,yy-.18,r.y+.2,r.x+a+st,yy,r.y+Math.min(r.h-.2,1.4),{p:'stair',f:i,q:r.w*r.h});}});
+    // roof over every part that has no floor above it
+    const kind=(Q.f.rf==='pitch'?'hip':Q.f.rf)||'flat',pit=(npNum(Q.f.pit)||30)*Math.PI/180,Y=y+fh;lyRects(G,z=>G.top[z]===i).forEach(r=>{const a=(r[2]-r[0])*(r[3]-r[1]),u={p:'roof',f:i,flat:kind==='flat',q:kind==='flat'?a:a/Math.cos(pit)};if(kind==='flat'){box(r[0]-.15,Y,r[1]-.15,r[2]+.15,Y+.22,r[3]+.15,u);return;}
+      const o=.4,x0=r[0]-o,x1=r[2]+o,z0=r[1]-o,z1=r[3]+o,lx=x1-x0>=z1-z0,hs=(lx?z1-z0:x1-x0)/2,R=hs*Math.tan(pit),b=Y-o*Math.tan(pit)+.05,in_=kind==='hip'?hs:0,cx=(x0+x1)/2,cz=(z0+z1)/2,p1=lx?[x0+in_,b+R,cz]:[cx,b+R,z0+in_],p2=lx?[x1-in_,b+R,cz]:[cx,b+R,z1-in_],A=[x0,b,z0],B=[x1,b,z0],C=[x1,b,z1],D=[x0,b,z1],T=lx?[A,B,p2,A,p2,p1,C,D,p1,C,p1,p2,D,A,p1,B,C,p2]:[A,B,p1,B,C,p2,B,p2,p1,C,D,p2,D,A,p1,D,p1,p2],q=new THREE.BufferGeometry();q.setAttribute('position',new THREE.Float32BufferAttribute(T.flat(),3));q.computeVertexNormals();put(q,u);});});
+  const bb=new THREE.Box3().setFromObject(g),sp=bb.getBoundingSphere(new THREE.Sphere());if(fit||!L3.done){L3.done=true;L3.r=l3Lim(sp.radius/Math.sin(.3)*1.04);}else L3.r=l3Lim(L3.r*sp.radius/L3.rad);L3.rad=sp.radius;L3.t.copy(sp.center);l3Show();}
+function l3Show(){l3Tabs();if(!L3.rn||L3.bad){if(L3.bad)l3Fail();return;}L3.grp.children.forEach(m=>{const u=m.userData;m.visible=L3.fl<0?(u.p!=='roof'||L3.roof):u.f===L3.fl&&u.p!=='roof';m.material=l3Mat(...l3Colour(u));if(L3.sel&&m.userData===L3.sel)m.material=l3Mat('#3f86c6',u.p==='win'?.8:0);});l3Draw();}
+function l3Draw(w,h){if(!L3.rn||L3.bad)return;const c=$('#l3C');if(!w){if(!c||!c.clientWidth)return;w=c.clientWidth;h=c.clientHeight;}L3.rn.setSize(w,h,false);L3.cam.aspect=w/h;L3.cam.updateProjectionMatrix();const k=L3.r*(w/h<1.2?1.2/(w/h):1),t=L3.t;L3.cam.position.set(t.x+k*Math.sin(L3.ph)*Math.sin(L3.th),t.y+k*Math.cos(L3.ph),t.z+k*Math.sin(L3.ph)*Math.cos(L3.th));L3.cam.lookAt(t);L3.rn.render(L3.sc,L3.cam);}
+function l3Pick(e){const b=L3.cv.getBoundingClientRect(),r=new THREE.Raycaster();r.setFromCamera(new THREE.Vector2((e.clientX-b.left)/b.width*2-1,-(e.clientY-b.top)/b.height*2+1),L3.cam);const h=r.intersectObjects(L3.grp.children.filter(m=>m.visible),false)[0];L3.sel=h?h.object.userData:null;l3Info(L3.sel);l3Show();}
+/* quantity, cost and carbon of the pressed part, from the same rows as the estimate */
+function l3Info(u){const b=$('#l3I');if(!b)return;const leg=L3.kept?`<div class="ecLeg"><span><i class="sw" style="background:${L3C.kept}"></i>Kept</span><span><i class="sw" style="background:${L3C.new}"></i>New</span></div>`:'';if(!u){b.innerHTML=`<h3>Press a part</h3><p class="hint" style="margin:0">Its size, estimated cost and embodied carbon are shown here.</p>${leg}`;return;}
+  const m=v=>lyM(lyR(v,100))+' m²',C=QC,ek=L3E[u.p],E=QKE.find(z=>z.k===ek),i=C&&C.np?Math.max(0,C.np.opts.findIndex(o=>o.kind===(L3.kept?'reuse':'demo'))):-1,O=i>=0?C.np.opts[i]:null,kept=E&&E.keep&&O&&O.kind==='reuse'&&qkQ().k[ek],f=k=>O&&E?O.r[k].find(r=>r.n===E.n||r.n===E.n+' (kept and repaired)'):null,c=f('cost'),g=f('carbon'),part=!['int','idoor','stair'].includes(u.p),n=v=>Number(v)||0,row=(l,v)=>`<div><dt>${l}</dt><dd>${v}</dd></div>`,kg=v=>f0(v)+' kgCO₂e';
+  b.innerHTML=`<h3>${L3N[u.p]}</h3><p class="hint" style="margin:0 0 8px">Floor ${u.f+1}${u.d!=null?`, facing ${WDIR[u.d*2].toLowerCase()}`:''}${O&&E?`. ${O.kind==='reuse'?(kept?'Kept in adaptive reuse':'New in adaptive reuse'):'New build'}.`:'.'}</p><dl class="num">${row(u.p==='stair'?'Stair area on plan':'Size of this part',m(u.q))}${!E?'':!O?row('Cost and carbon','choose the rates in part 4'):part?row('Cost of this part',c?rm(n(c.rt)*u.q):kept?'kept, no cost':'no rate')+row('Carbon of this part',g?kg(n(g.f)*u.q):'none added'):''}${E&&O?row(`All: ${E.n.toLowerCase()}`,(c?rm(c.ls!=null?n(c.ls):n(c.rt)*n(c.q)):'RM0')+(g?', '+kg(n(g.f)*n(g.q)):'')):''}</dl><p class="hint" style="margin:8px 0 0">${E?`${part?'':'This is priced by floor area, so only the total is shown. '}Before preliminaries, contingency, tax and fees.`:'Terraces are not in the estimate, unless you tick Alfresco and courtyard.'}</p>${leg}`;}
+function l3Btn(a){if(a==='roof')L3.roof=!L3.roof;else if(a==='kept'||a==='mat')L3.kept=a==='kept';else if(a==='zi')L3.r=l3Lim(L3.r*.85);else if(a==='zo')L3.r=l3Lim(L3.r/.85);else if(a==='rst'){L3.th=.75;L3.ph=1.02;L3.fl=-1;L3.roof=true;L3.r=l3Lim(L3.rad/Math.sin(.3)*1.04);}l3Info(L3.sel);l3Show();}
+/* pictures for the PDF: each floor plan, then the 3D model */
+function lyImgs(q){if(!q||!lyHas(q.lay))return[];const L=q.lay,out=[{t:'h',x:'Layout',keep:120}];L.fl.forEach((f,i)=>{if(f.r.length){const c=lyCanvas(L,i);out.push({t:'img',src:c.toDataURL('image/jpeg',.88),r:c.height/c.width,w:120,x:`Floor ${i+1}`});}});
+  if(L3.rn&&!L3.bad&&L3.grp.children.length&&NP.q===q)try{const v=[L3.fl,L3.roof,L3.sel];L3.fl=-1;L3.roof=true;L3.sel=null;l3Show();l3Draw(1200,750);const c=document.createElement('canvas');c.width=1200;c.height=750;const g=c.getContext('2d');g.fillStyle='#f3f1ec';g.fillRect(0,0,1200,750);g.drawImage(L3.cv,0,0,1200,750);out.push({t:'img',src:c.toDataURL('image/jpeg',.88),r:.625,w:130,x:'Simple 3D model from your layout, not a design drawing'});[L3.fl,L3.roof,L3.sel]=v;l3Show();}catch(e){console.warn('3D picture left out',e);}
+  return out;}
 function npInit(){npLoad();const root=$('#tab-newp');
   const foc=(k,i)=>{const e=$(`[data-npr="${k}"][data-i="${i}"]`);if(e)e.focus();};
-  const on=e=>{const x=e.target,d=x.dataset,o=npOpt();if(d.npp){if(x.value.trim())NP.p[d.npp]=x.value;else delete NP.p[d.npp];const f=NPP.find(z=>z.k===d.npp);if(!f.txt&&NP.t[f.k]===S_){NP.t[f.k]=A_;npPaint(`[data-npft="p|${f.k}"]`,A_);}}
-    else if(d.npf){if(x.value.trim())o.f[d.npf]=x.value;else delete o.f[d.npf];if(o.t[d.npf]===S_){o.t[d.npf]=A_;npPaint(`[data-npft="f|${d.npf}"]`,A_);}}
-    else if(d.npr){const rk=NPT[d.npr].rows||d.npr,r=o.r[rk][+d.i];if(!r)return;if(x.value.trim())r[d.c]=x.value;else delete r[d.c];if(d.c!=='n'&&d.c!=='u'&&d.c!=='dir'&&d.c!=='g'&&r._t===S_){r._t=A_;npPaint(`[data-nprt="${rk}|${d.i}"]`,A_);}}
+  const on=e=>{const x=e.target,d=x.dataset,o=npOpt();if(d.npp){if(x.value.trim())NP.p[d.npp]=x.value;else delete NP.p[d.npp];const f=NPP.find(z=>z.k===d.npp);if(!f.txt&&(NP.t[f.k]||A_)!==A_){NP.t[f.k]=A_;npPaint(`[data-npft="p|${f.k}"]`,A_);}}
+    else if(d.npf){if(x.value.trim())o.f[d.npf]=x.value;else delete o.f[d.npf];if((o.t[d.npf]||A_)!==A_){o.t[d.npf]=A_;npPaint(`[data-npft="f|${d.npf}"]`,A_);}}
+    else if(d.npr){const rk=NPT[d.npr].rows||d.npr,r=o.r[rk][+d.i];if(!r)return;if(x.value.trim())r[d.c]=x.value;else delete r[d.c];if(d.c!=='n'&&d.c!=='u'&&d.c!=='dir'&&d.c!=='g'&&(r._t||A_)!==A_){r._t=A_;npPaint(`[data-nprt="${rk}|${d.i}"]`,A_);}}
     else if(d.npon!=null)NP.opts[+d.npon].name=x.value;else if(d.npok!=null)NP.opts[+d.npok].kind=x.value;else if(x.id==='npYr'){NU.t=+x.value;npAgeV();return;}else return;npLive();};
   root.addEventListener('input',on);root.addEventListener('change',e=>{if(e.target.tagName==='SELECT')on(e);});
   root.addEventListener('paste',e=>{const x=e.target;if(!x.dataset||!x.dataset.npr||!e.clipboardData)return;const t=e.clipboardData.getData('text/plain').replace(/[\r\n]+$/,'');if(!/[\t\n]/.test(t))return;e.preventDefault();const k=x.dataset.npr,i=+x.dataset.i,j=NPT[k].c.findIndex(c=>c.k===x.dataset.c);npSnap();npPasted(npPaste(k,t,i,j));foc(k,i);});
@@ -4333,12 +4777,12 @@ function npInit(){npLoad();const root=$('#tab-newp');
     else if(a==='odel'){npSnap();const nm=npOptNm(i);NP.opts.splice(i,1);NU.o=0;again();npSay(`${nm} deleted.`,true);$('#npon0').focus();}
     else if(a==='undo'){if(npUndoTx){const u=JSON.parse(npUndoTx);npUndoTx=null;NP=u.np;NU.s=u.s;NU.o=u.o;again();npSay('Undone.');}}
     else if(a==='hush')npSay('');else if(a==='fix'){if(d.o!=='')NU.o=+d.o;npGo(+d.s);}
-    else if(a==='example')npAsk('Load the RKS 1 example?','It will replace the project on this page. Save a project file first if you want to keep it.','Load the example',()=>npReplace(npExample(),'This is the RKS 1 example, with RKS 1 prices. Open any step to see how it was filled in. Press Start blank for your own project.',9));
+    else if(a==='example')npAsk('Load the RKS 1 example?','It will replace the project on this page. Save a project file first if you want to keep it.','Load the example',()=>NM==='quick'?npReplace(Object.assign(npBlank(),{q:qkExample()}),'RKS 1 quantities with RKS 1 rates. The results should match the RKS 1 pages.'):npReplace(npExample(),'This is the RKS 1 example, with RKS 1 prices. Open any step to see how it was filled in. Press Start blank for your own project.',9));
     else if(a==='blank')npAsk('Start a blank project?','It will clear the project on this page. Save a project file first if you want to keep it.','Start blank',()=>npReplace(npBlank(),'Blank project ready.'));
     else if(a==='save')npSaveFile();else if(a==='open')$('#npFile').click();else if(a==='pdf')npExPDF(b);else if(a==='csv')npExCSV();else if(a==='back')npGo(NU.s-1);else if(a==='next')npGo(NU.s+1);
     else if(a==='agp'||a==='agn'){const y=[...new Set(NX.opts[NU.ao].ev.map(z=>z.t))].sort((p,q)=>p-q),z=a==='agn'?y.find(t=>t>NU.t):y.reverse().find(t=>t<NU.t);NU.t=z==null?(a==='agn'?NX.n:0):z;npAgeV();}});
   const _sp=showPage;showPage=function(p){const r=_sp.apply(this,arguments);if(PAGE==='newp')npRender();else npKill();return r;};npRender();}
-function npPaint(b,t){if(typeof b==='string')b=$(b);if(!b)return;b.className='tag '+t;b.textContent=t;b.setAttribute('aria-label',(t===S_?'Sourced':'Assumption')+'. Press to change');}
+function npPaint(b,t){if(typeof b==='string')b=$(b);if(!b)return;b.className='tag '+t;b.textContent=t;b.setAttribute('aria-label',evCap(t.toLowerCase())+'. Press to change');}
 try{npInit();}catch(e){console.error(e);}
 /* ===================== SITE TIDY-UP: phone menu, step bar hint, column names for phone cards ===================== */
 {
@@ -4358,6 +4802,75 @@ try{npInit();}catch(e){console.error(e);}
   // "Show details" on an Overview card must not open the option page
   $$('.chMore').forEach(d=>d.addEventListener('click',e=>e.stopPropagation()));
   names();mark();upd();
+}
+</script>
+<script>
+/* ===================== YEARLY COST CHARTS =====================
+   Two charts from the engine's own rows: cost each year (years 1 to n) and total spent so far (year 0 to n).
+   Display only. The same part is used on the option pages and in the LCC calculator. */
+{
+  const views=[];let mode='pv';   // 'pv' = today's money, 'year' = money of that year
+  const k=x=>mode==='pv'?x.df:1,short=v=>compactStr(rm(v)),css=cssv,GRID={drawTicks:false};
+  const real=x=>x.ev.filter(e=>e.cost>0);
+  // big years: at least a quarter of the most expensive replacement year (at today's prices), and the last year if it has an end-of-life cost
+  function bigYears(R){const c=R.rows.map(x=>x.t?real(x).reduce((a,e)=>a+e.cost,0):0),m=Math.max(...c);return R.rows.filter(x=>x.t&&(m>0&&c[x.t]>=m/4||x.t===R.n&&R.std&&x.res>0)).map(x=>x.t);}
+  function shortFor(x,sh){const g=[];real(x).sort((a,b)=>b.cost-a.cost).forEach(e=>{const s=sh?sh(e):window.agApi?agApi.short(e):'';if(s&&!g.includes(s))g.push(s);});if(!g.length)return'End of life';return g[0]+(g.length>1?` +${g.length-1}`:'');}
+  const marks={id:'cfMarks',beforeDatasetsDraw(ch){const v=ch.$cf;if(!v)return;const a=ch.chartArea,x=ch.scales.x,c=ch.ctx,y=v.y;if(!v.bar||y<1)return;const w=(a.right-a.left)/v.n;c.save();c.globalAlpha=.13;c.fillStyle=css('--txt');c.fillRect(x.getPixelForValue(y-1)-w/2,a.top-6,w,a.bottom-a.top+6);c.restore();},
+    afterDatasetsDraw(ch){const v=ch.$cf;if(!v)return;const a=ch.chartArea,x=ch.scales.x,ys=ch.scales.y,c=ch.ctx;c.save();c.font='500 14px Inter, system-ui, sans-serif';c.fillStyle=css('--txt');
+      if(v.bar){const L=v.big.map(t=>({t,px:x.getPixelForValue(t-1),top:ys.getPixelForValue(v.tops[t]),s:v.names[t]})),wd=s=>c.measureText(s).width;
+        let full=true,end=-1e9;L.forEach(l=>{const w=Math.max(wd(l.s),wd('Year '+l.t));l.x=Math.min(Math.max(l.px-w/2,a.left),ch.width-w-2);if(l.x<end+12)full=false;end=l.x+w;});
+        L.forEach(l=>{if(full){c.textAlign='left';c.fillStyle=css('--txt');c.fillText('Year '+l.t,l.x,l.top-22);c.fillStyle=css('--mut');c.font='400 14px Inter, system-ui, sans-serif';c.fillText(l.s,l.x,l.top-6);c.font='500 14px Inter, system-ui, sans-serif';}else{c.textAlign='center';c.fillText(l.t,l.px,l.top-6);}});}
+      else{const px=x.getPixelForValue(v.y);c.strokeStyle=css('--mut');c.setLineDash([4,4]);c.beginPath();c.moveTo(px,a.top);c.lineTo(px,a.bottom);c.stroke();c.setLineDash([]);
+        ch.data.datasets.forEach(d=>{const p=d.data[v.y];if(!p)return;c.beginPath();c.arc(px,ys.getPixelForValue(p.y),5,0,7);c.fillStyle=d.borderColor;c.fill();c.lineWidth=2;c.strokeStyle=css('--panel');c.stroke();});}
+      c.restore();}};
+  function make(id,key,cfg){const root=$('#'+id),v={y:0};views.push(v);
+    root.innerHTML=`<div class="card"><div class="cfHd"><h2>Cost each year</h2><div class="seg" role="group" aria-label="Show money as"><button type="button" data-cm="pv">Today's money (present value)</button><button type="button" data-cm="year">Money of that year</button></div></div>
+        <p class="hint cfWhy" aria-live="polite"></p>
+        <div class="cfG"><div class="cfMain"><div class="cfKey"></div><div class="cfC"><canvas role="img" aria-label="Stacked bars: cost of each year, by type of cost"></canvas></div>
+          <label class="cfR"><span>Year <b></b></span><input type="range" min="0" step="1" value="0"></label></div>
+        <aside class="cfSide num"><div class="cfB0"></div><div class="cfSel" aria-live="polite"></div></aside></div>
+        <h3>Big years: what is replaced</h3><div class="cfBig"></div></div>
+      <div class="card"><h2>Total spent so far</h2><p class="hint cfWhy2"></p><div class="cfKey cfKey2"></div><div class="cfC cfC2"><canvas role="img" aria-label="Line: total spent from year 0"></canvas></div></div>`;
+    const q=s=>root.querySelector(s),cv=root.querySelectorAll('canvas'),pick=y=>{cfg.set?cfg.set(y):year(y);};
+    const base=(cb)=>({maintainAspectRatio:false,animation:false,interaction:{mode:'index',intersect:false},onClick:(e,_,c)=>{const p=c.getElementsAtEventForMode(e,'index',{intersect:false},true);if(p.length)pick(c.$cf.bar?p[0].index+1:p[0].index);},
+      plugins:{legend:{display:false},vlines:{lines:[]},tooltip:{callbacks:cb,filter:i=>Math.abs(i.parsed.y)>=.5}}});
+    const o1=base({title:i=>i.length?'Year '+i[0].label:'',label:i=>`${i.dataset.label}: ${rm(i.parsed.y)}`,footer:i=>{if(!i.length)return'';const x=v.R.rows[+i[0].label],r=real(x).map(cfNice);return[`Total: ${rm(x.net*k(x))}`,...(r.length?['Replaced:',...r.slice(0,4),...(r.length>4?[`and ${r.length-4} more`]:[])]:[])];}});
+    o1.layout={padding:{top:44,right:6}};o1.scales={x:{stacked:true,grid:{display:false},border:{},title:{display:true,text:'Year'},ticks:{autoSkip:false,maxRotation:0,callback:(z,i)=>(i+1)%(v.n>30&&root.clientWidth<520?10:5)?'':i+1}},y:{stacked:true,grid:{...GRID},border:{},ticks:{maxTicksLimit:6,callback:z=>short(z)}}};
+    const o2=base({title:i=>i.length?'End of year '+i[0].parsed.x:'',label:i=>`${i.dataset.label}: ${rm(i.parsed.y)}`});
+    o2.scales={x:{type:'linear',min:0,grid:{display:false},border:{},title:{display:true,text:'Year'},ticks:{stepSize:10}},y:{min:0,grid:{...GRID},border:{},ticks:{maxTicksLimit:6,callback:z=>short(z)}}};
+    const c1=CH[key+'1']=new Chart(cv[0],{type:'bar',data:{labels:[],datasets:[]},options:o1,plugins:[marks]}),c2=CH[key+'2']=new Chart(cv[1],{type:'line',data:{datasets:[]},options:o2,plugins:[marks]});
+    const rg=q('.cfR input');rg.oninput=()=>pick(+rg.value);
+    root.addEventListener('click',e=>{const m=e.target.closest('[data-cm]'),b=e.target.closest('[data-cy]');if(m){mode=m.dataset.cm;drawAll();}else if(b)pick(+b.dataset.cy);});
+    function year(y){if(!v.R)return;v.y=Math.max(0,Math.min(v.n,y));const x=v.R.rows[v.y],P=cfParts(x,v.R.std).filter(p=>Math.abs(p[2])>=.5),r=real(x);
+      c1.$cf.y=c2.$cf.y=v.y;c1.draw();c2.draw();rg.value=v.y;rg.setAttribute('aria-valuetext',`Year ${v.y}: ${rm(x.net*k(x))}`);q('.cfR b').textContent=v.y;
+      root.querySelectorAll('[data-cy]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.cy===v.y));
+      q('.cfSel').innerHTML=`<span>Year ${v.y}</span><b>${rm(x.net*k(x))}</b>`+(v.y?`<ul>${P.map(p=>`<li><i class="sw" style="background:${CFC[p[0]]}"></i>${p[1]}<em>${rm(p[2]*k(x))}</em></li>`).join('')}</ul><p><strong>Replaced:</strong> ${r.length?r.map(e=>esc(cfNice(e))).join('; '):'nothing this year'}.</p>`:`<p>Build cost only. Running costs start in year 1. Move the slider, or press a bar, to see a year.</p>`);}
+    function draw(){const R=v.R=cfg.R();if(!R)return;const n=v.n=R.n,P=cfg.P?cfg.P():S.P,std=R.std,rows=R.rows,yrs=rows.slice(1),L=cfg.lines(),keys=cfParts(rows[1],std).filter((p,i)=>yrs.some(x=>Math.abs(cfParts(x,std)[i][2])>=.5)).map(p=>p[0]);
+      root.querySelectorAll('[data-cm]').forEach(b=>{b.classList.toggle('on',b.dataset.cm===mode);b.setAttribute('aria-pressed',b.dataset.cm===mode);});
+      const run=yrs.reduce((a,x)=>a+x.net*k(x),0),all=rows[0].net+run,pn=css('--panel'),lab={};cfParts(rows[1],std).forEach(p=>lab[p[0]]=p[1]);
+      q('.cfWhy').innerHTML=mode==='pv'?`<b>Today's money:</b> a cost far in the future counts for less now, so each year is discounted at ${P.r}% a year. This view adds up to the LCC.`:`<b>Money of that year:</b> what is really paid in that year, after prices rise by ${P.e}% a year. This view does not add up to the LCC.`;
+      q('.cfB0').innerHTML=`<span>Year 0 build cost</span><b>${rm(rows[0].net)}</b><p>Not drawn as a bar, because it would hide the other years.</p><p class="cfSum">Years 1 to ${n}: <strong>${rm(run)}</strong><br>${mode==='pv'?`With the build cost: <strong>${rm(all)}</strong>, the ${n}-year LCC`:`With the build cost: <strong>${rm(all)}</strong> paid in total`}</p>`;
+      q('.cfKey').innerHTML=keys.map(x=>`<span><i class="sw" style="background:${CFC[x]}"></i>${lab[x]}</span>`).join('');
+      const big=bigYears(R),tops={},names={};big.forEach(t=>{tops[t]=cfParts(rows[t],std).reduce((a,p)=>a+Math.max(0,p[2]*k(rows[t])),0);names[t]=shortFor(rows[t],cfg.short);});
+      q('.cfBig').innerHTML=big.map(t=>{const x=rows[t],r=real(x);return`<button type="button" data-cy="${t}"><b>Year ${t}</b><em>${rm(x.net*k(x))}</em><span>${r.length?r.map(e=>esc(cfNice(e))).join(', '):'Demolition and disposal, less scrap value'}</span></button>`;}).join('')||'<p class="muted">No replacements in this study period.</p>';
+      c1.$cf={bar:true,n,big,tops,names,y:v.y};c1.data.labels=yrs.map(x=>x.t);c1.data.datasets=keys.map(x=>({label:lab[x],data:yrs.map(z=>cfParts(z,std).find(p=>p[0]===x)[2]*k(z)),backgroundColor:CFC[x],borderColor:pn,borderWidth:{top:1},borderRadius:0,borderSkipped:false,barPercentage:.86,categoryPercentage:1,maxBarThickness:40}));c1.update('none');
+      c2.$cf={bar:false,n,y:v.y};c2.options.scales.x.max=n;c2.data.datasets=L.map(l=>{let s=0;return{label:l.name,data:l.R.rows.map(x=>({x:x.t,y:s+=x.net*k(x)})),borderColor:l.c,backgroundColor:l.c,pointRadius:0,borderWidth:2.5};});c2.update('none');
+      const ends=c2.data.datasets.map(d=>d.data[n].y);
+      q('.cfKey2').innerHTML=L.map((l,i)=>`<span><i class="sw" style="background:${l.c}"></i>${l.name}: <strong>${rm(ends[i])}</strong> by year ${n}</span>`).join('');
+      q('.cfWhy2').textContent=mode==='pv'?`Starts at the build cost and ends at the ${n}-year LCC.`:`Starts at the build cost and ends at the total money paid. Switch to today's money to see the LCC.`;
+      rg.max=n;year(cfg.now?cfg.now():v.y);}
+    Object.assign(v,{draw,year});return v;}
+  const drawAll=()=>views.forEach(v=>v.draw());
+  if(window.Chart&&CH.ec){
+    const line=o=>({R:RES[o],name:'Option '+ON(o),c:o==='A'?CA:CB}),po=()=>S.option==='A'?'A':'B';
+    const path=make('cfPath','cfp',{R:()=>RES[po()],lines:()=>[line(po())],now:()=>agApi.now(),set:y=>agApi.year(y)});
+    make('cfCalc','cfc',{R:()=>RES[S.cfOpt],lines:()=>[line('A'),line('B')]}).y=15;
+    window.cfMake=make;   // also used by the quick estimate in New project
+    window.cfDrop=v=>{const i=views.indexOf(v);if(i>=0)views.splice(i,1);};   // forget a view before its charts are removed
+    window.cfYear=y=>path.year(y);window.cfDraw=drawAll;
+    chartTheme();const _u=updCharts;updCharts=function(){const r=_u.apply(this,arguments);drawAll();return r;};
+    const _c=renderCF;renderCF=function(){const r=_c.apply(this,arguments);views[1].draw();return r;};drawAll();
+  }else ['cfPath','cfCalc'].forEach(i=>$('#'+i).innerHTML='<p class="card muted">The charts need an internet connection. The full table below still works.</p>');
 }
 </script>
 </body>
